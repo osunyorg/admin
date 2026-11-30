@@ -249,7 +249,7 @@ fr:
     users_alerts:
       already_confirmed: "Votre compte est déjà confirmé."
       not_locked_html: "<i>%{model}</i> n'était pas verrouillé(e)."
-      not_subscribed_to_newsletter_html: "<i>%{model}</i> n'était pas abonné(e) aux newsletters."
+      not_opted_in_to_newsletter_html: "<i>%{model}</i> n'était pas abonné(e) aux newsletters."
       optin_not_set:
         button_allow_optin: Autoriser l'envoi
         button_disallow_optin: Interdire l'envoi
@@ -257,8 +257,8 @@ fr:
         title: Préférences de communication
         updated: Vos préférences ont bien été enregistrées.
       pending_confirmation_html: "Votre compte n'a pas encore été <b>confirmé</b>. Vous avez reçu un e-mail contenant un lien de confirmation. En l'absence de confirmation, votre compte cessera de fonctionner après <b>%{duration}</b>. Si vous n'avez pas reçu cet email pensez à vérifier votre dossier spam ou cliquez sur le bouton ci-dessous."
+      successfully_optout_from_newsletter_html: "<i>%{model}</i> a bien été désabonné(e) des newsletters."
       successfully_unlocked_html: "<i>%{model}</i> a bien été déverrouillé(e)."
-      successfully_unsubscribed_from_newsletter_html: "<i>%{model}</i> a bien été désabonné(e) des newsletters."
       unsubscribe_from_newsletter: Désinscrire
     will_be_published_html: "<i>%{model}</i> va bientôt être publié(e)."
   batch:
