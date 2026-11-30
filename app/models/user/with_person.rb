@@ -20,9 +20,9 @@ module User::WithPerson
     person_l10n.last_name = last_name
     person_l10n.slug = person_l10n.to_s.parameterize
     person_l10n.save
-    if picture.attached? && picture.blob_id != person.picture&.blob_id
+    if picture.attached? && person_has_different_picture?
       person.picture.attach(picture.blob)
-    elsif person.picture.attached? && person.picture.blob_id != picture&.blob_id
+    elsif person.picture.attached? && person_has_different_picture?
       picture.attach(person.picture.blob)
     end
     person.save
@@ -42,6 +42,10 @@ module User::WithPerson
       }
     ]
     person.save
+  end
+
+  def person_has_different_picture?
+    person.picture.blob_id != picture&.blob_id
   end
 
   def sync_person
