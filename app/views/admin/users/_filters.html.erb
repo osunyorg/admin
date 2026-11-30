@@ -23,5 +23,17 @@
                       multiple: true
                       %>
 
+    <%= render_filter f,
+                      :select,
+                      :for_newsletter_subscription,
+                      label: t('filters.attributes.element', element: User.human_attribute_name('newsletter_subscription').downcase),
+                      collection: [
+                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.subscribed'), id: 'true' },
+                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.unsubscribed'), id: 'false' },
+                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.unknown'), id: 'nil' }
+                                  ],
+                      multiple: true
+                      %>
+
     <% end %>
 <% end %>

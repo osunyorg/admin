@@ -25,6 +25,18 @@
     <p><%= @user.mobile_phone %></p>
     <%= osuny_label User.human_attribute_name('role') %>
     <p><%= t("activerecord.attributes.user.roles.#{@user.role.to_s}") %></p>
+    <%= osuny_label User.human_attribute_name('newsletter_subscription') %>
+    <% newsletter_status = @user.optin_newsletter.nil? ? 'unknown' : (@user.optin_newsletter ? 'subscribed' : 'unsubscribed') %>
+    <p>
+      <%= t("activerecord.attributes.user.newsletter_subscription_statuses.#{newsletter_status}") %>
+      <% if @user.optin_newsletter && can?(:update, @user) %>
+        <%= link_to t('admin.users_alerts.unsubscribe_from_newsletter'),
+                    unsubscribe_newsletter_admin_user_path(@user),
+                    method: :patch,
+                    data: { confirm: t('please_confirm.generic') },
+                    class: 'btn btn-outline-danger btn-sm ms-2' %>
+      <% end %>
+    </p>
     <% if @user.websites_to_manage.any? %>
       <%= osuny_label User.human_attribute_name('websites_to_manage') %>
       <ul class="list-unstyled">

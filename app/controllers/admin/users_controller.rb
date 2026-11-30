@@ -55,6 +55,17 @@ class Admin::UsersController < Admin::ApplicationController
     end
   end
 
+  def unsubscribe_newsletter
+    authorize! :update, @user
+    @user.modified_by = current_user
+    @user.skip_reconfirmation!
+    if @user.optin_newsletter && @user.update(optin_newsletter: false)
+      redirect_back(fallback_location: [:admin, @user], notice: t('admin.users_alerts.successfully_unsubscribed_from_newsletter_html', model: @user.to_s))
+    else
+      redirect_back(fallback_location: [:admin, @user], alert: t('admin.users_alerts.not_subscribed_to_newsletter_html', model: @user.to_s))
+    end
+  end
+
   def destroy
     @user.destroy
     redirect_to admin_users_url, notice: t('admin.successfully_destroyed_html', model: @user.to_s)
