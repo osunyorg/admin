@@ -3,7 +3,9 @@ class Ability::WebsiteManager < Ability
   def initialize(user)
     super
     manage_blocks
-    can [:read, :analytics, :synchronize], Communication::Website, university_id: @user.university_id, id: managed_websites_ids
+    can :manage, Communication::Website, university_id: @user.university_id, id: managed_websites_ids
+    cannot [:create, :destroy], Communication::Website
+    cannot :unlock_synchronization, Communication::Website, synchronization_locked_by: { role: ['server_admin', 'admin'] }
     can :manage, Communication::Website::Localization, university_id: @user.university_id, communication_website_id: managed_websites_ids
     can :manage, Communication::Website::Alert, university_id: @user.university_id, communication_website_id: managed_websites_ids
     can :manage, Communication::Website::Agenda::Event, university_id: @user.university_id, communication_website_id: managed_websites_ids
@@ -33,12 +35,19 @@ class Ability::WebsiteManager < Ability
     can :manage, Communication::Media::Collection, university_id: @user.university_id
     can :manage, Communication::File, university_id: @user.university_id
     can :manage, Communication::File::Category, university_id: @user.university_id
-    cannot :destroy, Communication::Website
     can :read, Communication::Website::GitFile, university_id: @user.university_id, website_id: managed_websites_ids
 
   end
 
   protected
+
+  def managed_website_localization_ids
+    @managed_website_localization_ids ||= begin
+      Communication::Website::Localization
+        .where(about_id: managed_websites_ids)
+        .pluck(:id)
+    end
+  end
 
   def managed_agenda_category_localization_ids
     @managed_agenda_category_localization_ids ||= begin
@@ -57,7 +66,7 @@ class Ability::WebsiteManager < Ability
   end
 
   def managed_agenda_exhibition_localization_ids
-    @managed_agenda_event_localization_ids ||= begin
+    @managed_agenda_exhibition_localization_ids ||= begin
       Communication::Website::Agenda::Exhibition::Localization
         .where(communication_website_id: managed_websites_ids)
         .pluck(:id)
@@ -129,6 +138,7 @@ class Ability::WebsiteManager < Ability
   end
 
   def manage_blocks
+    can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Localization', about_id: managed_website_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Event::Localization', about_id: managed_agenda_event_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Exhibition::Localization', about_id: managed_agenda_exhibition_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Category::Localization', about_id: managed_agenda_category_localization_ids
