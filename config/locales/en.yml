@@ -80,8 +80,8 @@ en:
         language: Favourite language
         last_name: Last name
         mobile_phone: Mobile phone
-        newsletter_subscription: Newsletter subscription status
-        newsletter_subscription_statuses:
+        optin_newsletter: Opt-in Newsletter status
+        optin_newsletter_statuses:
           subscribed: Subscribed
           unknown: Not set
           unsubscribed: Unsubscribed

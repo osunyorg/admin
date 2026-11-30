@@ -39,7 +39,7 @@ Rails.application.routes.draw do
       resources :users, except: [:new, :create] do
         post 'resend_confirmation_email' => 'users#resend_confirmation_email', on: :member
         patch 'unlock' => 'users#unlock', on: :member
-        patch 'unsubscribe_newsletter' => 'users#unsubscribe_newsletter', on: :member
+        patch 'optout_newsletter' => 'users#optout_newsletter', on: :member
       end
       get 'tasks_count' => 'dashboard#tasks_count', as: :tasks_count
       get 'profile' => 'profile#edit'

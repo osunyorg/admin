@@ -55,7 +55,7 @@ class Admin::UsersController < Admin::ApplicationController
     end
   end
 
-  def unsubscribe_newsletter
+  def optout_newsletter
     authorize! :update, @user
     @user.modified_by = current_user
     @user.skip_reconfirmation!

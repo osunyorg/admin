@@ -25,12 +25,12 @@
 
     <%= render_filter f,
                       :select,
-                      :for_newsletter_subscription,
-                      label: t('filters.attributes.element', element: User.human_attribute_name('newsletter_subscription').downcase),
+                      :for_optin_newsletter,
+                      label: t('filters.attributes.element', element: User.human_attribute_name('optin_newsletter').downcase),
                       collection: [
-                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.subscribed'), id: 'true' },
-                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.unsubscribed'), id: 'false' },
-                                    { to_s: t('activerecord.attributes.user.newsletter_subscription_statuses.unknown'), id: 'nil' }
+                                    { to_s: t('activerecord.attributes.user.optin_newsletter_statuses.subscribed'), id: 'true' },
+                                    { to_s: t('activerecord.attributes.user.optin_newsletter_statuses.unsubscribed'), id: 'false' },
+                                    { to_s: t('activerecord.attributes.user.optin_newsletter_statuses.unknown'), id: 'nil' }
                                   ],
                       multiple: true
                       %>

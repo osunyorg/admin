@@ -80,8 +80,8 @@ fr:
         language: Langue préférée
         last_name: Nom
         mobile_phone: Téléphone portable
-        newsletter_subscription: État de souscription aux newsletters
-        newsletter_subscription_statuses:
+        optin_newsletter: État de souscription aux newsletters
+        optin_newsletter_statuses:
           subscribed: Abonné·e
           unknown: Non renseigné
           unsubscribed: Désabonné·e
