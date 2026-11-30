@@ -41,6 +41,14 @@ class Ability::WebsiteManager < Ability
 
   protected
 
+  def managed_website_localization_ids
+    @managed_website_localization_ids ||= begin
+      Communication::Website::Localization
+        .where(about_id: managed_websites_ids)
+        .pluck(:id)
+    end
+  end
+
   def managed_agenda_category_localization_ids
     @managed_agenda_category_localization_ids ||= begin
       Communication::Website::Agenda::Category::Localization
@@ -58,7 +66,7 @@ class Ability::WebsiteManager < Ability
   end
 
   def managed_agenda_exhibition_localization_ids
-    @managed_agenda_event_localization_ids ||= begin
+    @managed_agenda_exhibition_localization_ids ||= begin
       Communication::Website::Agenda::Exhibition::Localization
         .where(communication_website_id: managed_websites_ids)
         .pluck(:id)
@@ -130,6 +138,7 @@ class Ability::WebsiteManager < Ability
   end
 
   def manage_blocks
+    can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Localization', about_id: managed_website_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Event::Localization', about_id: managed_agenda_event_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Exhibition::Localization', about_id: managed_agenda_exhibition_localization_ids
     can :manage, Communication::Block, university_id: @user.university_id, about_type: 'Communication::Website::Agenda::Category::Localization', about_id: managed_agenda_category_localization_ids
