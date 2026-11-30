@@ -81,6 +81,9 @@ class User < ApplicationRecord
   scope :ordered, -> (language = nil) { order("TRIM(LOWER(UNACCENT(last_name))), TRIM(LOWER(UNACCENT(first_name)))") }
   scope :for_university, -> (university_id, language = nil) { where(university_id: university_id) }
   scope :for_language, -> (language_id, language = nil) { where(language_id: language_id) }
+  scope :for_optin_newsletter, -> (values, language = nil) {
+    where(optin_newsletter: Array(values).map { |value| value == 'nil' ? nil : value })
+  }
   scope :for_search_term, -> (term, language = nil) {
     where("
       unaccent(concat(users.first_name, ' ', users.last_name)) ILIKE unaccent(:term) OR
