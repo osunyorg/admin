@@ -9,8 +9,8 @@ class ExportMailer < ApplicationMailer
     merge_with_university_infos(@university, {})
 
     @alumni = @university.people
-                .accessible_by(Ability.for(@user))
-                .filter_by(ActionController::Parameters.new(alumni_filters), @language)
+                .accessible_by(@user.ability)
+                .filter_by(alumni_filters, @language)
                 .alumni
                 .includes(:cohorts)
                 .ordered(@language)
