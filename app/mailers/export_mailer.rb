@@ -12,42 +12,33 @@ class ExportMailer < ApplicationMailer
                 .includes(:cohorts)
                 .ordered(@language)
 
-    render_and_attach_xlsx(
-      template: "admin/administration/alumni/index",
-      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
+    mail_with_xlsx(
+      xlsx_template: "admin/administration/alumni/index",
+      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_administration_alumni"
     )
-
-    I18n.with_locale(@language.iso_code.to_sym) do
-      mail  from: @university.mail_from[:full],
-            to: @user.email,
-            subject: t('mailers.export.admin_administration_alumni.subject') if should_send?(@user.email)
-    end
   end
 
   def admin_administration_cohorts(user, language, cohorts_filters: {}, lifecycle_param: nil)
     load_base_variables(user, language)
 
     @cohorts = @university.administration_cohorts
-                .accessible_by(@user.ability)
-                .filter_by(cohorts_filters, @language)
-                .at_lifecycle(lifecycle_param, @language)
-                .ordered(@language)
+                          .accessible_by(@user.ability)
+                          .filter_by(cohorts_filters, @language)
+                          .at_lifecycle(lifecycle_param, @language)
+                          .ordered(@language)
 
-    render_and_attach_xlsx(
-      template: "admin/administration/cohorts/index",
-      filename: "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
+    mail_with_xlsx(
+      xlsx_template: "admin/administration/cohorts/index",
+      filename: "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_administration_cohorts"
     )
-
-    I18n.with_locale(@language.iso_code.to_sym) do
-      mail  from: @university.mail_from[:full],
-            to: @user.email,
-            subject: t('mailers.export.admin_administration_cohorts.subject') if should_send?(@user.email)
-    end
   end
 
   def admin_communication_extranet_alumni(user, language, alumni_filters: {}, extranet: nil)
     load_base_variables(user, language)
     @extranet = extranet
+
     @alumni = @extranet.alumni
                        .filter_by(alumni_filters, @language)
                        .for_alumni_account(alumni_filters&.dig(:for_alumni_account), @extranet)
@@ -55,34 +46,72 @@ class ExportMailer < ApplicationMailer
                        .includes(:cohorts)
                        .ordered(@language)
 
-    render_and_attach_xlsx(
-      template: "admin/communication/extranets/alumni/index",
-      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
+    mail_with_xlsx(
+      xlsx_template: "admin/communication/extranets/alumni/index",
+      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_communication_extranet_alumni"
     )
+  end
+
+  def admin_education_program_cohorts(user, language, cohorts_filters: {}, lifecycle_param: nil, program: nil)
+    load_base_variables(user, language)
+    @program = program
+
+    @cohorts = @program.administration_cohorts
+                       .accessible_by(@user.ability)
+                       .filter_by(cohorts_filters, @language)
+                       .at_lifecycle(lifecycle_param, @language)
+                       .ordered(@language)
+
+    # XLSX template, subject and body are the same as admin_administration_cohorts
+    mail_with_xlsx(
+      xlsx_template: "admin/administration/cohorts/index",
+      filename: "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_administration_cohorts"
+    )
+  end
+
+  def admin_education_school_cohorts(user, language, cohorts_filters: {}, lifecycle_param: nil, school: nil)
+    load_base_variables(user, language)
+    @school = school
+
+    @cohorts = @school.administration_cohorts
+                      .accessible_by(@user.ability)
+                      .filter_by(cohorts_filters, @language)
+                      .at_lifecycle(lifecycle_param, @language)
+                      .ordered(@language)
+
+    # XLSX template, subject and body are the same as admin_administration_cohorts
+    mail_with_xlsx(
+      xlsx_template: "admin/administration/cohorts/index",
+      filename: "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_administration_cohorts"
+    )
+  end
+
+  private
+
+  def mail_with_xlsx(xlsx_template:, filename:, method_name:)
+    xlsx = render_to_string(
+      template: xlsx_template,
+      formats: [:xlsx],
+      handlers: [:axlsx],
+      layout: false
+    )
+    attachments[filename] = xlsx
 
     I18n.with_locale(@language.iso_code.to_sym) do
       mail  from: @university.mail_from[:full],
             to: @user.email,
-            subject: t('mailers.export.admin_communication_extranet_alumni.subject') if should_send?(@user.email)
+            template_name: method_name,
+            subject: t("mailers.export.#{method_name}.subject") if should_send?(@user.email)
     end
   end
-
-  private
 
   def load_base_variables(user, language)
     @user = user
     @language = language
     @university = @user.university
     merge_with_university_infos(@university, {})
-  end
-
-  def render_and_attach_xlsx(template:, filename:)
-    xlsx = render_to_string(
-      template: template,
-      formats: [:xlsx],
-      handlers: [:axlsx],
-      layout: false
-    )
-    attachments[filename] = xlsx
   end
 end
