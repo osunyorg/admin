@@ -9,9 +9,9 @@ class Admin::Administration::AlumniController < Admin::Administration::Applicati
     respond_to do |format|
       format.html {
         @alumni = @alumni.filter_by(params[:filters], current_language)
-                     .alumni
-                     .ordered(current_language)
-                     .page(params[:page])
+                         .alumni
+                         .ordered(current_language)
+                         .page(params[:page])
         breadcrumb
       }
       format.xlsx {
