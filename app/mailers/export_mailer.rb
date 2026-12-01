@@ -121,6 +121,22 @@ class ExportMailer < ApplicationMailer
     )
   end
 
+  def server_optin_users(user, language, optin_users_filters: {})
+    load_base_variables(user, language)
+
+    @users = User.filter_by(optin_users_filters, @language)
+                 .select(:email)
+                 .distinct
+                 .where(optin_newsletter: true)
+                 .order(:email)
+
+    mail_with_xlsx(
+      xlsx_template: "server/optin_users/index",
+      filename: "optin-users-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "server_optin_users"
+    )
+  end
+
   private
 
   def mail_with_xlsx(xlsx_template:, filename:, method_name:)

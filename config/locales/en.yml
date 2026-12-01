@@ -532,6 +532,9 @@ en:
       admin_university_people:
         body: Please find attached your people export.
         subject: Your people export is ready
+      server_optin_users:
+        body: Please find attached your newsletter opt-in users export.
+        subject: Your users export is ready
     extranet:
       invitation_messages:
         automatic:
