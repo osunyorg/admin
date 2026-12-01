@@ -9,19 +9,23 @@ class Admin::University::OrganizationsController < Admin::University::Applicatio
   include Admin::Localizable
 
   def index
-    @filtered = @organizations.filter_by(params[:filters], current_language)
-    @organizations = @filtered.at_lifecycle(params[:lifecycle], current_language)
-                              .ordered(current_language)
-    @feature_nav = 'navigation/admin/university/organizations'
-
     respond_to do |format|
       format.html {
-        @organizations = @organizations.page(params[:page])
+        @filtered = @organizations.filter_by(params[:filters], current_language)
+        @organizations = @filtered.at_lifecycle(params[:lifecycle], current_language)
+                                  .ordered(current_language)
+                                  .page(params[:page])
+        @feature_nav = 'navigation/admin/university/organizations'
         breadcrumb
       }
       format.xlsx {
-        filename = "organizations-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
-        response.headers['Content-Disposition'] = "attachment; filename=#{filename}"
+        ExportMailer.admin_university_organizations(
+          current_user,
+          current_language,
+          organizations_filters: params[:filters]&.to_unsafe_hash,
+          lifecycle_param: params[:lifecycle]
+        ).deliver_later
+        redirect_back(fallback_location: admin_university_organizations_path, notice: t('admin.export.processing'))
       }
     end
   end
@@ -115,7 +119,7 @@ class Admin::University::OrganizationsController < Admin::University::Applicatio
   def organization_params
     params.require(:university_organization)
           .permit(
-            :siren, :kind, :bodyclass, 
+            :siren, :kind, :bodyclass,
             :latitude, :longitude,
             :address, :zipcode, :city, :country, :phone, :email, category_ids: [],
             localizations_attributes: [

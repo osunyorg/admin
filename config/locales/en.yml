@@ -526,6 +526,12 @@ en:
       admin_communication_extranet_alumni:
         body: Please find attached your alumni export.
         subject: Your alumni export is ready
+      admin_university_organizations:
+        body: Please find attached your organizations export.
+        subject: Your organizations export is ready
+      admin_university_people:
+        body: Please find attached your people export.
+        subject: Your people export is ready
     extranet:
       invitation_messages:
         automatic:

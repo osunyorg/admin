@@ -9,18 +9,23 @@ class Admin::University::PeopleController < Admin::University::ApplicationContro
   include Admin::Localizable
 
   def index
-    @filtered = @people.filter_by(params[:filters], current_language)
-    @people = @filtered.at_lifecycle(params[:lifecycle], current_language)
-                       .ordered(current_language)
-    @feature_nav = 'navigation/admin/university/people'
     respond_to do |format|
       format.html {
-        @people = @people.page(params[:page])
+        @filtered = @people.filter_by(params[:filters], current_language)
+        @people = @filtered.at_lifecycle(params[:lifecycle], current_language)
+                           .ordered(current_language)
+                           .page(params[:page])
+        @feature_nav = 'navigation/admin/university/people'
         breadcrumb
       }
       format.xlsx {
-        filename = "people-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
-        response.headers['Content-Disposition'] = "attachment; filename=#{filename}"
+        ExportMailer.admin_university_people(
+          current_user,
+          current_language,
+          people_filters: params[:filters]&.to_unsafe_hash,
+          lifecycle_param: params[:lifecycle]
+        ).deliver_later
+        redirect_back(fallback_location: admin_university_people_path, notice: t('admin.export.processing'))
       }
     end
   end
@@ -122,7 +127,7 @@ class Admin::University::PeopleController < Admin::University::ApplicationContro
 
   def person_params
     params.require(:university_person).permit(
-      :email, :email_visibility, :gender, :birthdate, :bodyclass, 
+      :email, :email_visibility, :gender, :birthdate, :bodyclass,
       :phone_mobile, :phone_mobile_visibility, :phone_professional, :phone_professional_visibility, :phone_personal, :phone_personal_visibility,
       :address, :zipcode, :city, :country, :address_visibility,
       :picture, :picture_delete, :picture_infos,

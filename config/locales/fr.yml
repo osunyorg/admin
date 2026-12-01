@@ -526,6 +526,12 @@ fr:
       admin_communication_extranet_alumni:
         body: Veuillez trouver en pièce jointre votre export d'alumni.
         subject: Votre export d'alumni est prêt
+      admin_university_organizations:
+        body: Veuillez trouver en pièce jointre votre export d'organisations.
+        subject: Votre export d'organisations est prêt
+      admin_university_people:
+        body: Veuillez trouver en pièce jointre votre export de personnes.
+        subject: Votre export de personnes est prêt
     extranet:
       invitation_messages:
         automatic:

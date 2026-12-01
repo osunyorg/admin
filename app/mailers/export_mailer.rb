@@ -89,6 +89,38 @@ class ExportMailer < ApplicationMailer
     )
   end
 
+  def admin_university_organizations(user, language, organizations_filters: {}, lifecycle_param: nil)
+    load_base_variables(user, language)
+
+    @organizations = @university.organizations
+                                .accessible_by(@user.ability)
+                                .filter_by(organizations_filters, @language)
+                                .at_lifecycle(lifecycle_param, @language)
+                                .ordered(@language)
+
+    mail_with_xlsx(
+      xlsx_template: "admin/university/organizations/index",
+      filename: "organizations-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_university_organizations"
+    )
+  end
+
+  def admin_university_people(user, language, people_filters: {}, lifecycle_param: nil)
+    load_base_variables(user, language)
+
+    @people = @university.people
+                         .accessible_by(@user.ability)
+                         .filter_by(people_filters, @language)
+                         .at_lifecycle(lifecycle_param, @language)
+                         .ordered(@language)
+
+    mail_with_xlsx(
+      xlsx_template: "admin/university/people/index",
+      filename: "people-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx",
+      method_name: "admin_university_people"
+    )
+  end
+
   private
 
   def mail_with_xlsx(xlsx_template:, filename:, method_name:)
