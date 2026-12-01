@@ -1,6 +1,6 @@
 class ExportMailer < ApplicationMailer
   helper :application # Gives access to all helpers defined within `application_helper`
-  default template_path: 'mailers/export'
+  default template_path: 'mailers/export', template_name: 'mail'
 
   def admin_administration_alumni(user, language, alumni_filters: {})
     load_base_variables(user, language)
@@ -149,10 +149,12 @@ class ExportMailer < ApplicationMailer
     attachments[filename] = xlsx
 
     I18n.with_locale(@language.iso_code.to_sym) do
+      subject = t("mailers.export.#{method_name}.subject")
+      @body = t("mailers.export.#{method_name}.body")
+
       mail  from: @university.mail_from[:full],
             to: @user.email,
-            template_name: method_name,
-            subject: t("mailers.export.#{method_name}.subject") if should_send?(@user.email)
+            subject: subject if should_send?(@user.email)
     end
   end
 
