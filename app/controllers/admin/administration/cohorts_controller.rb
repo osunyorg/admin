@@ -20,7 +20,7 @@ class Admin::Administration::CohortsController < Admin::Administration::Applicat
         ExportMailer.admin_administration_cohorts(
           current_user,
           current_language,
-          cohorts_filters: params[:filters].to_unsafe_hash,
+          cohorts_filters: params[:filters]&.to_unsafe_hash,
           lifecycle_param: params[:lifecycle]
         ).deliver_later
         redirect_back(fallback_location: admin_administration_cohorts_path, notice: t('admin.export.processing'))

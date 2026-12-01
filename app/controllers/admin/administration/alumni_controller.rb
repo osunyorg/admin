@@ -18,7 +18,7 @@ class Admin::Administration::AlumniController < Admin::Administration::Applicati
         ExportMailer.admin_administration_alumni(
           current_user,
           current_language,
-          alumni_filters: params[:filters].to_unsafe_hash
+          alumni_filters: params[:filters]&.to_unsafe_hash
         ).deliver_later
         redirect_back(fallback_location: admin_administration_alumni_path, notice: t('admin.export.processing'))
       }

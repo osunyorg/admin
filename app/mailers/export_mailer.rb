@@ -3,10 +3,7 @@ class ExportMailer < ApplicationMailer
   default template_path: 'mailers/export'
 
   def admin_administration_alumni(user, language, alumni_filters: {})
-    @user = user
-    @language = language
-    @university = @user.university
-    merge_with_university_infos(@university, {})
+    load_base_variables(user, language)
 
     @alumni = @university.people
                 .accessible_by(@user.ability)
@@ -15,13 +12,10 @@ class ExportMailer < ApplicationMailer
                 .includes(:cohorts)
                 .ordered(@language)
 
-    xlsx = render_to_string(
+    render_and_attach_xlsx(
       template: "admin/administration/alumni/index",
-      formats: [:xlsx],
-      handlers: [:axlsx],
-      layout: false
+      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
     )
-    attachments["alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"] = xlsx
 
     I18n.with_locale(@language.iso_code.to_sym) do
       mail  from: @university.mail_from[:full],
@@ -31,10 +25,7 @@ class ExportMailer < ApplicationMailer
   end
 
   def admin_administration_cohorts(user, language, cohorts_filters: {}, lifecycle_param: nil)
-    @user = user
-    @language = language
-    @university = @user.university
-    merge_with_university_infos(@university, {})
+    load_base_variables(user, language)
 
     @cohorts = @university.administration_cohorts
                 .accessible_by(@user.ability)
@@ -42,18 +33,34 @@ class ExportMailer < ApplicationMailer
                 .at_lifecycle(lifecycle_param, @language)
                 .ordered(@language)
 
-    xlsx = render_to_string(
+    render_and_attach_xlsx(
       template: "admin/administration/cohorts/index",
-      formats: [:xlsx],
-      handlers: [:axlsx],
-      layout: false
+      filename: "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
     )
-    attachments["cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"] = xlsx
 
     I18n.with_locale(@language.iso_code.to_sym) do
       mail  from: @university.mail_from[:full],
             to: @user.email,
             subject: t('mailers.export.admin_administration_cohorts.subject') if should_send?(@user.email)
     end
+  end
+
+  private
+
+  def load_base_variables(user, language)
+    @user = user
+    @language = language
+    @university = @user.university
+    merge_with_university_infos(@university, {})
+  end
+
+  def render_and_attach_xlsx(template:, filename:)
+    xlsx = render_to_string(
+      template: template,
+      formats: [:xlsx],
+      handlers: [:axlsx],
+      layout: false
+    )
+    attachments[filename] = xlsx
   end
 end
