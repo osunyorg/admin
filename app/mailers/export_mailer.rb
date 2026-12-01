@@ -45,6 +45,28 @@ class ExportMailer < ApplicationMailer
     end
   end
 
+  def admin_communication_extranet_alumni(user, language, alumni_filters: {}, extranet: nil)
+    load_base_variables(user, language)
+    @extranet = extranet
+    @alumni = @extranet.alumni
+                       .filter_by(alumni_filters, @language)
+                       .for_alumni_account(alumni_filters&.dig(:for_alumni_account), @extranet)
+                       .alumni
+                       .includes(:cohorts)
+                       .ordered(@language)
+
+    render_and_attach_xlsx(
+      template: "admin/communication/extranets/alumni/index",
+      filename: "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
+    )
+
+    I18n.with_locale(@language.iso_code.to_sym) do
+      mail  from: @university.mail_from[:full],
+            to: @user.email,
+            subject: t('mailers.export.admin_communication_extranet_alumni.subject') if should_send?(@user.email)
+    end
+  end
+
   private
 
   def load_base_variables(user, language)

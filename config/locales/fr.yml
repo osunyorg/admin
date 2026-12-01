@@ -523,6 +523,9 @@ fr:
       admin_administration_cohorts:
         body: Veuillez trouver en pièce jointre votre export de promotions.
         subject: Votre export de promotions est prêt
+      admin_communication_extranet_alumni:
+        body: Veuillez trouver en pièce jointre votre export d'alumni.
+        subject: Votre export d'alumni est prêt
     extranet:
       invitation_messages:
         automatic:

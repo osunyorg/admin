@@ -523,6 +523,9 @@ en:
       admin_administration_cohorts:
         body: Please find attached your cohorts export.
         subject: Your cohorts export is ready
+      admin_communication_extranet_alumni:
+        body: Please find attached your alumni export.
+        subject: Your alumni export is ready
     extranet:
       invitation_messages:
         automatic:
