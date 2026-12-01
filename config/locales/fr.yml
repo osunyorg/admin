@@ -169,6 +169,8 @@ fr:
       one: 1 élément
       other: "%{count} éléments"
       zero: Aucun élément
+    export:
+      processing: Votre export est en cours de traitement. Vous recevrez un courriel pour le télécharger.
     footer:
       signature: osuny, un commun numérique d’intérêt général
     i18n:
@@ -514,6 +516,10 @@ fr:
     subtitle: Vous devez être authentifié pour continuer
   look_feel: Look & feel
   mailers:
+    export:
+      admin_administration_alumni:
+        body: Veuillez trouver en pièce jointre votre export d'alumni.
+        subject: Votre export d'alumni est prêt
     extranet:
       invitation_messages:
         automatic:

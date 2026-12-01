@@ -6,18 +6,21 @@ class Admin::Administration::AlumniController < Admin::Administration::Applicati
   include Admin::Localizable
 
   def index
-    @alumni = @alumni.filter_by(params[:filters], current_language)
-                     .alumni
-                     .ordered(current_language)
     respond_to do |format|
       format.html {
-        @alumni = @alumni.page(params[:page])
+        @alumni = @alumni.filter_by(params[:filters], current_language)
+                     .alumni
+                     .ordered(current_language)
+                     .page(params[:page])
         breadcrumb
       }
       format.xlsx {
-        @alumni = @alumni.includes(:cohorts)
-        filename = "alumni-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
-        response.headers['Content-Disposition'] = "attachment; filename=#{filename}"
+        ExportMailer.admin_administration_alumni(
+          current_user,
+          current_language,
+          alumni_filters: params[:filters].to_unsafe_h
+        ).deliver_later
+        redirect_back(fallback_location: admin_administration_alumni_path, notice: t('admin.export.processing'))
       }
     end
   end
