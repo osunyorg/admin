@@ -20,9 +20,7 @@ class ApplicationMailer < ActionMailer::Base
   end
 
   def should_send?(email)
-    email.present? && (
-      Rails.env.production? ||
-      email.end_with?(*Rails.application.config.internal_domains)
-    )
+    return false unless email.present?
+    Rails.env.production? || email.end_with?(*Rails.application.config.internal_domains)
   end
 end
