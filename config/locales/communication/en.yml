@@ -794,9 +794,9 @@ en:
           description_non_university: Library of all downloadable files used in this osuny instance
           title: Files
         media:
-          description: Library of all the photos used in this osuny instance
-          description_non_university: Library of all the photos used in this osuny instance
-          title: Photos
+          description: Library of all the photos and illustrations used in this osuny instance
+          description_non_university: Library of all the photos and illustrations used in this osuny instance
+          title: Images
         website:
           description: Public spaces for the dissemination of information, ecologically sober and accessible to people with disabilities
           description_non_university: Public spaces for the dissemination of information, ecologically sober and accessible to people with disabilities
