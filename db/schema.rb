@@ -1685,7 +1685,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_03_180244) do
     t.integer "years_before_archive_content", default: 3
     t.boolean "feature_hourly_publication", default: false
     t.datetime "in_production_at"
-    t.integer "hosting", default: 1, null: false
+    t.integer "hosting", default: 5, null: false
     t.text "apache_config_custom_content"
     t.boolean "feature_unpublication_date", default: false
     t.uuid "synchronization_locked_by_id"
