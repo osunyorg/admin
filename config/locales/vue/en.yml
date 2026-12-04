@@ -111,8 +111,8 @@ en:
               text: "The image sent is far too heavy, it weights {size}MB! osuny manages all images under {max}MB automatically. When your image is bigger than that, you need to reduce them before upload. You might use a tool like <a href=\"https://www.iloveimg.com/fr\" target=\"_blank\" rel=\"noreferrer\">iLoveIMG</a>."
               title: Image too heavy
           picker:
-            button: Choose from photo library
-            title: Photo library
+            button: Choose from image library
+            title: Image library
           remove: Remove image
           title: Image
       selectedObjects:
@@ -148,8 +148,8 @@ en:
           placeholder: Search
         sort: Sort
       results:
-        nothing: 
-          title: There is nothing here, nothing at all. 
+        nothing:
+          title: There is nothing here, nothing at all.
           text: "Robert Fludd’s black square representing the nothingness that was prior to the universe, from his Utriusque Cosmi (1617). <br>Source: <a href=\"https://pdimagearchive.org/images/6e25e710-eb2a-4fda-8bb5-d87348e14406/\" target=\"_blank\">Public Domain Image Archive</a>"
     timeSlots:
       add: Add a time slot
