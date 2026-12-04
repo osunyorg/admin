@@ -74,7 +74,7 @@ wb.add_worksheet(name: "index") do |sheet|
 
   @cohorts.each do |cohort|
     cohort.people.each do |alumnus|
-      alumnus_l10n = alumnus.best_localization_for(current_language)
+      alumnus_l10n = alumnus.best_localization_for(@language)
       infos = [
         alumnus.id,
         alumnus_l10n.first_name,
@@ -101,13 +101,13 @@ wb.add_worksheet(name: "index") do |sheet|
         alumnus_l10n.linkedin,
         alumnus_l10n.mastodon,
 
-        alumnus.categories.map { |category| category.to_s_in(current_language) }.join('|'),
+        alumnus.categories.map { |category| category.to_s_in(@language) }.join('|'),
 
         cohort.school_id,
-        cohort.school.to_s_in(current_language),
+        cohort.school.to_s_in(@language),
         cohort.program_id,
-        cohort.program.to_s_in(current_language),
-        cohort.academic_year.to_s_in(current_language)
+        cohort.program.to_s_in(@language),
+        cohort.academic_year.to_s_in(@language)
       ]
 
       sheet.add_row infos, types: types
