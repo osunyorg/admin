@@ -97,6 +97,9 @@
     <%= osuny_panel Research::Laboratory.model_name.human(count: 2) do %>
       <%= render 'admin/research/laboratories/list', laboratories: @person.laboratories.ordered(current_language) %>
     <% end if @person.laboratories.any? %>
+    <%= osuny_panel Administration::Cohort.model_name.human(count: 2) do %>
+      <%= render 'admin/administration/cohorts/list', cohorts: @person.cohorts.ordered(current_language) %>
+    <% end if @person.is_alumnus? && @person.cohorts.any? %>
     <%= render 'admin/application/connections/list', about: @person %>
   </div>
 </div>
