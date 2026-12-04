@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_164048) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_03_180244) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "pg_stat_statements"
@@ -1962,6 +1962,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_164048) do
     t.uuid "process_id"
     t.interval "duration"
     t.index ["active_job_id", "created_at"], name: "index_good_job_executions_on_active_job_id_and_created_at"
+    t.index ["created_at"], name: "index_good_job_executions_on_created_at"
     t.index ["process_id", "created_at"], name: "index_good_job_executions_on_process_id_and_created_at"
     t.index ["scheduled_at"], name: "index_good_job_executions_on_scheduled_at"
   end

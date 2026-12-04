@@ -7,7 +7,7 @@ module Filterable
   end
 
   class_methods do
-    # Keep a registry of scope names 
+    # Keep a registry of scope names
     def scope(name, body, &block)
       scope_names << name.to_s
       super
@@ -15,7 +15,8 @@ module Filterable
 
     def filter_by(params, language)
       return all unless params
-      params.to_unsafe_hash.reduce(all) do |scope, (name, value)|
+      hash = params.is_a?(ActionController::Parameters) ? params.to_unsafe_hash : params
+      hash.reduce(all) do |scope, (name, value)|
         filter_by_scope(scope, name, value, language)
       end
     end

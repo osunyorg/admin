@@ -36,6 +36,10 @@ module User::WithRoles
       roles.keys - ['contributor', 'author', 'website_manager']
     end
 
+    def ability
+      @ability ||= Ability.for(self)
+    end
+
     def managed_roles
       User.roles.map do |role_name, role_id|
         next if role_id > User.roles[role]

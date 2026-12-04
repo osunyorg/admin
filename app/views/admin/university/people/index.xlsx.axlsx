@@ -61,7 +61,7 @@ wb.add_worksheet(name: "index") do |sheet|
   sheet.add_row options, types: Array.new(types.length) { |_| :string }
 
   @people.each do |person|
-    l10n = person.best_localization_for(current_language)
+    l10n = person.best_localization_for(@language)
     infos = [
       person.id,
       l10n.first_name,
@@ -88,7 +88,7 @@ wb.add_worksheet(name: "index") do |sheet|
       l10n.linkedin,
       l10n.mastodon,
 
-      person.categories.map { |category| category.to_s_in(current_language) }.join('|')
+      person.categories.map { |category| category.to_s_in(@language) }.join('|')
     ]
 
     sheet.add_row infos, types: types

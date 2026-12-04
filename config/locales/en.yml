@@ -169,6 +169,8 @@ en:
       one: 1 element
       other: "%{count} elements"
       zero: No element
+    export:
+      processing: Your export is processing. You will receive an email to download it.
     footer:
       signature: osuny, a public interest digital common
     i18n:
@@ -514,6 +516,25 @@ en:
     subtitle: Sign in to your account to continue
   look_feel: Look & feel
   mailers:
+    export:
+      admin_administration_alumni:
+        body: Please find attached your alumni export.
+        subject: Your alumni export is ready
+      admin_administration_cohorts:
+        body: Please find attached your cohorts export.
+        subject: Your cohorts export is ready
+      admin_communication_extranet_alumni:
+        body: Please find attached your alumni export.
+        subject: Your alumni export is ready
+      admin_university_organizations:
+        body: Please find attached your organizations export.
+        subject: Your organizations export is ready
+      admin_university_people:
+        body: Please find attached your people export.
+        subject: Your people export is ready
+      server_optin_users:
+        body: Please find attached your newsletter opt-in users export.
+        subject: Your users export is ready
     extranet:
       invitation_messages:
         automatic:

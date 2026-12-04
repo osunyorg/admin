@@ -795,9 +795,9 @@ fr:
           description_non_university: Bibliothèque de fichiers regroupant l'intégralité des fichiers téléchargeables
           title: Fichiers
         media:
-          description: Bibliothèque de photos regroupant l'intégralité des images utilisés dans le système
-          description_non_university: Bibliothèque de photos regroupant l'intégralité des images utilisés dans le système
-          title: Photos
+          description: Bibliothèque d'images regroupant l'intégralité des photos et illustrations utilisées dans le système
+          description_non_university: Bibliothèque d'images regroupant l'intégralité des photos et illustrations utilisées dans le système
+          title: Images
         website:
           description: Espaces publics de diffusion d'information, sobre sur le plan écologique et accessible aux personnes en situation de handicap
           description_non_university: Espaces publics de diffusion d'information, sobre sur le plan écologique et accessible aux personnes en situation de handicap

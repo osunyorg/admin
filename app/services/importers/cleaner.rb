@@ -11,12 +11,12 @@ module Importers
     def self.clean_string(string)
       string = string.to_s
       string = string.gsub('&nbsp;', ' ')
-      string = string.gsub('&amp;', '&')
+      string = CGI.unescapeHTML(string) # &amp; => & ; &quot; => " ...
       string = ActionView::Base.full_sanitizer.sanitize string
       string = remove_control_chars string
       string
     end
-  
+
     def self.clean_html(html)
       # invalid byte sequence in UTF-8
       # https://stackoverflow.com/questions/32826781/invalid-byte-sequence-in-utf-8-when-sanitizing-wordpress-export-content
@@ -52,7 +52,7 @@ module Importers
     end
 
     protected
-  
+
     def self.remove_control_chars(string)
       # Control chars & LSEP are invisible or hard to detect
       string = string.delete(" ", "&#8232;", "&#x2028;", "")
