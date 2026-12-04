@@ -6,7 +6,8 @@ module Education::Program::WithAlumni
                class_name: 'Administration::Cohort'
                alias_method :cohorts, :administration_cohorts
 
-    has_many   :alumni,
+    # distinct : une personne dans plusieurs promotions de la formation n'apparaît qu'une fois (comme pour l'école)
+    has_many   :alumni, -> { distinct },
                through: :administration_cohorts,
                source: :people
                alias_method :university_person_alumni, :alumni

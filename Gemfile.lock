@@ -281,7 +281,7 @@ GEM
       logger
     execjs (2.10.2)
       json (>= 2)
-    faceted_search (3.6.4)
+    faceted_search (4.1.0)
       font-awesome-sass
       rails (>= 5.2.0)
     faraday (2.15.1)

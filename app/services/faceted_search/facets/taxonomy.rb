@@ -17,36 +17,30 @@ module FacetedSearch
       l10n.to_s
     end
 
+    # Chargées une seule fois : any? et each dans les partials ne relancent pas de requête
     def values
-      descendants.ordered(language)
+      @values ||= descendants.ordered(language).load
     end
 
-    # INNER JOIN "university_organizations_categories" "university_organizations_categories_01234567-89ab-cdef-0123-4567890abcde"
-    #   ON "university_organizations_categories_01234567-89ab-cdef-0123-4567890abcde"."organization_id" = "university_organizations"."id"
-    # WHERE "university_organizations_categories_01234567-89ab-cdef-0123-4567890abcde"."category_id" IN (?)
+    # Semi-jointure plutôt qu'une jointure : les lignes ne sont pas multipliées
+    # (faceted_search 4 n'ajoute plus de DISTINCT), et plusieurs taxonomies se combinent sans alias.
+    # WHERE "university_organizations"."id" IN (
+    #   SELECT "university_organization_categories_organizations"."organization_id"
+    #   FROM "university_organization_categories_organizations"
+    #   WHERE "university_organization_categories_organizations"."category_id" IN (...)
+    # )
     def add_scope(scope)
       return scope if params_array.blank?
-
-      scope
-        .joins("
-          INNER JOIN \"#{association_join_table_name}\" \"#{association_join_table_name_alias}\"
-            ON \"#{association_join_table_name_alias}\".\"#{join_table_foreign_key}\" = \"#{table_name}\".\"id\"
-        ")
-        .where(
-          "\"#{association_join_table_name_alias}\".\"#{join_table_association_foreign_key}\" IN (?)",
-          params_array
-        )
+      join_table = Arel::Table.new(association_join_table_name)
+      ids = join_table.project(join_table[join_table_foreign_key])
+                      .where(join_table[join_table_association_foreign_key].in(params_array))
+      scope.where(scope.klass.arel_table[:id].in(ids))
     end
 
     protected
 
     def categories_class
       taxonomy.class
-    end
-
-    # university_organizations
-    def table_name
-      @facets.model.klass.table_name
     end
 
     def habtm_reflection
@@ -66,11 +60,6 @@ module FacetedSearch
     # university_organizations_categories
     def association_join_table_name
       @association_join_table_name ||= habtm_reflection.join_table
-    end
-
-    # university_organizations_categories_01234567-89ab-cdef-0123-4567890abcde
-    def association_join_table_name_alias
-      @association_join_table_name_alias ||= "#{association_join_table_name}_#{taxonomy.id}"
     end
 
     def descendants

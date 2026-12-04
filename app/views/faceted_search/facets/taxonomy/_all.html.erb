@@ -12,7 +12,8 @@
           <%= render 'faceted_search/link',
                      display_value: display_value,
                      path: facet.facets.path_for(facet, identifier) + anchor,
-                     searchable: facet.searchable %>
+                     searchable: facet.searchable,
+                     selectable: facet.value_selectable?(identifier) %>
         </li>
       <% end %>
     </ol>
