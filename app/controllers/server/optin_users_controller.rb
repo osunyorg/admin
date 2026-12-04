@@ -1,20 +1,23 @@
 class Server::OptinUsersController < Server::ApplicationController
 
   def index
-    @users = User.filter_by(params[:filters], current_language)
-                 .select(:email)
-                 .distinct
-                 .where(optin_newsletter: true)
-                 .order(:email)
-
     respond_to do |format|
       format.html {
-        @users = @users.page(params[:page])
+        @users = User.filter_by(params[:filters], current_language)
+                     .select(:email)
+                     .distinct
+                     .where(optin_newsletter: true)
+                     .order(:email)
+                     .page(params[:page])
         breadcrumb
       }
       format.xlsx {
-        filename = "optin-users-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
-        response.headers['Content-Disposition'] = "attachment; filename=#{filename}"
+        ExportMailer.server_optin_users(
+          current_user,
+          current_language,
+          optin_users_filters: params[:filters]&.to_unsafe_hash
+        ).deliver_later
+        redirect_back(fallback_location: server_optin_users_path, notice: t('admin.export.processing'))
       }
     end
   end

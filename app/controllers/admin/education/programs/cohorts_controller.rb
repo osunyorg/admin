@@ -4,19 +4,23 @@ class Admin::Education::Programs::CohortsController < Admin::Education::Programs
   include Admin::Localizable
 
   def index
-    @filtered = @cohorts.filter_by(params[:filters], current_language)
-    @cohorts = @filtered.at_lifecycle(params[:lifecycle], current_language)
-                        .ordered
-
     respond_to do |format|
       format.html {
-        @cohorts = @cohorts.page(params[:page])
+        @filtered = @cohorts.filter_by(params[:filters], current_language)
+        @cohorts = @filtered.at_lifecycle(params[:lifecycle], current_language)
+                            .ordered
+                            .page(params[:page])
         breadcrumb
       }
       format.xlsx {
-        filename = "cohorts-#{Time.now.strftime("%Y%m%d%H%M%S")}.xlsx"
-        response.headers['Content-Disposition'] = "attachment; filename=#{filename}"
-        render "admin/administration/cohorts/index"
+        ExportMailer.admin_education_program_cohorts(
+          current_user,
+          current_language,
+          cohorts_filters: params[:filters]&.to_unsafe_hash,
+          lifecycle_param: params[:lifecycle],
+          program: @program
+        ).deliver_later
+        redirect_back(fallback_location: admin_education_program_cohorts_path(@program), notice: t('admin.export.processing'))
       }
     end
   end
