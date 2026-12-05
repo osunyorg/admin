@@ -1,5 +1,5 @@
 class Communication::Website::SynchronizeListBlocksJob < ApplicationJob
-  queue_as :whales
+  queue_as :elephants
 
   def perform(website, template_kind)
     abouts(website, template_kind).each do |about|

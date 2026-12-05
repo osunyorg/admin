@@ -1,5 +1,5 @@
 class Communication::Website::DestroyWebsiteJob < ApplicationJob
-  queue_as :whales
+  queue_as :elephants
 
   OBJECTS_NOT_PARANOID = [
       Communication::Website::Agenda::Category::Localization,
