@@ -1,6 +1,9 @@
 namespace :app do
   desc 'Fix things'
   task fix: :environment do
+    # Retour à 3 animaux : les jobs en attente dans les files supprimées sont redirigés
+    GoodJob::Job.where(queue_name: ['whales', 'donkeys'], finished_at: nil)
+                .update_all(queue_name: 'elephants')
   end
 
   namespace :kelmscott do

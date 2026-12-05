@@ -1,5 +1,5 @@
 class Communication::File::SynchronizeWithFileServerJob < ApplicationJob
-  queue_as :donkeys
+  queue_as :cats
 
   def perform(file_localization)
     file_localization.sync_to_file_server_safely

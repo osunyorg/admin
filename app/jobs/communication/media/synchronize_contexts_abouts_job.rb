@@ -1,5 +1,5 @@
 class Communication::Media::SynchronizeContextsAboutsJob < ApplicationJob
-  queue_as :whales
+  queue_as :elephants
 
   def perform(media)
     abouts(media).each do |about|

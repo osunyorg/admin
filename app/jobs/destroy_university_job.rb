@@ -1,5 +1,5 @@
 class DestroyUniversityJob < ApplicationJob
-  queue_as :whales
+  queue_as :elephants
 
   def perform(university)
     # Destroy all the websites of the university
