@@ -8,7 +8,7 @@ module Communication::Website::WithHosting
       apache: 2,
       nginx: 3,
       netlify: 4,
-      nodc: 5
+      quixot: 5
     },
     prefix: :hosted_with
 
@@ -16,8 +16,8 @@ module Communication::Website::WithHosting
   end
 
   def hosting_hint
-    if hosted_with_nodc?
-      nodc_identifier
+    if hosted_with_quixot?
+      quixot_identifier
     elsif hosted_with_deuxfleurs?
       deuxfleurs_identifier
     end

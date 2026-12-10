@@ -1,4 +1,4 @@
-class Nodc
+class Quixot
 
   S3_ENDPOINT = 'https://s3.nodc.eu'
   S3_REGION = 'eu'
@@ -18,8 +18,7 @@ class Nodc
   end
 
   def rename_bucket(host, new_identifier)
-    params = "{ \"vhost\": \"#{new_identifier}\" }"
-    response = client.patch("website/#{host}", params)
+    response = client.patch("website/#{host}", { vhost: new_identifier })
     response.status == 200
   end
 
@@ -51,11 +50,13 @@ class Nodc
 
   def client
     @client ||= Faraday.new(url: API_BASE_URL) do |faraday|
+      faraday.request :json
+
       faraday.request :aws_sigv4,
         service: API_SIGV4_SERVICE,
         region: API_SIGV4_REGION,
-        access_key_id: ENV['NODC_ACCESS_KEY_ID'],
-        secret_access_key: ENV['NODC_SECRET_ACCESS_KEY']
+        access_key_id: ENV['QUIXOT_ACCESS_KEY_ID'],
+        secret_access_key: ENV['QUIXOT_SECRET_ACCESS_KEY']
 
       faraday.response :json
     end

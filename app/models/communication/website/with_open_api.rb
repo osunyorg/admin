@@ -16,7 +16,7 @@ module Communication::Website::WithOpenApi
             identifier: { type: :string, nullable: true }
           }
         },
-        nodc: {
+        quixot: {
           type: :object,
           properties: {
             hosting: { type: :boolean },

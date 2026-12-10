@@ -174,7 +174,7 @@ module Communication::Website::WithGitRepository
   end
 
   def default_badge_url
-    return unless hosted_with_deuxfleurs? || hosted_with_nodc?
+    return unless hosted_with_deuxfleurs? || hosted_with_quixot?
     "https://github.com/#{default_github_repository}/actions/workflows/#{hosting}.yml/badge.svg"
   end
 end
