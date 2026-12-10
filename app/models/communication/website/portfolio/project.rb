@@ -33,6 +33,7 @@ class Communication::Website::Portfolio::Project < ApplicationRecord
   include AsDirectObject
   include Autosortable
   include Duplicable
+  include Federated
   include Filterable
   include Categorizable # Must be loaded after Filterable to be filtered by categories
   include GeneratesGitFiles

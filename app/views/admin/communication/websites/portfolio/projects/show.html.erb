@@ -43,6 +43,7 @@
           <%= t('admin.communication.website.portfolio.projects.in', categories: category_names.join(', ')) %>
         <% end %>
       </p>
+      <%= render 'admin/communication/websites/federations/show', about: @project %>
       <%= render 'admin/application/permalinks/redirects', about: @l10n %>
     <% end %>
   </div>
