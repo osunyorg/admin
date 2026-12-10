@@ -50,12 +50,14 @@ class Quixot
 
   def client
     @client ||= Faraday.new(url: API_BASE_URL) do |faraday|
+      faraday.request :json
+
       faraday.request :aws_sigv4,
         service: API_SIGV4_SERVICE,
         region: API_SIGV4_REGION,
         access_key_id: ENV['QUIXOT_ACCESS_KEY_ID'],
         secret_access_key: ENV['QUIXOT_SECRET_ACCESS_KEY']
-      faraday.request :json
+
       faraday.response :json
     end
   end
