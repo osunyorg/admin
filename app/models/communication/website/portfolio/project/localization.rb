@@ -66,6 +66,8 @@ class Communication::Website::Portfolio::Project::Localization < ApplicationReco
               class_name: 'Communication::Website',
               foreign_key: :communication_website_id
 
+  alias :project :about
+
   has_summernote :summary
 
   validates :title, presence: true
@@ -74,13 +76,14 @@ class Communication::Website::Portfolio::Project::Localization < ApplicationReco
   scope :latest, -> { published.order(updated_at: :desc).limit(5) }
 
   def should_sync_to?(website)
-    website.id == communication_website_id &&
+    project.allowed_in?(website) &&
     website.active_language_ids.include?(language_id) &&
     published?
   end
 
   def git_path_relative
-    "projects/#{about.from_day.year}/#{slug}.html"
+    federation_suffix = project.suffix_in(website)
+    "projects/#{about.from_day.year}/#{slug}#{federation_suffix}.html"
   end
 
   def template_static

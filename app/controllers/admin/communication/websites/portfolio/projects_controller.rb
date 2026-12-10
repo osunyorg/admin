@@ -107,6 +107,7 @@ class Admin::Communication::Websites::Portfolio::ProjectsController < Admin::Com
     .permit(
       :from_day, :full_width, :bodyclass,
       category_ids: [],
+      destination_website_ids: [],
       localizations_attributes: [
         :id, :title, :subtitle, :meta_description, :summary,
         :published, :published_at, :slug,

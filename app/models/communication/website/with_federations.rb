@@ -44,12 +44,18 @@ module Communication::Website::WithFederations
               through: :content_federations_as_destination,
               source: :about,
               source_type: "Communication::Website::Alert"
+
+    has_many  :federated_communication_website_portfolio_projects,
+              through: :content_federations_as_destination,
+              source: :about,
+              source_type: "Communication::Website::Portfolio::Project"
   end
 
   def federated_objects
     federated_communication_website_agenda_events +
     federated_communication_website_agenda_exhibitions +
     federated_communication_website_posts +
-    federated_communication_website_alerts
+    federated_communication_website_alerts +
+    federated_communication_website_portfolio_projects
   end
 end
