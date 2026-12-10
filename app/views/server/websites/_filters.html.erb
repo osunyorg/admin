@@ -60,5 +60,17 @@
                       ]
                       %>
 
+    <%= render_filter f,
+                      :select,
+                      :for_optin_quixot_migration,
+                      label: t('filters.attributes.element', element: Communication::Website.human_attribute_name('optin_quixot_migration').downcase),
+                      collection: [
+                                    { to_s: t('activerecord.attributes.communication/website.optin_quixot_migration_statuses.optin'), id: 'true' },
+                                    { to_s: t('activerecord.attributes.communication/website.optin_quixot_migration_statuses.optout'), id: 'false' },
+                                    { to_s: t('activerecord.attributes.communication/website.optin_quixot_migration_statuses.unknown'), id: 'nil' }
+                                  ],
+                      multiple: true
+                      %>
+
     <% end %>
 <% end %>

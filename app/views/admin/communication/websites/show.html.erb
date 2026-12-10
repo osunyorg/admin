@@ -21,6 +21,31 @@
   <% end %>
 <% end %>
 
+<% if @website.should_display_quixot_migration_alert?(user: current_user) %>
+  <div class="row">
+    <div class="col-lg-8">
+      <div class="alert alert-warning mb-4">
+        <div class="alert-message">
+          <h2><%= t('admin.communication.website.optin_quixot_migration_not_set.title') %></h2>
+
+          <%= t('admin.communication.website.optin_quixot_migration_not_set.text_html') %>
+          <div class="mt-4">
+            <%= link_to t('admin.communication.website.optin_quixot_migration_not_set.button_allow_optin'),
+                        [:optin_quixot_migration, :admin, @website, { optin: true }],
+                        method: :post,
+                        class: button_classes_major %>
+            <%= link_to t('admin.communication.website.optin_quixot_migration_not_set.button_disallow_optin'),
+                        [:optin_quixot_migration, :admin, @website, { optin: false }],
+                        method: :post,
+                        class: button_classes_major %>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<% end %>
+
 <div class="row gx-5">
   <% if @show_posts %>
     <div class="col-xl-6">
