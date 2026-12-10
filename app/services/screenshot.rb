@@ -1,6 +1,31 @@
 class Screenshot
   PUBLIC_API = 'https://api.microlink.io'.freeze
   PRO_API = 'https://pro.microlink.io'.freeze
+  # Pas de contrainte de hauteur, pour la pleine page
+  UNCONSTRAINED_HEIGHT = 10_000_000
+
+  # Renvoie l'image PNG (IO), réduite à `width` si elle est plus large, ou nil en cas d'échec.
+  def self.capture(url, full_page:, width: nil)
+    screenshot_url = capture_url(url, full_page)
+    return if screenshot_url.blank?
+    width.present?  ? download_and_resize(screenshot_url, width)
+                    : download(screenshot_url)
+  rescue StandardError
+    # Téléchargement ou traitement impossible
+  end
+
+  protected
+
+  def self.download(screenshot_url)
+    URI.parse(screenshot_url).open
+  end
+
+  def self.download_and_resize(screenshot_url, width)
+    image = download(screenshot_url).read
+    # size: :down ne fait que réduire, jamais agrandir
+    resized = Vips::Image.thumbnail_buffer(image, width, height: UNCONSTRAINED_HEIGHT, size: :down)
+    StringIO.new(resized.write_to_buffer('.png'))
+  end
 
   # https://microlink.io/docs/api/getting-started/overview
   # https://api.microlink.io/?url=https://www.noesya.coop&screenshot=true&meta=false&device=Macbook%20Pro%2015
@@ -18,7 +43,7 @@ class Screenshot
   #     }
   #   }
   # }
-  def self.capture(url, full_page:)
+  def self.capture_url(url, full_page)
     response = HTTParty.get(PRO_API, {
       query: {
         'url': url,
