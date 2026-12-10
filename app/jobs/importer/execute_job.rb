@@ -1,5 +1,5 @@
 class Importer::ExecuteJob < ApplicationJob
-  queue_as :default
+  queue_as :cats
 
   def perform(import)
     importer_class = "Importers::#{import.kind.camelize}".constantize

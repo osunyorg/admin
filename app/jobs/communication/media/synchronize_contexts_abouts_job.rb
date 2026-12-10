@@ -1,5 +1,6 @@
 class Communication::Media::SynchronizeContextsAboutsJob < ApplicationJob
-  queue_as :whales
+  # As of Dec 10th 2026, the media with the most contexts has 75 contexts.
+  queue_as :cats
 
   def perform(media)
     abouts(media).each do |about|
