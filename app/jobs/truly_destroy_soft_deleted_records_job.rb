@@ -62,9 +62,14 @@ class TrulyDestroySoftDeletedRecordsJob < ApplicationJob
 
   def perform
     date = Date.current - Lifecyclable::LIFECYCLE_DAYS_BEFORE_DELETION.days
-    PARANOID_MODELS.each do |model_class|
-      old_objects = model_class.only_deleted.where("deleted_at < ?", date.end_of_day)
-      old_objects.find_each &:really_destroy!
+    # Ces objets sont supprimés (soft delete) depuis des semaines : leurs parents ont déjà été
+    # touchés et régénérés au moment de la suppression. Sans no_touching, chaque pièce jointe
+    # détruite ici touche son record (souvent un site), ce qui déclenche une régénération complète.
+    ActiveRecord::Base.no_touching do
+      PARANOID_MODELS.each do |model_class|
+        old_objects = model_class.only_deleted.where("deleted_at < ?", date.end_of_day)
+        old_objects.find_each &:really_destroy!
+      end
     end
   end
 end
