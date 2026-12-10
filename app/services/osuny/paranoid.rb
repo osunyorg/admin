@@ -1,7 +1,7 @@
 class Osuny::Paranoid
 
   OBJECTS_NOT_PARANOID = [
-      Search,
+      University::SearchResult,
       Communication::Media::Context,
       Communication::Media::Localization,
       Communication::Media,

@@ -58,8 +58,8 @@ class University::SearchResult < ApplicationRecord
   scope :without_context, -> { where(website_id: nil, extranet_id: nil) }
 
   def self.remove_data_for_website(website)
-    Search.where(about_object: website).destroy_all
-    Search.where(website_id: website).destroy_all
+    University::SearchResult.where(about_object: website).destroy_all
+    University::SearchResult.where(website_id: website).destroy_all
   end
 
 end
