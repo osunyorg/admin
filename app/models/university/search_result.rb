@@ -32,7 +32,7 @@
 #  fk_rails_bab17fceaa  (university_id => universities.id)
 #
 class University::SearchResult < ApplicationRecord
-  
+
   SEARCHABLE_MODELS = [
     Communication::Extranet,
     Communication::Extranet::Document,
@@ -60,15 +60,15 @@ class University::SearchResult < ApplicationRecord
   belongs_to :website, optional: true
   belongs_to :extranet, optional: true
 
-  scope :for_text, -> (term) { 
+  scope :for_text, -> (term) {
     where(
-      "unaccent(text) ILIKE unaccent(:term)", 
+      "unaccent(text) ILIKE unaccent(:term)",
       term: "%#{sanitize_sql_like(term)}%"
     )
   }
-  scope :for_title, -> (term) { 
+  scope :for_title, -> (term) {
     where(
-      "unaccent(title) ILIKE unaccent(:term)", 
+      "unaccent(title) ILIKE unaccent(:term)",
       term: "%#{sanitize_sql_like(term)}%"
     )
   }
@@ -76,16 +76,6 @@ class University::SearchResult < ApplicationRecord
   scope :for_website, -> (website) { where(website_id: website.id) }
   scope :for_extranet, -> (extranet) { where(extranet_id: extranet.id) }
   scope :without_context, -> { where(website_id: nil, extranet_id: nil) }
-
-  def self.build_index
-    SEARCHABLE_MODELS.each do |model|
-      puts "Indexing #{model}"
-      model.find_each do |object| 
-        puts "  #{object}"
-        object.save_search_data
-      end
-    end
-  end
 
   def self.remove_data_for_website(website)
     Search.where(about_object: website).destroy_all
