@@ -1,5 +1,5 @@
 class TrulyDestroySoftDeletedRecordsJob < ApplicationJob
-  queue_as :default
+  queue_as :elephants
 
   PARANOID_MODELS = [
     ActiveStorage::Attachment,

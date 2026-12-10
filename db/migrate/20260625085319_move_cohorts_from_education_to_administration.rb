@@ -23,7 +23,7 @@ class MoveCohortsFromEducationToAdministration < ActiveRecord::Migration[8.1]
     Communication::Website::Connection
       .where(indirect_object_type: "Education::Cohort::Localization")
       .update_all(indirect_object_type: "Administration::Cohort::Localization")
-    Search
+    University::SearchResult
       .where(about_object_type: "Education::Cohort")
       .update_all(
         about_object_type: "Administration::Cohort",
@@ -55,7 +55,7 @@ class MoveCohortsFromEducationToAdministration < ActiveRecord::Migration[8.1]
     Communication::Website::Connection
       .where(indirect_object_type: "Administration::Cohort::Localization")
       .update_all(indirect_object_type: "Education::Cohort::Localization")
-    Search
+    University::SearchResult
       .where(about_object_type: "Administration::Cohort")
       .update_all(
         about_object_type: "Education::Cohort",

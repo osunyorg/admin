@@ -23,7 +23,7 @@ class MoveAcademicYearsFromEducationToAdministration < ActiveRecord::Migration[8
     Communication::Website::Connection
       .where(indirect_object_type: "Education::AcademicYear::Localization")
       .update_all(indirect_object_type: "Administration::AcademicYear::Localization")
-    Search
+    University::SearchResult
       .where(about_object_type: "Education::AcademicYear")
       .update_all(
         about_object_type: "Administration::AcademicYear",
@@ -58,7 +58,7 @@ class MoveAcademicYearsFromEducationToAdministration < ActiveRecord::Migration[8
     Communication::Website::Connection
       .where(indirect_object_type: "Administration::AcademicYear::Localization")
       .update_all(indirect_object_type: "Education::AcademicYear::Localization")
-    Search
+    University::SearchResult
       .where(about_object_type: "Administration::AcademicYear")
       .update_all(
         about_object_type: "Education::AcademicYear",

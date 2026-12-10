@@ -1,4 +1,5 @@
 class Communication::Website::SynchronizeListBlocksJob < ApplicationJob
+  # This job can load a lot of objects, thus the whales queue
   queue_as :whales
 
   DELAY = 5.minutes
