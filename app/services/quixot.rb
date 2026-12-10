@@ -18,8 +18,7 @@ class Quixot
   end
 
   def rename_bucket(host, new_identifier)
-    params = "{ \"vhost\": \"#{new_identifier}\" }"
-    response = client.patch("website/#{host}", params)
+    response = client.patch("website/#{host}", { vhost: new_identifier })
     response.status == 200
   end
 
@@ -56,7 +55,7 @@ class Quixot
         region: API_SIGV4_REGION,
         access_key_id: ENV['QUIXOT_ACCESS_KEY_ID'],
         secret_access_key: ENV['QUIXOT_SECRET_ACCESS_KEY']
-
+      faraday.request :json
       faraday.response :json
     end
   end
