@@ -33,26 +33,6 @@
 #
 class University::SearchResult < ApplicationRecord
 
-  SEARCHABLE_MODELS = [
-    Communication::Extranet,
-    Communication::Extranet::Document,
-    Communication::Extranet::Post,
-    Communication::Website,
-    Communication::Website::Page,
-    Communication::Website::Post,
-    Communication::Website::Agenda::Event,
-    Communication::Website::Portfolio::Project,
-    Education::Diploma,
-    Education::Program,
-    Education::School,
-    Research::Journal,
-    Research::Laboratory,
-    Research::Journal::Paper,
-    Research::Journal::Volume,
-    University::Organization,
-    University::Person
-  ]
-
   belongs_to :university
   belongs_to :language
   belongs_to :about_object, polymorphic: true
