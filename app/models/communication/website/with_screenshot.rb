@@ -35,7 +35,7 @@ module Communication::Website::WithScreenshot
     io = Screenshot.capture(url, full_page:, width:)
     return if io.nil?
     blob = ActiveStorage::Blob.create_and_upload!(
-      io:,
+      io: io,
       filename: "#{name}.png",
       content_type: 'image/png'
     )
