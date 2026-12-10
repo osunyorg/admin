@@ -3,7 +3,7 @@ namespace :app do
   task fix: :environment do
     # Retour à 4 animaux : les jobs en attente dans les files supprimées sont redirigés
     GoodJob::Job.where(queue_name: 'donkeys', finished_at: nil)
-                .update_all(queue_name: 'elephants')
+                .update_all(queue_name: 'cats')
   end
 
   namespace :kelmscott do
