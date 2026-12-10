@@ -1,4 +1,4 @@
-name: nodc
+name: quixot
 
 on:
   push:
@@ -6,10 +6,10 @@ on:
 
 jobs:
   build_and_deploy:
-    name: Compilation du site Hugo et déploiement NoDC
+    name: Compilation du site Hugo et déploiement Quixot
     runs-on: ubuntu-latest
     concurrency:
-      group: nodc
+      group: quixot
       cancel-in-progress: true
     steps:
 
@@ -36,11 +36,11 @@ jobs:
     - name: Compilation du site
       run: yarn osuny build
 
-    - name: Déploiement NoDC
-      run: npx --package=quixcli --yes quix deploy <%= @website.nodc_identifier %> public/ --yes
+    - name: Déploiement Quixot
+      run: npx --package=quixcli --yes quix deploy <%= @website.quixot_identifier %> public/ --yes
       env:
-        AWS_ACCESS_KEY_ID: ${{ secrets.NODC_ACCESS_KEY }}
-        AWS_SECRET_ACCESS_KEY: ${{ secrets.NODC_SECRET }}
+        AWS_ACCESS_KEY_ID: ${{ secrets.QUIXOT_ACCESS_KEY }}
+        AWS_SECRET_ACCESS_KEY: ${{ secrets.QUIXOT_SECRET }}
 
     - name: Notification Slack en cas d'échecs
       uses: rtCamp/action-slack-notify@v2

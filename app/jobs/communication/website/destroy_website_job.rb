@@ -54,7 +54,7 @@ class Communication::Website::DestroyWebsiteJob < ApplicationJob
            .find_each(&:really_destroy!)
     end
     website.deuxfleurs_destroy_bucket if website.hosted_with_deuxfleurs?
-    website.nodc_destroy_bucket if website.hosted_with_nodc?
+    website.quixot_destroy_bucket if website.hosted_with_quixot?
     website.destroy
   end
 

@@ -176,8 +176,8 @@ fr:
         languages: Langues
         locked_at: Verrouillé pour les background jobs à
         name: Nom
-        nodc_identifier: Identifiant NoDC
         plausible_url: Tableau de bord Plausible
+        quixot_identifier: Identifiant Quixot
         repository: Référentiel
         showcase_tags: Mots-clés
         social: Réseaux sociaux
@@ -966,11 +966,11 @@ fr:
           deuxfleurs: Deuxfleurs
           netlify: Netlify
           nginx: Nginx
-          nodc: NoDC
+          quixot: Quixot
           undefined: Non défini
         kelmscott_sync_method:
           dxfl: dxfl
-          quix: quix (NoDC)
+          quix: quix
           rsync: rsync
           s3: S3
           sftp: SFTP

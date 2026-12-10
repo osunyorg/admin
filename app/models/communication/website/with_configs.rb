@@ -12,8 +12,8 @@ module Communication::Website::WithConfigs
         :development_config,
         :netlify_config,
         :nginx_config,
-        :nodc_config,
-        :nodc_workflow,
+        :quixot_config,
+        :quixot_workflow,
         :production_config,
         :robots_txt
       ]
@@ -31,8 +31,8 @@ module Communication::Website::WithConfigs
       config_deuxfleurs_config,
       config_netlify_config,
       config_nginx_config,
-      config_nodc_config,
-      config_nodc_workflow,
+      config_quixot_config,
+      config_quixot_workflow,
       config_robots_txt,
     ].compact
   end
@@ -87,14 +87,14 @@ module Communication::Website::WithConfigs
     @config_nginx_config ||= Communication::Website::Configs::NginxConfig.find(id)
   end
 
-  def config_nodc_config
-    return unless hosted_with_nodc?
-    @config_nodc_config ||= Communication::Website::Configs::NodcConfig.find(id)
+  def config_quixot_config
+    return unless hosted_with_quixot?
+    @config_quixot_config ||= Communication::Website::Configs::QuixotConfig.find(id)
   end
 
-  def config_nodc_workflow
-    return unless hosted_with_nodc? && !kelmscott_active?
-    @config_nodc_workflow ||= Communication::Website::Configs::NodcWorkflow.find(id)
+  def config_quixot_workflow
+    return unless hosted_with_quixot? && !kelmscott_active?
+    @config_quixot_workflow ||= Communication::Website::Configs::QuixotWorkflow.find(id)
   end
 
   def config_robots_txt
