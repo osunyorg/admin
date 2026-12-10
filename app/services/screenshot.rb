@@ -14,6 +14,8 @@ class Screenshot
     # Téléchargement ou traitement impossible
   end
 
+  protected
+
   def self.download(screenshot_url)
     URI.parse(screenshot_url).open
   end
@@ -62,6 +64,4 @@ class Screenshot
       # In case of service unavailable, we get here because it's not json
     end
   end
-
-  private_class_method :download, :download_and_resize, :capture_url
 end

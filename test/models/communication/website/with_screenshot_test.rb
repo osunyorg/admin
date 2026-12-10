@@ -27,7 +27,7 @@ class Communication::Website::WithScreenshotTest < ActiveSupport::TestCase
     assert website_with_github.reload.screenshot.attached?
     assert website_with_github.screenshot_full_page.attached?
     assert website_with_github.screenshot.blob.analyzed?
-    # Le cache de la vitrine est invalidé
+    # Le cache du showcase est invalidé
     assert website_with_github.updated_at > updated_at_before
     # Remplacement des captures existantes
     assert_no_enqueued_jobs only: jobs do
