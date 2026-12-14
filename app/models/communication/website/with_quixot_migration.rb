@@ -7,11 +7,10 @@ module Communication::Website::WithQuixotMigration
     }
   end
 
-  def should_display_quixot_migration_alert?(user:)
+  def should_display_quixot_migration_alert?(user)
     in_production? &&
     hosted_with_deuxfleurs? &&
     optin_quixot_migration.nil? &&
-    user &&
     user.ability.can?(:update, self)
   end
 end
