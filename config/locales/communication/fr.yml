@@ -632,7 +632,7 @@ fr:
         optin_quixot_migration_not_set:
           button_allow_optin: Oui, je souhaite migrer sur Quixot
           button_disallow_optin: Non, je souhaite rester sur Deuxfleurs
-          text_html: <p>Faisant suite à l'espace de prototypage de Deuxfleurs, Quixot est une coopérative orientée sur la prestation d'hébergement sans datacenter. Même architecture, même souveraineté.</p><p>Plus d'infos dans <a href="https://www.osuny.org/actualites/2026-12-14-souverainete-quixot-est-le-nouvel-hebergement-par-defaut-des-sites/" target="_blank">cette actualité</a></p>
+          text_html: <p>Faisant suite à l'espace de prototypage de Deuxfleurs, Quixot est une coopérative orientée sur la prestation d'hébergement sans datacenter. Même architecture, même souveraineté. À noter que Deuxfleurs reste pleinement opérationnel.</p><p>Plus d'infos dans <a href="https://www.osuny.org/actualites/2026-12-14-souverainete-quixot-est-le-nouvel-hebergement-par-defaut-des-sites/" target="_blank">cette actualité</a></p>
           title: Souhaitez-vous migrer votre site sur l'infrastructure de Quixot ?
           updated: Votre souhait a bien été enregistré.
         page:

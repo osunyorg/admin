@@ -632,7 +632,7 @@ en:
         optin_quixot_migration_not_set:
           button_allow_optin: Yes, I want to migrate on Quixot
           button_disallow_optin: No, I want to stay on Deuxfleurs
-          text_html: <p>Following Deuxfleurs's prototype phase, Quixot is a cooperative specialized in web hosting without datacenter. Same architecture, same sovereignty.</p><p>More info in <a href="https://www.osuny.org/actualites/2026-12-14-souverainete-quixot-est-le-nouvel-hebergement-par-defaut-des-sites/" target="_blank">this post <i>(in French)</i></a></p>
+          text_html: <p>Following Deuxfleurs's prototype phase, Quixot is a cooperative specialized in web hosting without datacenter. Same architecture, same sovereignty. Please note that Deuxfleurs stays fully operational.</p><p>More info in <a href="https://www.osuny.org/actualites/2026-12-14-souverainete-quixot-est-le-nouvel-hebergement-par-defaut-des-sites/" target="_blank">this post <i>(in French)</i></a></p>
           title: Do you want to migrate your website to the Quixot infrastructure?
           updated: Your preference has been saved.
         page:
