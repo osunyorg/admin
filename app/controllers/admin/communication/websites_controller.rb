@@ -139,6 +139,15 @@ class Admin::Communication::WebsitesController < Admin::Communication::Websites:
     redirect_to public_send(edit_path_method, { id: @about.id})
   end
 
+  def optin_quixot_migration
+    if @website.optin_quixot_migration.nil?
+      @website.update(optin_quixot_migration: params[:optin] == 'true')
+      redirect_back(fallback_location: [:admin, @website], notice: t('admin.communication.website.optin_quixot_migration_not_set.updated'))
+    else
+      redirect_back(fallback_location: [:admin, @website])
+    end
+  end
+
   def destroy
     Communication::Website::DestroyWebsiteJob.perform_later(@website)
     redirect_to admin_communication_websites_url,

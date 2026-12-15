@@ -176,6 +176,11 @@ fr:
         languages: Langues
         locked_at: Verrouillé pour les background jobs à
         name: Nom
+        optin_quixot_migration: Opt-in à la migration vers Quixot
+        optin_quixot_migration_statuses:
+          optin: Souhaité
+          optout: Non souhaité
+          unknown: Non défini
         plausible_url: Tableau de bord Plausible
         quixot_identifier: Identifiant Quixot
         repository: Référentiel
@@ -624,6 +629,12 @@ fr:
         localizations:
           fallback_hint_html: "Laisser vide pour utiliser la valeur par défaut : <i>%{master_value}</i>"
           title: Internationalisation
+        optin_quixot_migration_not_set:
+          button_allow_optin: Oui, je souhaite migrer sur Quixot
+          button_disallow_optin: Non, je souhaite rester sur Deuxfleurs
+          text_html: <p>Faisant suite à l'espace de prototypage de Deuxfleurs, Quixot est une coopérative orientée sur la prestation d'hébergement sans datacenter. Même architecture, même souveraineté.</p><p>Plus d'infos dans <a href="https://www.osuny.org/actualites/2026-12-14-souverainete-quixot-est-le-nouvel-hebergement-par-defaut-des-sites/" target="_blank">cette actualité</a></p>
+          title: Souhaitez-vous migrer votre site sur l'infrastructure de Quixot ?
+          updated: Votre souhait a bien été enregistré.
         page:
           children:
             with_blocks: Comme la page a des blocs publiés, elle n'affichera pas les pages enfants ci-dessous. Si vous voulez les afficher malgré tout, il faut utiliser un bloc Pages.

@@ -33,6 +33,7 @@
 #  kelmscott_sync_method        :integer
 #  last_sync_at                 :datetime
 #  locked_at                    :datetime
+#  optin_quixot_migration       :boolean
 #  plausible_url                :string
 #  quixot_identifier            :string
 #  quixot_secret_access_key     :string
@@ -98,6 +99,7 @@ class Communication::Website < ApplicationRecord
   include WithOpenApi
   include WithPages
   include WithQuixot
+  include WithQuixotMigration
   include WithMenus # Menus must be created after special pages, so we can fill legal menu
   include WithPlausible
   include WithProduction

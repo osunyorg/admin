@@ -16,6 +16,7 @@ namespace :communication do
       post :do_confirm_localization
       post :synchronize
       post :kelmscott_publish
+      post :optin_quixot_migration
       scope 'git-analysis' do
         get '' => 'websites/git_analysis#index', as: :git_analysis
         post '' => 'websites/git_analysis#launch'
