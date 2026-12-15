@@ -262,7 +262,7 @@ fr:
         user:
           description: Personne utilisant osuny, dotée d'un compte authentifié
           description_non_university: Personne utilisant osuny, dotée d'un compte authentifié
-          title: Utilisateur·rices
+          title: Utilisateur·rice·s
       source: Dictionnaire de l'Académie Française
       text_html: Inventaire, recensement de données et d’informations, selon un ordre méthodique qui permet de les retrouver facilement ; le support matériel de cet inventaire.
       title: Répertoire

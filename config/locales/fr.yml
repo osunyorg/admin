@@ -92,14 +92,14 @@ fr:
         programs_to_manage: Formation(s) gérée(s)
         role: Rôle
         roles:
-          admin: Administrateur
+          admin: Administrateur·rice
           alumni_manager: Responsable des alumni
-          author: Auteur
-          contributor: Contributeur
+          author: Auteur·rice
+          contributor: Contributeur·rice
           program_manager: Responsable de formation
-          server_admin: Administrateur du serveur
+          server_admin: Administrateur·rice du serveur
           teacher: Enseignant·e
-          visitor: Visiteur
+          visitor: Visiteur·rice
           website_manager: Responsable de site web
         university: Université
         websites_to_manage: Sites gérés
@@ -265,7 +265,7 @@ fr:
     will_be_published_html: "<i>%{model}</i> va bientôt être publié(e)."
   batch:
     movable:
-      confirm: Êtes-vous sûr de vouloir déplacer les éléments sélectionnés ?
+      confirm: Êtes-vous sûr·e de vouloir déplacer les éléments sélectionnés ?
       successfully_moved: Les éléments ont bien été déplacés.
       title: Déplacer la sélection
     selectable:
@@ -405,7 +405,7 @@ fr:
         title: Modification de votre compte
       new:
         title: "Inscription sur %{title}"
-      signed_up: "Bienvenue ! Vous vous êtes bien enregistré(e). Vous avez reçu un e-mail contenant un lien de confirmation. En l'absence de confirmation, votre compte cessera de fonctionner après 1 jour. Si vous n'avez pas reçu cet email pensez à vérifier votre dossier spam ou cliquez sur le bouton \"je n'ai pas reçu l'email de confirmation\" de l'écran d'identification."
+      signed_up: "Bienvenue ! Vous vous êtes bien enregistré·e. Vous avez reçu un e-mail contenant un lien de confirmation. En l'absence de confirmation, votre compte cessera de fonctionner après 1 jour. Si vous n'avez pas reçu cet email pensez à vérifier votre dossier spam ou cliquez sur le bouton \"je n'ai pas reçu l'email de confirmation\" de l'écran d'identification."
     sessions:
       new:
         title: "Bienvenue sur %{title}"
@@ -425,7 +425,7 @@ fr:
       enter_code_totp: "Pour assurer la sécurité de votre connexion, nous nous appuyons sur votre application d'authentification. Entrez ci-dessous le code à usage unique qu'elle vous indique."
       help: "Si vous rencontrez un problème, vous pouvez..."
       max_login_attempts_reached:
-        message_html: "Votre compte a été bloqué pour des raisons de sécurité.<br />Veuillez contacter un administrateur."
+        message_html: "Votre compte a été bloqué pour des raisons de sécurité.<br />Veuillez contacter un·e administrateur·rice."
         title: Maximum d'essais atteint
       resend_code: "Renvoyer le code"
       send_code_instead: "Envoyez-moi plutôt un code"
@@ -478,16 +478,16 @@ fr:
     external_link: lien externe
   import_btn: Importer
   imports:
-    deleted_user: Utilisateur supprimé
+    deleted_user: Utilisateur·rice supprimé·e
     error_msg: "Ligne %{line} : %{error}"
     errors: Erreurs
     example_file_html: Télécharger un <a href="%{link}" target="_blank">fichier d'exemple</a>
-    hint_html: "Les données doivent être au format xlsx.<br>La première ligne doit être dédiée aux en-têtes.<br>Les noms des entêtes sont obligatoires et doivent être respectés strictement.<br>Les caractères doivent être encodés en UTF-8.<br>Les champs marqués d'une astérisque sont obligatoires.<br>Le champ <i>id</i> permet de gérer le ré-import d'un fichier exporté."
+    hint_html: "Les données doivent être au format xlsx.<br>La première ligne doit être dédiée aux en-têtes.<br>Les noms des en-têtes sont obligatoires et doivent être respectés strictement.<br>Les caractères doivent être encodés en UTF-8.<br>Les champs marqués d'une astérisque sont obligatoires.<br>Le champ <i>id</i> permet de gérer le ré-import d'un fichier exporté."
     initiated_by: "Initié par :"
     number_of_lines: "Nombre de lignes dans le fichier :"
     status: "Statut :"
     still_pending: "Votre import est toujours en cours de traitement. Vous recevrez un email dès qu'il est prêt."
-  inactivity_alert: "Il semble que vous soyez resté sur la page un peu trop longtemps. Pouvez-vous ré-essayer ?"
+  inactivity_alert: "Il semble que vous soyez resté·e sur la page un peu trop longtemps. Pouvez-vous ré-essayer ?"
   internationalization:
     label: Internationalisation
   legal: Légal
@@ -506,35 +506,35 @@ fr:
     creation_alert: Cet élément n'existe pas dans votre langue d'affichage actuelle. Souhaitez-vous en créer une traduction ?
     label: Localisation
   login:
-    already_registered: Déjà inscrit ?
+    already_registered: Déjà inscrit·e ?
     already_registered_details: Connectez-vous si vous avez déjà un compte.
-    not_registered_yet: Pas encore inscrit ?
+    not_registered_yet: Pas encore inscrit·e ?
     not_registered_yet_details: Inscrivez-vous si vous n'avez pas encore de compte.
     or: ou bien
     sign_in_with_credentials: Se connecter avec ses identifiants
     sign_in_with_sso: Se connecter en SSO
-    subtitle: Vous devez être authentifié pour continuer
+    subtitle: Vous devez être authentifié·e pour continuer
   look_feel: Look & feel
   mailers:
     export:
       admin_administration_alumni:
-        body: Veuillez trouver en pièce jointre votre export d'alumni.
+        body: Veuillez trouver en pièce jointe votre export d'alumni.
         subject: Votre export d'alumni est prêt
       admin_administration_cohorts:
-        body: Veuillez trouver en pièce jointre votre export de promotions.
+        body: Veuillez trouver en pièce jointe votre export de promotions.
         subject: Votre export de promotions est prêt
       admin_communication_extranet_alumni:
-        body: Veuillez trouver en pièce jointre votre export d'alumni.
+        body: Veuillez trouver en pièce jointe votre export d'alumni.
         subject: Votre export d'alumni est prêt
       admin_university_organizations:
-        body: Veuillez trouver en pièce jointre votre export d'organisations.
+        body: Veuillez trouver en pièce jointe votre export d'organisations.
         subject: Votre export d'organisations est prêt
       admin_university_people:
-        body: Veuillez trouver en pièce jointre votre export de personnes.
+        body: Veuillez trouver en pièce jointe votre export de personnes.
         subject: Votre export de personnes est prêt
       server_optin_users:
-        body: Veuillez trouver en pièce jointre votre export d'utilisateur·rices abonnés aux newsletters.
-        subject: Votre export d'utilisateur·rices est prêt
+        body: Veuillez trouver en pièce jointe votre export d'utilisateur·rice·s abonné·e·s aux newsletters.
+        subject: Votre export d'utilisateur·rice·s est prêt
     extranet:
       invitation_messages:
         automatic:
@@ -558,7 +558,7 @@ fr:
     notifications:
       gdpr_deletion_incoming:
         subject: "osuny - votre compte va bientôt être supprimé"
-        body_1_html: "Bonjour,<br><br>Cela fait un moment que vous ne vous êtes pas connecté à votre compte.<br><br>Pour respecter nos obligations légales votre compte sera supprimé dans <b>%{delay} jours</b> si vous ne vous reconnectez pas d'ici là."
+        body_1_html: "Bonjour,<br><br>Cela fait un moment que vous ne vous êtes pas connecté·e à votre compte.<br><br>Pour respecter nos obligations légales votre compte sera supprimé dans <b>%{delay} jours</b> si vous ne vous reconnectez pas d'ici là."
         body_2_html: "Cliquez <a href=\"%{link}\" target=\"_blank\" style=\"color: #c72b43;\">ici</a> pour accéder à votre compte."
       import:
         subject_with_errors: Votre import a bien été traité mais comporte des erreurs
@@ -573,9 +573,9 @@ fr:
         body_2_html: "Cliquez <a href=\"%{link}\" target=\"_blank\" style=\"color: #c72b43;\">ici</a> pour recharger le compte."
         subject: "osuny - Credits SMS bas (%{credits})"
       new_registration:
-        body_1_html: "Un nouvel utilisateur (%{username}) vient de s'enregistrer sur l'instance %{instance}."
+        body_1_html: "Un·e nouvel·le utilisateur·rice (%{username}) vient de s'enregistrer sur l'instance %{instance}."
         body_2_html: "Cliquez <a href=\"%{link}\" target=\"_blank\" style=\"color: #c72b43;\">ici</a> pour voir son compte."
-        subject: "Un nouvel utilisateur vient de s'inscrire : %{mail}"
+        subject: "Un·e nouvel·le utilisateur·rice vient de s'inscrire : %{mail}"
       website_invalid_access_token:
         subject: Jeton d'accès expiré pour « %{website} »
         text_line_1_html: Le jeton d'accès utilisé pour le site « %{website} » a expiré et ne permet plus la mise à jour du site.
