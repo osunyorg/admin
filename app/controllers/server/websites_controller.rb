@@ -17,11 +17,9 @@ class Server::WebsitesController < Server::ApplicationController
   end
 
   def unused
-    website_ids_with_blocks = Communication::Block.pluck(:communication_website_id)
-                                                  .uniq
-                                                  .compact
+    blocks_website_ids_query = Communication::Block.distinct.select(:communication_website_id)
     @websites = Communication::Website.not_in_production
-                                      .where.not(id: website_ids_with_blocks)
+                                      .where.not(id: blocks_website_ids_query)
                                       .ordered(current_language)
                                       .page(params[:page])
   end
