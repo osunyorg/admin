@@ -7,5 +7,47 @@
   </p>
 </div>
 
-<%= render 'server/websites/list', websites: @websites %>
+<div class="table-responsive">
+  <table class="<%= table_classes %> table-hover">
+    <thead>
+      <tr>
+        <th><%= Communication::Website.human_attribute_name('name') %></th>
+        <th><%= University.model_name.human %></th>
+        <th><%= Communication::Website.human_attribute_name('url') %></th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @websites.each do |website| %>
+        <tr id="website-<%= website.id %>">
+          <td>
+            <%= link_to website.to_s_in(current_language), server_website_path(website) %>
+          </td>
+          <td>
+            <%= link_to website.university,
+                        [:server, website.university] %>
+            <%= link_to t('server_admin.websites.admin'),
+                        admin_communication_website_url(website, host: website.university.url, lang: website.default_language),
+                        target: :_blank,
+                        class: 'action' %>
+          </td>
+          <td>
+            <%= link_to website.url,
+                        website.url,
+                        target: :_blank,
+                        class: 'action' if website.url.present? %>
+          </td>
+          <td>
+            <%= link_to t('delete'),
+                        server_website_path(website),
+                        method: :delete,
+                        data: { confirm: t('please_confirm.deletion') },
+                        class: button_classes_danger %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+
 <%= paginate @websites %>

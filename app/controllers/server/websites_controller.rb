@@ -20,7 +20,8 @@ class Server::WebsitesController < Server::ApplicationController
     website_ids_with_blocks = Communication::Block.pluck(:communication_website_id)
                                                   .uniq
                                                   .compact
-    @websites = Communication::Website.where.not(id: website_ids_with_blocks)
+    @websites = Communication::Website.not_in_production
+                                      .where.not(id: website_ids_with_blocks)
                                       .ordered(current_language)
                                       .page(params[:page])
   end
@@ -76,6 +77,12 @@ class Server::WebsitesController < Server::ApplicationController
       @website.move_to_university(university_id) if university_id
       redirect_to server_website_path(@website), notice: t('admin.successfully_updated_html', model: @website.to_s)
     end
+  end
+
+  def destroy
+    Communication::Website::DestroyWebsiteJob.perform_later(@website)
+    redirect_to useless_server_websites_path,
+                notice: t('admin.successfully_destroyed_html', model: @website.to_s_in(current_language))
   end
 
   protected
