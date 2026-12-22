@@ -8,6 +8,7 @@ namespace :server do
   resources :tags
   resources :websites do
     collection do
+      get :unused
       post :clean_and_rebuild_all_websites
     end
     member do

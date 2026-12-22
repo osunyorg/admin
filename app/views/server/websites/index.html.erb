@@ -1,6 +1,9 @@
 <% content_for :title, Communication::Website.model_name.human(count: 2) %>
 
 <% content_for :title_right do %>
+  <%= link_to t('server_admin.websites.unused_sites'),
+              unused_server_websites_path,
+              class: button_classes %>
   <%= link_to t('server_admin.websites.update_all_themes'),
               "#",
               class: "#{button_classes} js-sync-all-theme-versions" %>

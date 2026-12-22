@@ -1,7 +1,7 @@
 class Server::WebsitesController < Server::ApplicationController
 
   before_action :load_websites, only: [:index, :clean_and_rebuild_all_websites]
-  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites]
+  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites, :unused]
 
   def index
     @websites = @websites.ordered(current_language)
@@ -14,6 +14,14 @@ class Server::WebsitesController < Server::ApplicationController
         @websites = @websites.where.not(repository: [nil, ''])
       }
     end
+  end
+
+  def unused
+    blocks_website_ids_query = Communication::Block.distinct.select(:communication_website_id)
+    @websites = Communication::Website.not_in_production
+                                      .where.not(id: blocks_website_ids_query)
+                                      .ordered(current_language)
+                                      .page(params[:page])
   end
 
   def clean_and_rebuild_all_websites
@@ -67,6 +75,12 @@ class Server::WebsitesController < Server::ApplicationController
       @website.move_to_university(university_id) if university_id
       redirect_to server_website_path(@website), notice: t('admin.successfully_updated_html', model: @website.to_s)
     end
+  end
+
+  def destroy
+    Communication::Website::DestroyWebsiteJob.perform_later(@website)
+    redirect_back fallback_location: unused_server_websites_path,
+                  notice: t('admin.successfully_destroyed_html', model: @website.to_s_in(current_language))
   end
 
   protected
