@@ -1,7 +1,7 @@
 class Server::WebsitesController < Server::ApplicationController
 
   before_action :load_websites, only: [:index, :clean_and_rebuild_all_websites]
-  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites]
+  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites, :useless]
 
   def index
     @websites = @websites.ordered(current_language)
@@ -14,6 +14,15 @@ class Server::WebsitesController < Server::ApplicationController
         @websites = @websites.where.not(repository: [nil, ''])
       }
     end
+  end
+
+  def useless
+    website_ids_with_blocks = Communication::Block.pluck(:communication_website_id)
+                                                  .uniq
+                                                  .compact
+    @websites = Communication::Website.where.not(id: website_ids_with_blocks)
+                                      .ordered(current_language)
+                                      .page(params[:page])
   end
 
   def clean_and_rebuild_all_websites

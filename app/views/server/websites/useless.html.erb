@@ -1,0 +1,11 @@
+<% content_for :title, t('server_admin.websites.unused_sites') %>
+
+<div class="d-flex justify-content-between mb-4">
+  <p>
+    <%= @websites.total_count %>
+    <%= t('server_admin.websites.unused_sites').downcase %>
+  </p>
+</div>
+
+<%= render 'server/websites/list', websites: @websites %>
+<%= paginate @websites %>
