@@ -11,6 +11,7 @@ module User::WithRoles
       teacher: 10,
       program_manager: 12,
       website_manager: 15,
+      extranet_manager: 16,
       alumni_manager: 18,
       admin: 20,
       server_admin: 30
@@ -26,6 +27,11 @@ module User::WithRoles
                             join_table: :communication_websites_users,
                             association_foreign_key: :communication_website_id
 
+    has_and_belongs_to_many :extranets_to_manage,
+                            class_name: 'Communication::Extranet',
+                            join_table: :communication_extranets_users,
+                            association_foreign_key: :communication_extranet_id
+
     scope :for_role, -> (role, language = nil) { where(role: role) }
 
     before_validation :set_default_role, on: :create
@@ -33,7 +39,7 @@ module User::WithRoles
     after_create :set_university_autopromote_option, if: :just_autopromoted
 
     def self.roles_with_access_to_global_menu
-      roles.keys - ['contributor', 'author', 'website_manager']
+      roles.keys - ['contributor', 'author', 'website_manager', 'extranet_manager']
     end
 
     def ability

@@ -19,7 +19,8 @@ module ApplicationController::WithFeatures
     helper_method :feature_research?
 
     def feature_communication?
-      can?(:read, Communication::Website)
+      can?(:read, Communication::Website) ||
+      can?(:read, Communication::Extranet)
     end
     helper_method :feature_communication?
 

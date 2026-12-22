@@ -22,6 +22,11 @@
                           as: :check_boxes,
                           collection: osuny_collection(current_university.communication_websites, localized: true) %>
       </div>
+      <div data-show-for-roles="extranet_manager">
+        <%= f.association :extranets_to_manage,
+                          as: :check_boxes,
+                          collection: osuny_collection(current_university.communication_extranets, localized: true) %>
+      </div>
     </div>
     <div class="col-lg-4">
       <%= f.input :picture,

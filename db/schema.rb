@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_10_160932) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_21_162732) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "pg_stat_statements"
@@ -462,6 +462,12 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_10_160932) do
     t.index ["about_type", "about_id"], name: "index_communication_extranets_on_about"
     t.index ["default_language_id"], name: "index_communication_extranets_on_default_language_id"
     t.index ["university_id"], name: "index_communication_extranets_on_university_id"
+  end
+
+  create_table "communication_extranets_users", id: false, force: :cascade do |t|
+    t.uuid "communication_extranet_id", null: false
+    t.uuid "user_id", null: false
+    t.index ["communication_extranet_id", "user_id"], name: "extranet_user"
   end
 
   create_table "communication_file_categories", id: :uuid, default: -> { "gen_random_uuid()" }, force: :cascade do |t|
