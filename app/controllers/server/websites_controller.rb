@@ -79,8 +79,8 @@ class Server::WebsitesController < Server::ApplicationController
 
   def destroy
     Communication::Website::DestroyWebsiteJob.perform_later(@website)
-    redirect_to unused_server_websites_path,
-                notice: t('admin.successfully_destroyed_html', model: @website.to_s_in(current_language))
+    redirect_back fallback_location: unused_server_websites_path,
+                  notice: t('admin.successfully_destroyed_html', model: @website.to_s_in(current_language))
   end
 
   protected
