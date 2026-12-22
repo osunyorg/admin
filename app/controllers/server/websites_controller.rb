@@ -1,7 +1,7 @@
 class Server::WebsitesController < Server::ApplicationController
 
   before_action :load_websites, only: [:index, :clean_and_rebuild_all_websites]
-  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites, :useless]
+  before_action :load_website, except: [:index, :clean_and_rebuild_all_websites, :unused]
 
   def index
     @websites = @websites.ordered(current_language)
@@ -16,7 +16,7 @@ class Server::WebsitesController < Server::ApplicationController
     end
   end
 
-  def useless
+  def unused
     website_ids_with_blocks = Communication::Block.pluck(:communication_website_id)
                                                   .uniq
                                                   .compact
@@ -81,7 +81,7 @@ class Server::WebsitesController < Server::ApplicationController
 
   def destroy
     Communication::Website::DestroyWebsiteJob.perform_later(@website)
-    redirect_to useless_server_websites_path,
+    redirect_to unused_server_websites_path,
                 notice: t('admin.successfully_destroyed_html', model: @website.to_s_in(current_language))
   end
 
