@@ -17,7 +17,7 @@ class Server::WebsitesController < Server::ApplicationController
   end
 
   def unused
-    blocks_website_ids_query = Communication::Block.distinct.select(:communication_website_id)
+    blocks_website_ids_query = Communication::Block.distinct.pluck(:communication_website_id)
     @websites = Communication::Website.not_in_production
                                       .where.not(id: blocks_website_ids_query)
                                       .ordered(current_language)
