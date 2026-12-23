@@ -1,13 +1,16 @@
 <script>
 export default {
   props: [
-    'modelValue'
+    'modelValue' // Nombre de secondes
   ],
   emits: ['update:modelValue'],
   data() {
     return {
-      preset: '0', // sélection par défaut
-      custom: 42*60, // 42 minutes (parce que Douglas Adams)
+      // selection représente le choix effectué dans la liste
+      // soit '0' (durée non définie)
+      // soit une valeur dans les presets ci-dessous
+      // soit 'custom', qui fait apparaître un champ de saisie des minutes
+      selection: '0',
       presetValues: [
         ['1800', '30mn'],
         ['3600', '1h'],
@@ -22,44 +25,43 @@ export default {
         ['25200', '7h'],
         ['28800', '8h'],
       ],
+      lastEmitted: null,
     };
   },
   created() {
     if (this.isInPresetValues(this.modelValue)) {
-      this.preset = this.modelValue;
+      this.selection = String(this.modelValue);
     } else {
-      this.preset = 'custom';
-      this.custom = this.modelValue;
+      this.selection = 'custom';
     }
   },
   watch: {
-    preset(newVal) {
-      if (newVal === 'custom') {
-        this.$emit('update:modelValue', this.custom);
-      } else {
-        this.$emit('update:modelValue', newVal);
-      }
-    },
-    custom(newVal) {
-      if (this.isCustom()) {
-        this.$emit('update:modelValue', newVal);
-      }
-    },
     modelValue(newVal) {
-      if (this.isCustom()) {
-        this.custom = newVal;
-      } else if (this.isInPresetValues(newVal)) {
-        this.preset = String(newVal);
+      if (newVal === this.lastEmitted) return;
+      this.selection = this.isInPresetValues(newVal) ? String(newVal) : 'custom';
+    },
+    selection(newVal) {
+      if (newVal !== 'custom') {
+        this.seconds = Number(newVal);
       }
-    }
+    },
   },
   computed: {
-    minutes: {
+    seconds: {
       get() {
-        return this.custom / 60;
+        return this.modelValue;
       },
       set(newValue) {
-        this.custom = newValue * 60;
+        this.lastEmitted = newValue;
+        this.$emit('update:modelValue', newValue);
+      }
+    },
+    minutes: {
+      get() {
+        return this.seconds / 60;
+      },
+      set(newValue) {
+        this.seconds = newValue * 60;
       }
     },
   },
@@ -72,7 +74,7 @@ export default {
       return this.presetValues.some(p => p[0] === value);
     },
     isCustom() {
-      return this.preset === 'custom';
+      return this.selection === 'custom';
     },
   },
 };
@@ -80,15 +82,19 @@ export default {
 
 <template>
   <div>
-    <select class="form-select" v-model="preset">
+    <select class="form-select" v-model="selection">
       <option value="0">{{ $t('timeSlots.duration.label') }}</option>
       <option v-for="value in presetValues" :key="value[0]" :value="value[0]">
         {{ value[1] }}
       </option>
       <option value="custom">{{ $t('timeSlots.duration.custom') }}</option>
     </select>
-    <div v-if="isCustom()" class="mt-2">
-      <input type="number" class="form-control" v-model="minutes">
-    </div>
+    <input
+      v-if="isCustom()"
+      v-model="minutes"
+      type="number"
+      class="form-control mt-2"
+      min="0"
+      />
   </div>
 </template>

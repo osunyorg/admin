@@ -74,9 +74,8 @@ export default {
               </div>
             </div>
             <div class="col-lg-3">
-              <Duration
-                      v-model="slot.duration"
-                      />
+              <Duration v-model="slot.duration"
+                        />
             </div>
             <div class="col-lg-4">
               <input  id="place"
