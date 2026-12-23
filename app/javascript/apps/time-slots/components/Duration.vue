@@ -1,7 +1,7 @@
 <script>
 export default {
   props: [
-    'modelValue' // Nombre de secondes
+    'modelValue'
   ],
   emits: ['update:modelValue'],
   data() {
