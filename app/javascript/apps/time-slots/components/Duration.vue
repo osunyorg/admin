@@ -59,7 +59,6 @@ export default {
         return this.custom / 60;
       },
       set(newValue) {
-        // this.preset = 'custom';
         this.custom = newValue * 60;
       }
     },
