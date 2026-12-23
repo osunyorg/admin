@@ -58,7 +58,7 @@ export default {
       <div class="col-xxl-8">
         <article v-for="slot in current.slots" class="mb-4">
           <div class="row g-2">
-            <div class="col-lg-5">
+            <div class="col-lg-4">
               <div class="input-group">
                 <input  class="form-select"
                         type="date"
@@ -73,7 +73,7 @@ export default {
                         />
               </div>
             </div>
-            <div class="col-lg-2">
+            <div class="col-lg-3">
               <Duration
                       v-model="slot.duration"
                       />

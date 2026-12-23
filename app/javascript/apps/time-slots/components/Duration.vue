@@ -7,7 +7,7 @@ export default {
   data() {
     return {
       preset: '0', // sélection par défaut
-      custom: 42,
+      custom: 42*60, // 42 minutes (parce que Douglas Adams)
       presetValues: [
         ['1800', '30mn'],
         ['3600', '1h'],
@@ -41,18 +41,28 @@ export default {
       }
     },
     custom(newVal) {
-      if (this.preset === 'custom') {
+      if (this.isCustom()) {
         this.$emit('update:modelValue', newVal);
       }
     },
     modelValue(newVal) {
-      if (this.isInPresetValues(newVal)) {
-        this.preset = String(newVal);
-      } else {
-        this.preset = 'custom';
+      if (this.isCustom()) {
         this.custom = newVal;
+      } else if (this.isInPresetValues(newVal)) {
+        this.preset = String(newVal);
       }
     }
+  },
+  computed: {
+    minutes: {
+      get() {
+        return this.custom / 60;
+      },
+      set(newValue) {
+        // this.preset = 'custom';
+        this.custom = newValue * 60;
+      }
+    },
   },
   methods: {
     isInPresetValues(value) {
@@ -61,6 +71,9 @@ export default {
         return true;
       }
       return this.presetValues.some(p => p[0] === value);
+    },
+    isCustom() {
+      return this.preset === 'custom';
     },
   },
 };
@@ -75,8 +88,8 @@ export default {
       </option>
       <option value="custom">{{ $t('timeSlots.duration.custom') }}</option>
     </select>
-    <div>
-      <input type="number" class="form-control" v-model.number="custom" v-if="preset === 'custom'">
+    <div v-if="isCustom()" class="mt-2">
+      <input type="number" class="form-control" v-model="minutes">
     </div>
   </div>
 </template>

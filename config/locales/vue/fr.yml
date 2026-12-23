@@ -158,7 +158,7 @@ fr:
         label: Horaire
       duration:
         label: Durée
-        custom: Durée personnalisée (en secondes)
+        custom: Durée personnalisée (en minutes)
       place:
         hint: Par exemple “Grande salle” ou “Hors les murs”
         label: Lieu
