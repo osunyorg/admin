@@ -43,6 +43,10 @@ class Research::Laboratory < ApplicationRecord
               class_name: 'Research::Laboratory::Axis',
               foreign_key: :research_laboratory_id,
               dependent: :destroy
+  has_many    :theses,
+              class_name: 'Research::Thesis',
+              foreign_key: :research_laboratory_id,
+              dependent: :destroy
 
   has_and_belongs_to_many :researchers,
                           class_name: 'University::Person',
