@@ -97,7 +97,7 @@ gem "two_factor_authentication", git: "https://github.com/noesya/two_factor_auth
 # gem "two_factor_authentication", path: "../two_factor_authentication"
 gem "tzinfo-data", platforms: [:windows, :jruby]
 # gem "unsplash", "~> 3"
-gem "unsplash", git: "https://github.com/SebouChu/unsplash_rb.git", branch: "ruby-4-compatibility"
+gem "unsplash", git: "https://github.com/noesya/unsplash_rb.git", branch: "ruby-4-compatibility"
 gem "vimeo"
 
 group :development, :test do

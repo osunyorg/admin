@@ -1,15 +1,4 @@
 GIT
-  remote: https://github.com/SebouChu/unsplash_rb.git
-  revision: 89cd31efed1955430172a4c51d6b8f0b70015404
-  branch: ruby-4-compatibility
-  specs:
-    unsplash (3.1.1)
-      faraday-multipart (~> 1.0)
-      httparty (~> 0.20)
-      oauth2 (>= 2.0.8)
-      ostruct (~> 0.6)
-
-GIT
   remote: https://github.com/jaimeiniesta/metainspector.git
   revision: 4a66a0c4c8efcf57250749af2d72d8abd4c0592e
   specs:
@@ -46,6 +35,17 @@ GIT
       rails (>= 3.1.1)
       randexp
       rotp (>= 4.0.0)
+
+GIT
+  remote: https://github.com/noesya/unsplash_rb.git
+  revision: 89cd31efed1955430172a4c51d6b8f0b70015404
+  branch: ruby-4-compatibility
+  specs:
+    unsplash (3.1.1)
+      faraday-multipart (~> 1.0)
+      httparty (~> 0.20)
+      oauth2 (>= 2.0.8)
+      ostruct (~> 0.6)
 
 GEM
   remote: https://rubygems.org/
