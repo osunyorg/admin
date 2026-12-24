@@ -76,6 +76,7 @@ en:
         admin_theme: Admin Theme
         current_sign_in_at: Last sign in
         email: Email
+        extranets_to_manage: Extranets managed
         first_name: First name
         language: Favourite language
         last_name: Last name

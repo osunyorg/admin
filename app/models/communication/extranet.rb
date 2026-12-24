@@ -87,6 +87,10 @@ class Communication::Extranet < ApplicationRecord
     find_by host: host
   end
 
+  def to_s
+    original_localization.to_s
+  end
+
   def should_show_academic_years?
     # Show years if there are more than one program
     return about.programs.many? if about.is_a?(Education::School)

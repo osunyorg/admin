@@ -76,6 +76,7 @@ fr:
         admin_theme: Thème de l'administration
         current_sign_in_at: Dernière connexion
         email: Courriel
+        extranets_to_manage: Extranets gérés
         first_name: Prénom
         language: Langue préférée
         last_name: Nom

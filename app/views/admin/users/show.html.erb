@@ -26,7 +26,7 @@
     <%= osuny_label User.human_attribute_name('role') %>
     <p><%= t("activerecord.attributes.user.roles.#{@user.role.to_s}") %></p>
     <%= osuny_label User.human_attribute_name('optin_newsletter') %>
-    <% 
+    <%
       if @user.optin_newsletter.nil?
         newsletter_status = 'unknown'
       else
@@ -48,6 +48,14 @@
       <ul class="list-unstyled">
         <% @user.websites_to_manage.each do |website| %>
           <li><%= website %></li>
+        <% end %>
+      </ul>
+    <% end %>
+    <% if @user.extranets_to_manage.any? %>
+      <%= osuny_label User.human_attribute_name('extranets_to_manage') %>
+      <ul class="list-unstyled">
+        <% @user.extranets_to_manage.each do |extranet| %>
+          <li><%= extranet %></li>
         <% end %>
       </ul>
     <% end %>
