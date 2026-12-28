@@ -75,6 +75,7 @@ en:
       university_html: "University: %{university}"
       unlock_for_background_jobs_btn: Unlock for background jobs
       unlock_for_background_jobs_notice: The website is unlocked for background jobs.
+      unused_sites: Unused sites
       updatable_theme_filter:
         element: Auto-update capability
         value: Available

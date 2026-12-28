@@ -75,6 +75,7 @@ fr:
       university_html: "Université : %{university}"
       unlock_for_background_jobs_btn: Déverrouiller pour les background jobs
       unlock_for_background_jobs_notice: Le site est déverrouillé pour les background jobs.
+      unused_sites: Sites inutilisés
       updatable_theme_filter:
         element: Capacité de mise à jour automatique
         value: Mise à jour automatique possible
