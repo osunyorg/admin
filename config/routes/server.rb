@@ -19,6 +19,7 @@ namespace :server do
       post :update_theme
     end
   end
+  resources :extranets, only: [:index, :show]
   resources :blocks, only: [:index, :show]
   resources :optin_users, only: :index
   resources :evolutions

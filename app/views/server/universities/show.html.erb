@@ -55,6 +55,10 @@
 <%= render 'server/websites/list', websites: @websites %>
 <%= paginate @websites %>
 
+<h2 class="mt-5 h3"><%= Communication::Extranet.model_name.human(count: @extranets.total_count) %></h2>
+<%= render 'server/extranets/list', extranets: @extranets %>
+<%= paginate @extranets, param_name: :extranets_page %>
+
 <h2 class="mt-5 h3"><%= t('user.admins', count: @admin_users.total_count) %></h2>
 <div class="table-responsive">
   <table class="<%= table_classes %> table-hover">

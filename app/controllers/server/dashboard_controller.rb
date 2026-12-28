@@ -9,6 +9,10 @@ class Server::DashboardController < Server::ApplicationController
       {
         title: "#{Communication::Website.count} #{Communication::Website.model_name.human(count: Communication::Website.count).downcase}",
         path: server_websites_path
+      },
+      {
+        title: "#{Communication::Extranet.count} #{Communication::Extranet.model_name.human(count: Communication::Extranet.count).downcase}",
+        path: server_extranets_path
       }
     ]
     @websites = Communication::Website

@@ -14,13 +14,16 @@ class Server::UniversitiesController < Server::ApplicationController
                                   .not_contributing
                                   .ordered
     breadcrumb
-    add_breadcrumb 'Potentiel de contribution'
+    add_breadcrumb t('server_admin.universities.contributions_potential')
   end
 
   def show
     @websites =  @university.websites
                             .ordered(current_language)
                             .page(params[:page])
+    @extranets = @university.extranets
+                            .ordered(current_language)
+                            .page(params[:extranets_page])
     @admin_users = @university.users
                               .admin
                               .ordered(current_language)
