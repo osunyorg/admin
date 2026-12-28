@@ -54,7 +54,7 @@ class Admin::Communication::ExtranetsController < Admin::Communication::Extranet
 
   def destroy
     @extranet.destroy
-    redirect_to admin_communication_websites_url, notice: t('admin.successfully_destroyed_html', model: @extranet.to_s_in(current_language))
+    redirect_to admin_communication_extranets_url, notice: t('admin.successfully_destroyed_html', model: @extranet.to_s_in(current_language))
   end
 
   def confirm_localization

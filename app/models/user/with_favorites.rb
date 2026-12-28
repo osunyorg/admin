@@ -25,10 +25,21 @@ module User::WithFavorites
   end
 
   def autoset_favorites
-    if saved_change_to_role? && website_manager? && favorites.none?
-      websites_to_manage.each do |website|
-        add_favorite(website)
-      end
+    if saved_change_to_role? && favorites.none?
+      autoset_favorite_websites if website_manager?
+      autoset_favorite_extranets if extranet_manager?
+    end
+  end
+
+  def autoset_favorite_websites
+    websites_to_manage.each do |website|
+      add_favorite(website)
+    end
+  end
+
+  def autoset_favorite_extranets
+    extranets_to_manage.each do |extranet|
+      add_favorite(extranet)
     end
   end
 end
