@@ -37,6 +37,7 @@ en:
         sso_name_identifier_format: Name Identifier Format
         sso_target_url: Target URL
         upper_menu: Upper menu (HTML)
+        url: URL
       communication/extranet/connection:
         connected: Connected
       communication/extranet/document:
