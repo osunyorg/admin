@@ -140,6 +140,10 @@ class Communication::Extranet < ApplicationRecord
     @url ||= Rails.env.development? ? "http://#{host}:3000" : "https://#{host}"
   end
 
+  def favorite_attachment
+    original_localization.logo
+  end
+
   protected
 
   def sanitize_fields

@@ -249,6 +249,10 @@ class Communication::Website < ApplicationRecord
     domain&.parameterize
   end
 
+  def favorite_attachment
+    screenshot
+  end
+
   protected
 
   def sanitize_fields
