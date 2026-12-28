@@ -6,14 +6,14 @@ class Ability::ExtranetManager < Ability
     can :manage, Communication::Extranet, university_id: @user.university_id, id: managed_extranets_ids
     cannot [:create, :destroy], Communication::Extranet
 
-    can :manage, Communication::Extranet::Localization, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Post, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Post::Category, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Document, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Document::Category, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Document::Kind, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Connection, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
-    can :manage, Communication::Extranet::Invitation, university_id: @user.university_id, communication_extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Localization, university_id: @user.university_id, about_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Post, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Post::Category, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Document, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Document::Category, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Document::Kind, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Connection, university_id: @user.university_id, extranet_id: managed_extranets_ids
+    can :manage, Communication::Extranet::Invitation, university_id: @user.university_id, extranet_id: managed_extranets_ids
 
     can :manage, University::Organization, university_id: @user.university_id
     can :manage, University::Organization::Category, university_id: @user.university_id
@@ -43,7 +43,7 @@ class Ability::ExtranetManager < Ability
   def managed_post_localization_ids
     @managed_post_localization_ids ||= begin
       Communication::Extranet::Post::Localization
-        .where(communication_extranet_id: managed_extranets_ids)
+        .where(extranet_id: managed_extranets_ids)
         .pluck(:id)
     end
   end
