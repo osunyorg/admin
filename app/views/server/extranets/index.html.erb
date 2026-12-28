@@ -1,0 +1,12 @@
+<% content_for :title, Communication::Extranet.model_name.human(count: 2) %>
+
+<div class="d-flex justify-content-between mb-4">
+  <p>
+    <%= @extranets.total_count %>
+    <%= Communication::Extranet.model_name.human(count: @extranets.total_count).downcase %>
+  </p>
+  <%= render 'filters', current_path: server_extranets_path %>
+</div>
+
+<%= render 'server/extranets/list', extranets: @extranets %>
+<%= paginate @extranets %>
