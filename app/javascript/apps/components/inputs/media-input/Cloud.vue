@@ -79,8 +79,12 @@ export default {
         xhr.open("GET", url, false);
         xhr.onreadystatechange = function() {
           if (xhr.readyState == 4 && xhr.status == 200) {
-            source.data.results = [];
-            source.data = JSON.parse(xhr.responseText);
+            try {
+              source.data = JSON.parse(xhr.responseText);
+            } catch (error) {
+              source.data.results = [];
+              console.error(error);
+            }
           }
         }.bind(this);
         xhr.send();
