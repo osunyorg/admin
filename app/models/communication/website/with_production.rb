@@ -5,6 +5,7 @@ module Communication::Website::WithProduction
     before_validation :set_in_production_at
 
     scope :in_production, -> { where(in_production: true) }
+    scope :not_in_production, -> { where(in_production: false) }
     scope :for_production, -> (production, language = nil) { where(in_production: production) }
     scope :ordered_by_production_date, -> {
       in_production.order(in_production_at: :desc)
