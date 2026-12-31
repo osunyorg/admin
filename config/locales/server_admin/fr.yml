@@ -23,10 +23,12 @@ fr:
       users:
         one: "%{count} utilisateur·rice"
         other: "%{count} utilisateur·rice·s"
+    extranets:
+      admin: Admin
     see_list: Voir la liste
+    universities:
     optin_users:
       title: Utilisateur·rice·s optin
-    universities:
       contributing:
         one: "%{count} université contributrice"
         other: "%{count} universités contributrices"
@@ -34,6 +36,7 @@ fr:
         false: Ne contribue pas
         title: État de contribution
         true: Contribue
+      contributions_potential: Potentiel de contribution
       contributions_total: Contributions (total)
       invoice_informations: Données de facturation
       university_kind_filter:

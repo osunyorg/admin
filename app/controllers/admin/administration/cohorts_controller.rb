@@ -36,7 +36,7 @@ class Admin::Administration::CohortsController < Admin::Administration::Applicat
     program = @cohort.program
     label = @cohort.to_s_in(current_language)
     @cohort.destroy
-    redirect_back fallback_location: admin_administration_program_cohorts_path(program),
+    redirect_back fallback_location: admin_administration_cohorts_path,
                   notice: t('admin.successfully_destroyed_html', model: label)
   end
 

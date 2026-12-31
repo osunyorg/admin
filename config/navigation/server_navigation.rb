@@ -30,6 +30,9 @@ SimpleNavigation::Configuration.run do |navigation|
     primary.item  :websites,
                   Communication::Website.model_name.human(count: 2),
                   server_websites_path
+    primary.item  :extranets,
+                  Communication::Extranet.model_name.human(count: 2),
+                  server_extranets_path
     primary.item  :blocks,
                   Communication::Block.model_name.human(count: 2),
                   server_blocks_path

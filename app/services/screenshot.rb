@@ -1,3 +1,5 @@
+require "vips"
+
 class Screenshot
   PUBLIC_API = 'https://api.microlink.io'.freeze
   PRO_API = 'https://pro.microlink.io'.freeze

@@ -1,9 +1,11 @@
 class Admin::Communication::Extranets::ContactsController < Admin::Communication::Extranets::ApplicationController
   def index
     @people = current_university.people
+                                .filter_by(params[:filters], current_language)
                                 .ordered(current_language)
                                 .page(params[:persons_page])
-    @organizations = current_university.organizations
+    @organizations =  current_university.organizations
+                                        .filter_by(params[:filters], current_language)
                                         .ordered(current_language)
                                         .page(params[:organizations_page])
     breadcrumb

@@ -272,10 +272,23 @@
               "deuxfleurs",
               "apache",
               "nginx",
-              "netlify"
+              "netlify",
+              "quixot"
             ]
           },
           "deuxfleurs": {
+            "type": "object",
+            "properties": {
+              "hosting": {
+                "type": "boolean"
+              },
+              "identifier": {
+                "type": "string",
+                "nullable": true
+              }
+            }
+          },
+          "quixot": {
             "type": "object",
             "properties": {
               "hosting": {
@@ -5546,7 +5559,6 @@
                   "persons",
                   "organizations",
                   "agenda",
-                  "exhibitions",
                   "programs",
                   "projects",
                   "jobs"
@@ -5829,7 +5841,7 @@
                 "examples": {
                   "Successful creation from URL": {
                     "value": {
-                      "id": "72b5369b-5916-4940-8088-9ea4d8bc8865",
+                      "id": "e7aac652-f673-4c5d-9b0e-d0335e0da97e",
                       "origin": "upload",
                       "original_byte_size": 209695,
                       "original_checksum": "QsXsRgYKra3Cu9u5ia/TfA==",
@@ -5838,30 +5850,30 @@
                       "communication_media_collection_id": null,
                       "localizations": {
                         "fr": {
-                          "id": "2430b656-adfd-43a6-bc7e-ee689a05bd41",
+                          "id": "80739854-4b93-4e83-a3c1-97c3af166a5f",
                           "name": "Photo-1703923633616-254e78f6e9df",
                           "alt": null,
                           "credit": null,
                           "internal_description": null,
                           "published": true,
-                          "published_at": "2026-08-31T10:32:39.931+02:00",
-                          "created_at": "2026-08-31T10:32:39.932+02:00",
-                          "updated_at": "2026-08-31T10:32:39.932+02:00"
+                          "published_at": "2026-12-31T00:33:34.551+01:00",
+                          "created_at": "2026-12-31T00:33:34.557+01:00",
+                          "updated_at": "2026-12-31T00:33:34.557+01:00"
                         }
                       },
                       "original_blob": {
-                        "id": "331c0943-dedf-4511-88e7-cd81dc0d23b6",
-                        "signed_id": "eyJfcmFpbHMiOnsiZGF0YSI6IjMzMWMwOTQzLWRlZGYtNDUxMS04OGU3LWNkODFkYzBkMjNiNiIsInB1ciI6ImJsb2JfaWQifX0=--d8b88e090657be9641be63920daf34b3e7f6c2a8",
+                        "id": "178ea7bb-a262-4e31-8f29-a2395fb80dce",
+                        "signed_id": "eyJfcmFpbHMiOnsiZGF0YSI6IjE3OGVhN2JiLWEyNjItNGUzMS04ZjI5LWEyMzk1ZmI4MGRjZSIsInB1ciI6ImJsb2JfaWQifX0=--cde866fdb9681fe548c9588803f3d6ee6b06f4c1",
                         "filename": "photo-1703923633616-254e78f6e9df",
                         "content_type": "image/jpeg"
                       },
-                      "created_at": "2026-08-31T10:32:39.925+02:00",
-                      "updated_at": "2026-08-31T10:32:39.934+02:00"
+                      "created_at": "2026-12-31T00:33:34.545+01:00",
+                      "updated_at": "2026-12-31T00:33:34.559+01:00"
                     }
                   },
                   "Successful creation from file": {
                     "value": {
-                      "id": "952c7430-3aac-4cb3-987e-8246ae3a2591",
+                      "id": "7c79a430-e8b8-40b0-a644-43dbcb13f496",
                       "origin": "upload",
                       "original_byte_size": 99886,
                       "original_checksum": "BG/EEeNbR7HQG4oU5o74og==",
@@ -5870,25 +5882,25 @@
                       "communication_media_collection_id": null,
                       "localizations": {
                         "fr": {
-                          "id": "958d1dd7-958d-4ad3-92d6-48f3bb9d1cb7",
+                          "id": "09c59b96-5bec-4b5f-a7b2-e849fdbcf41e",
                           "name": "Ahmet-yuksek",
                           "alt": null,
                           "credit": null,
                           "internal_description": null,
                           "published": true,
-                          "published_at": "2026-08-31T10:32:39.956+02:00",
-                          "created_at": "2026-08-31T10:32:39.957+02:00",
-                          "updated_at": "2026-08-31T10:32:39.957+02:00"
+                          "published_at": "2026-12-31T00:33:34.601+01:00",
+                          "created_at": "2026-12-31T00:33:34.603+01:00",
+                          "updated_at": "2026-12-31T00:33:34.603+01:00"
                         }
                       },
                       "original_blob": {
-                        "id": "7e8ca3ef-81eb-44c5-b3c7-3c4c15f07616",
-                        "signed_id": "eyJfcmFpbHMiOnsiZGF0YSI6IjdlOGNhM2VmLTgxZWItNDRjNS1iM2M3LTNjNGMxNWYwNzYxNiIsInB1ciI6ImJsb2JfaWQifX0=--3344cd82657cd746a37812a19bc385387970531d",
+                        "id": "ff1802cd-75b4-4fd6-aa90-e6e0d0cac7ca",
+                        "signed_id": "eyJfcmFpbHMiOnsiZGF0YSI6ImZmMTgwMmNkLTc1YjQtNGZkNi1hYTkwLWU2ZTBkMGNhYzdjYSIsInB1ciI6ImJsb2JfaWQifX0=--6aaafc28828838f2e3bd66a92936ca8dd94ab497",
                         "filename": "ahmet-yuksek.jpeg",
                         "content_type": "image/jpeg"
                       },
-                      "created_at": "2026-08-31T10:32:39.954+02:00",
-                      "updated_at": "2026-08-31T10:32:39.958+02:00"
+                      "created_at": "2026-12-31T00:33:34.598+01:00",
+                      "updated_at": "2026-12-31T00:33:34.604+01:00"
                     }
                   }
                 }
@@ -5975,9 +5987,9 @@
                           "credit": "Dan Gold",
                           "internal_description": null,
                           "published": true,
-                          "published_at": "2026-08-31T10:32:39.000+02:00",
-                          "created_at": "2026-08-31T10:32:39.309+02:00",
-                          "updated_at": "2026-08-31T10:32:39.309+02:00"
+                          "published_at": "2026-12-31T00:33:33.000+01:00",
+                          "created_at": "2026-12-31T00:33:33.990+01:00",
+                          "updated_at": "2026-12-31T00:33:33.990+01:00"
                         }
                       },
                       "original_blob": {
@@ -5986,8 +5998,8 @@
                         "filename": "dan-gold.jpeg",
                         "content_type": "image/jpeg"
                       },
-                      "created_at": "2026-08-31T10:32:39.313+02:00",
-                      "updated_at": "2026-08-31T10:32:39.313+02:00"
+                      "created_at": "2026-12-31T00:33:33.992+01:00",
+                      "updated_at": "2026-12-31T00:33:33.992+01:00"
                     }
                   }
                 }
@@ -6105,12 +6117,12 @@
                             "slug": "categorie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.319+02:00",
-                            "updated_at": "2026-08-31T10:32:39.319+02:00"
+                            "created_at": "2026-12-31T00:33:33.995+01:00",
+                            "updated_at": "2026-12-31T00:33:33.995+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.315+02:00",
-                        "updated_at": "2026-08-31T10:32:39.315+02:00"
+                        "created_at": "2026-12-31T00:33:33.993+01:00",
+                        "updated_at": "2026-12-31T00:33:33.993+01:00"
                       },
                       {
                         "id": "106650c4-d6f6-5c43-ba44-fdd4353b369b",
@@ -6141,12 +6153,12 @@
                             "slug": "taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.319+02:00",
-                            "updated_at": "2026-08-31T10:32:39.319+02:00"
+                            "created_at": "2026-12-31T00:33:33.995+01:00",
+                            "updated_at": "2026-12-31T00:33:33.995+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.315+02:00",
-                        "updated_at": "2026-08-31T10:32:39.315+02:00"
+                        "created_at": "2026-12-31T00:33:33.993+01:00",
+                        "updated_at": "2026-12-31T00:33:33.993+01:00"
                       },
                       {
                         "id": "90b8e848-5d73-5866-a250-c1f5d33eb3d7",
@@ -6177,12 +6189,12 @@
                             "slug": "element-de-taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.319+02:00",
-                            "updated_at": "2026-08-31T10:32:39.319+02:00"
+                            "created_at": "2026-12-31T00:33:33.995+01:00",
+                            "updated_at": "2026-12-31T00:33:33.995+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.315+02:00",
-                        "updated_at": "2026-08-31T10:32:39.315+02:00"
+                        "created_at": "2026-12-31T00:33:33.993+01:00",
+                        "updated_at": "2026-12-31T00:33:33.993+01:00"
                       }
                     ]
                   }
@@ -6255,14 +6267,14 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "49c3af1c-16ab-422a-9dd1-c26b0e72dc73",
+                      "id": "e628705c-a8ac-4489-ac2a-37ff76b0ecbf",
                       "migration_identifier": "agenda-category-from-api-1",
                       "parent_id": null,
                       "position": 3,
                       "is_taxonomy": false,
                       "localizations": {
                         "fr": {
-                          "id": "3b9cf727-3d02-48c7-8ec1-ecb4182195ef",
+                          "id": "e12af81e-b0c1-4420-956d-afe518cc039c",
                           "migration_identifier": "agenda-category-from-api-1-fr",
                           "name": "Ma nouvelle catégorie",
                           "breadcrumb_title": null,
@@ -6284,7 +6296,7 @@
                           "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                           "blocks": [
                             {
-                              "id": "32ed7a57-34b7-46b0-b734-b64bdab87690",
+                              "id": "abbbff2b-6163-489c-bcc1-8cd70751c503",
                               "migration_identifier": "agenda-category-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -6302,16 +6314,16 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:40.049+02:00",
-                              "updated_at": "2026-08-31T10:32:40.049+02:00"
+                              "created_at": "2026-12-31T00:33:34.747+01:00",
+                              "updated_at": "2026-12-31T00:33:34.747+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:40.047+02:00",
-                          "updated_at": "2026-08-31T10:32:40.063+02:00"
+                          "created_at": "2026-12-31T00:33:34.746+01:00",
+                          "updated_at": "2026-12-31T00:33:34.755+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:40.046+02:00",
-                      "updated_at": "2026-08-31T10:32:40.064+02:00"
+                      "created_at": "2026-12-31T00:33:34.745+01:00",
+                      "updated_at": "2026-12-31T00:33:34.756+01:00"
                     }
                   }
                 }
@@ -6437,14 +6449,14 @@
                     "value": {
                       "created": [
                         {
-                          "id": "cbe6664c-535c-417b-a04c-3cd8e40f21cb",
+                          "id": "45f39ba6-4ae8-4a1f-bd31-8e8938ad8afc",
                           "migration_identifier": "agenda-category-from-api-1",
                           "parent_id": null,
                           "position": 3,
                           "is_taxonomy": false,
                           "localizations": {
                             "fr": {
-                              "id": "ef770272-968a-42bc-b798-9bcd476f9e8b",
+                              "id": "6ba8a7fb-4281-413a-9207-07c678dcd6a3",
                               "migration_identifier": "agenda-category-from-api-1-fr",
                               "name": "Ma nouvelle catégorie",
                               "breadcrumb_title": null,
@@ -6466,7 +6478,7 @@
                               "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                               "blocks": [
                                 {
-                                  "id": "9d54987b-77f0-4988-bdc1-ec6b20688d7d",
+                                  "id": "6a01a69f-a7dd-45c7-9614-0d9d723492a8",
                                   "migration_identifier": "agenda-category-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -6484,16 +6496,16 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:40.109+02:00",
-                                  "updated_at": "2026-08-31T10:32:40.109+02:00"
+                                  "created_at": "2026-12-31T00:33:34.806+01:00",
+                                  "updated_at": "2026-12-31T00:33:34.806+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:40.108+02:00",
-                              "updated_at": "2026-08-31T10:32:40.111+02:00"
+                              "created_at": "2026-12-31T00:33:34.805+01:00",
+                              "updated_at": "2026-12-31T00:33:34.808+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:40.107+02:00",
-                          "updated_at": "2026-08-31T10:32:40.112+02:00"
+                          "created_at": "2026-12-31T00:33:34.804+01:00",
+                          "updated_at": "2026-12-31T00:33:34.809+01:00"
                         }
                       ],
                       "updated": [
@@ -6526,12 +6538,12 @@
                               "slug": "categorie-de-test",
                               "summary": null,
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.319+02:00",
-                              "updated_at": "2026-08-31T10:32:40.151+02:00"
+                              "created_at": "2026-12-31T00:33:33.995+01:00",
+                              "updated_at": "2026-12-31T00:33:34.825+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.315+02:00",
-                          "updated_at": "2026-08-31T10:32:40.151+02:00"
+                          "created_at": "2026-12-31T00:33:33.993+01:00",
+                          "updated_at": "2026-12-31T00:33:34.826+01:00"
                         }
                       ],
                       "errors": []
@@ -6716,12 +6728,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.319+02:00",
-                          "updated_at": "2026-08-31T10:32:39.319+02:00"
+                          "created_at": "2026-12-31T00:33:33.995+01:00",
+                          "updated_at": "2026-12-31T00:33:33.995+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.315+02:00",
-                      "updated_at": "2026-08-31T10:32:39.315+02:00"
+                      "created_at": "2026-12-31T00:33:33.993+01:00",
+                      "updated_at": "2026-12-31T00:33:33.993+01:00"
                     }
                   }
                 }
@@ -6829,12 +6841,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.319+02:00",
-                          "updated_at": "2026-08-31T10:32:40.231+02:00"
+                          "created_at": "2026-12-31T00:33:33.995+01:00",
+                          "updated_at": "2026-12-31T00:33:34.957+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.315+02:00",
-                      "updated_at": "2026-08-31T10:32:40.231+02:00"
+                      "created_at": "2026-12-31T00:33:33.993+01:00",
+                      "updated_at": "2026-12-31T00:33:34.958+01:00"
                     }
                   }
                 }
@@ -7050,6 +7062,293 @@
                   "Successful operation": {
                     "value": [
                       {
+                        "id": "66db0d42-a73a-5800-8205-a55310bc36f7",
+                        "migration_identifier": null,
+                        "from_day": "2025-07-02",
+                        "to_day": "2025-07-02",
+                        "time_zone": "Europe/Paris",
+                        "created_by_id": null,
+                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
+                        "localizations": {
+                          "fr": {
+                            "id": "9e036690-77b0-52b0-a4d2-97a1e0132cfd",
+                            "migration_identifier": null,
+                            "title": "2e événement enfant avec 1 seul créneau",
+                            "featured_media_id": null,
+                            "featured_media_alt": null,
+                            "featured_image": {
+                              "blob_id": null,
+                              "alt": null,
+                              "credit": null,
+                              "url": null
+                            },
+                            "meta_description": null,
+                            "published": true,
+                            "published_at": "2024-07-01T02:00:00.000+02:00",
+                            "slug": "child-2-single-slot",
+                            "subtitle": null,
+                            "summary": null,
+                            "text": null,
+                            "notes": null,
+                            "header_cta": false,
+                            "header_cta_label": null,
+                            "header_cta_url": null,
+                            "add_to_calendar_urls": null,
+                            "aliases": [],
+                            "blocks": [],
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
+                          }
+                        },
+                        "time_slots": [
+                          {
+                            "id": "71dc012b-9ee4-5d75-a2fd-1bbb7a10bfcf",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-02T07:00:00.000+02:00",
+                            "duration": 60,
+                            "localizations": {
+                              "fr": {
+                                "id": "22c5f301-6098-52c2-b2c6-84ceb26533f8",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "02-07-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          }
+                        ],
+                        "category_ids": [],
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
+                      },
+                      {
+                        "id": "6c4f2fb8-e1f4-5b60-87e6-f02f89370f7f",
+                        "migration_identifier": null,
+                        "from_day": "2025-07-03",
+                        "to_day": "2025-07-03",
+                        "time_zone": "Europe/Paris",
+                        "created_by_id": null,
+                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
+                        "localizations": {
+                          "fr": {
+                            "id": "3f979d4f-0bdd-5f5d-9951-4d8f5f462cb8",
+                            "migration_identifier": null,
+                            "title": "3e événement enfant avec créneaux sur un jour",
+                            "featured_media_id": null,
+                            "featured_media_alt": null,
+                            "featured_image": {
+                              "blob_id": null,
+                              "alt": null,
+                              "credit": null,
+                              "url": null
+                            },
+                            "meta_description": null,
+                            "published": true,
+                            "published_at": "2024-07-01T02:00:00.000+02:00",
+                            "slug": "child-3-multiple-slots-on-same_day",
+                            "subtitle": null,
+                            "summary": null,
+                            "text": null,
+                            "notes": null,
+                            "header_cta": false,
+                            "header_cta_label": null,
+                            "header_cta_url": null,
+                            "add_to_calendar_urls": null,
+                            "aliases": [],
+                            "blocks": [],
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
+                          }
+                        },
+                        "time_slots": [
+                          {
+                            "id": "4fd5b900-7b17-50f6-8f3d-75de4d98fa13",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-03T08:00:00.000+02:00",
+                            "duration": 60,
+                            "localizations": {
+                              "fr": {
+                                "id": "2f0f0865-150a-56ef-9153-52105b8cb773",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "03-08-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          },
+                          {
+                            "id": "87e3157d-8538-5056-abbd-05c3543857cc",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-03T12:00:00.000+02:00",
+                            "duration": 60,
+                            "localizations": {
+                              "fr": {
+                                "id": "0df318d3-f16b-5184-ad5a-53496625ca71",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "03-12-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          },
+                          {
+                            "id": "08af8e1b-f3ae-5e3f-ace6-927a447ce0f0",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-03T16:00:00.000+02:00",
+                            "duration": 60,
+                            "localizations": {
+                              "fr": {
+                                "id": "721ba716-e513-526e-8163-ba85c7f73af6",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "03-16-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          }
+                        ],
+                        "category_ids": [],
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
+                      },
+                      {
+                        "id": "ac0190ec-ace5-5072-8119-dde740e7c20e",
+                        "migration_identifier": null,
+                        "from_day": "2025-07-02",
+                        "to_day": "2025-07-05",
+                        "time_zone": "Europe/Paris",
+                        "created_by_id": null,
+                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
+                        "localizations": {
+                          "fr": {
+                            "id": "0191c170-4928-519a-a8d1-2111d48d7fb6",
+                            "migration_identifier": null,
+                            "title": "4e événement enfant avec créneaux sur plusieurs jours",
+                            "featured_media_id": null,
+                            "featured_media_alt": null,
+                            "featured_image": {
+                              "blob_id": null,
+                              "alt": null,
+                              "credit": null,
+                              "url": null
+                            },
+                            "meta_description": null,
+                            "published": true,
+                            "published_at": "2024-07-01T02:00:00.000+02:00",
+                            "slug": "child-4-multiple-slots-on-different-days",
+                            "subtitle": null,
+                            "summary": null,
+                            "text": null,
+                            "notes": null,
+                            "header_cta": false,
+                            "header_cta_label": null,
+                            "header_cta_url": null,
+                            "add_to_calendar_urls": null,
+                            "aliases": [],
+                            "blocks": [],
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
+                          }
+                        },
+                        "time_slots": [
+                          {
+                            "id": "56a66586-e0b8-551d-91c1-a5ee2e4c1c53",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-02T08:00:00.000+02:00",
+                            "duration": 14400,
+                            "localizations": {
+                              "fr": {
+                                "id": "40db2563-dfb6-5468-a4d3-297b5b426194",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "02-08-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          },
+                          {
+                            "id": "56af6691-1d6b-5477-8b85-60cf118efdae",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-03T08:30:00.000+02:00",
+                            "duration": 14400,
+                            "localizations": {
+                              "fr": {
+                                "id": "10e6847c-aee7-5630-ae53-b766276d4a7f",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "03-08-30",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          },
+                          {
+                            "id": "b3a89e5a-fbe0-51c4-835c-3414bd39ffed",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-05T08:00:00.000+02:00",
+                            "duration": 14400,
+                            "localizations": {
+                              "fr": {
+                                "id": "c938c5cb-f074-59f5-ae6a-552b03e52623",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "05-08-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          },
+                          {
+                            "id": "b6090267-68f9-54f5-96d8-cb2eeea24646",
+                            "migration_identifier": null,
+                            "datetime": "2025-07-05T20:00:00.000+02:00",
+                            "duration": 14400,
+                            "localizations": {
+                              "fr": {
+                                "id": "f6a36b4d-2328-5fe9-8474-b69c51fc435b",
+                                "migration_identifier": null,
+                                "place": null,
+                                "slug": "05-20-00",
+                                "add_to_calendar_urls": null,
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
+                              }
+                            },
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
+                          }
+                        ],
+                        "category_ids": [],
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
+                      },
+                      {
                         "id": "f1140bb9-e443-59fc-a8ac-116097f726d1",
                         "migration_identifier": "test-event-fixture-1",
                         "from_day": "2024-07-12",
@@ -7090,8 +7389,8 @@
                             },
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [
@@ -7113,19 +7412,19 @@
                                   "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Coupe%20du%20Monde%20d%27Escalade%202024%20-%20Chamonix%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T10:00:00Z",
                                   "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Coupe%20du%20Monde%20d%27Escalade%202024%20-%20Chamonix%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T10:00:00Z"
                                 },
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           }
                         ],
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "3bad735a-6202-58e6-9639-de6d21a5ae1f",
@@ -7162,8 +7461,8 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [
@@ -7179,17 +7478,17 @@
                                 "place": null,
                                 "slug": "14-09-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           }
                         ],
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "a45392dd-c842-506c-a57d-51deaaf9a800",
@@ -7226,16 +7525,16 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [],
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "b2d56bf0-65b4-5d1e-92dd-a3cd3eabc770",
@@ -7272,8 +7571,8 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [
@@ -7289,17 +7588,17 @@
                                 "place": null,
                                 "slug": "15-09-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           }
                         ],
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "7cf4695a-862b-50cc-82ff-0a2b3b98c918",
@@ -7336,8 +7635,8 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [
@@ -7353,12 +7652,12 @@
                                 "place": null,
                                 "slug": "01-07-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           },
                           {
                             "id": "94cce073-7cb5-5a28-9672-60a11b9f993d",
@@ -7372,12 +7671,12 @@
                                 "place": null,
                                 "slug": "01-07-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           },
                           {
                             "id": "647402bd-f1d5-5fda-bc44-1ef2b183cab1",
@@ -7391,12 +7690,12 @@
                                 "place": null,
                                 "slug": "01-07-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           },
                           {
                             "id": "6b1c68f9-22fa-5494-9ece-1c54c2a2b4b5",
@@ -7410,12 +7709,12 @@
                                 "place": null,
                                 "slug": "01-07-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           },
                           {
                             "id": "4df4e5dc-4c61-5029-977a-871fb400ced5",
@@ -7429,17 +7728,17 @@
                                 "place": null,
                                 "slug": "01-07-00",
                                 "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
+                                "created_at": "2026-12-31T00:33:34.001+01:00",
+                                "updated_at": "2026-12-31T00:33:34.001+01:00"
                               }
                             },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
+                            "created_at": "2026-12-31T00:33:34.003+01:00",
+                            "updated_at": "2026-12-31T00:33:34.003+01:00"
                           }
                         ],
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
@@ -7476,14 +7775,14 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [],
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       },
                       {
                         "id": "53dbe65c-5cc2-5560-ad7e-0a5482554663",
@@ -7520,301 +7819,14 @@
                             "add_to_calendar_urls": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
+                            "created_at": "2026-12-31T00:33:33.998+01:00",
+                            "updated_at": "2026-12-31T00:33:33.998+01:00"
                           }
                         },
                         "time_slots": [],
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
-                      },
-                      {
-                        "id": "66db0d42-a73a-5800-8205-a55310bc36f7",
-                        "migration_identifier": null,
-                        "from_day": "2025-07-02",
-                        "to_day": "2025-07-02",
-                        "time_zone": "Europe/Paris",
-                        "created_by_id": null,
-                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
-                        "localizations": {
-                          "fr": {
-                            "id": "9e036690-77b0-52b0-a4d2-97a1e0132cfd",
-                            "migration_identifier": null,
-                            "title": "2e événement enfant avec 1 seul créneau",
-                            "featured_media_id": null,
-                            "featured_media_alt": null,
-                            "featured_image": {
-                              "blob_id": null,
-                              "alt": null,
-                              "credit": null,
-                              "url": null
-                            },
-                            "meta_description": null,
-                            "published": true,
-                            "published_at": "2024-07-01T02:00:00.000+02:00",
-                            "slug": "child-2-single-slot",
-                            "subtitle": null,
-                            "summary": null,
-                            "text": null,
-                            "notes": null,
-                            "header_cta": false,
-                            "header_cta_label": null,
-                            "header_cta_url": null,
-                            "add_to_calendar_urls": null,
-                            "aliases": [],
-                            "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
-                          }
-                        },
-                        "time_slots": [
-                          {
-                            "id": "71dc012b-9ee4-5d75-a2fd-1bbb7a10bfcf",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-02T07:00:00.000+02:00",
-                            "duration": 60,
-                            "localizations": {
-                              "fr": {
-                                "id": "22c5f301-6098-52c2-b2c6-84ceb26533f8",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "02-07-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          }
-                        ],
-                        "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
-                      },
-                      {
-                        "id": "6c4f2fb8-e1f4-5b60-87e6-f02f89370f7f",
-                        "migration_identifier": null,
-                        "from_day": "2025-07-03",
-                        "to_day": "2025-07-03",
-                        "time_zone": "Europe/Paris",
-                        "created_by_id": null,
-                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
-                        "localizations": {
-                          "fr": {
-                            "id": "3f979d4f-0bdd-5f5d-9951-4d8f5f462cb8",
-                            "migration_identifier": null,
-                            "title": "3e événement enfant avec créneaux sur un jour",
-                            "featured_media_id": null,
-                            "featured_media_alt": null,
-                            "featured_image": {
-                              "blob_id": null,
-                              "alt": null,
-                              "credit": null,
-                              "url": null
-                            },
-                            "meta_description": null,
-                            "published": true,
-                            "published_at": "2024-07-01T02:00:00.000+02:00",
-                            "slug": "child-3-multiple-slots-on-same_day",
-                            "subtitle": null,
-                            "summary": null,
-                            "text": null,
-                            "notes": null,
-                            "header_cta": false,
-                            "header_cta_label": null,
-                            "header_cta_url": null,
-                            "add_to_calendar_urls": null,
-                            "aliases": [],
-                            "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
-                          }
-                        },
-                        "time_slots": [
-                          {
-                            "id": "4fd5b900-7b17-50f6-8f3d-75de4d98fa13",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-03T08:00:00.000+02:00",
-                            "duration": 60,
-                            "localizations": {
-                              "fr": {
-                                "id": "2f0f0865-150a-56ef-9153-52105b8cb773",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "03-08-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          },
-                          {
-                            "id": "87e3157d-8538-5056-abbd-05c3543857cc",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-03T12:00:00.000+02:00",
-                            "duration": 60,
-                            "localizations": {
-                              "fr": {
-                                "id": "0df318d3-f16b-5184-ad5a-53496625ca71",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "03-12-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          },
-                          {
-                            "id": "08af8e1b-f3ae-5e3f-ace6-927a447ce0f0",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-03T16:00:00.000+02:00",
-                            "duration": 60,
-                            "localizations": {
-                              "fr": {
-                                "id": "721ba716-e513-526e-8163-ba85c7f73af6",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "03-16-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          }
-                        ],
-                        "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
-                      },
-                      {
-                        "id": "ac0190ec-ace5-5072-8119-dde740e7c20e",
-                        "migration_identifier": null,
-                        "from_day": "2025-07-02",
-                        "to_day": "2025-07-05",
-                        "time_zone": "Europe/Paris",
-                        "created_by_id": null,
-                        "parent_id": "54a2dbda-9a70-550b-b83f-47582fd33d1e",
-                        "localizations": {
-                          "fr": {
-                            "id": "0191c170-4928-519a-a8d1-2111d48d7fb6",
-                            "migration_identifier": null,
-                            "title": "4e événement enfant avec créneaux sur plusieurs jours",
-                            "featured_media_id": null,
-                            "featured_media_alt": null,
-                            "featured_image": {
-                              "blob_id": null,
-                              "alt": null,
-                              "credit": null,
-                              "url": null
-                            },
-                            "meta_description": null,
-                            "published": true,
-                            "published_at": "2024-07-01T02:00:00.000+02:00",
-                            "slug": "child-4-multiple-slots-on-different-days",
-                            "subtitle": null,
-                            "summary": null,
-                            "text": null,
-                            "notes": null,
-                            "header_cta": false,
-                            "header_cta_label": null,
-                            "header_cta_url": null,
-                            "add_to_calendar_urls": null,
-                            "aliases": [],
-                            "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.322+02:00",
-                            "updated_at": "2026-08-31T10:32:39.322+02:00"
-                          }
-                        },
-                        "time_slots": [
-                          {
-                            "id": "56a66586-e0b8-551d-91c1-a5ee2e4c1c53",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-02T08:00:00.000+02:00",
-                            "duration": 14400,
-                            "localizations": {
-                              "fr": {
-                                "id": "40db2563-dfb6-5468-a4d3-297b5b426194",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "02-08-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          },
-                          {
-                            "id": "56af6691-1d6b-5477-8b85-60cf118efdae",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-03T08:30:00.000+02:00",
-                            "duration": 14400,
-                            "localizations": {
-                              "fr": {
-                                "id": "10e6847c-aee7-5630-ae53-b766276d4a7f",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "03-08-30",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          },
-                          {
-                            "id": "b3a89e5a-fbe0-51c4-835c-3414bd39ffed",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-05T08:00:00.000+02:00",
-                            "duration": 14400,
-                            "localizations": {
-                              "fr": {
-                                "id": "c938c5cb-f074-59f5-ae6a-552b03e52623",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "05-08-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          },
-                          {
-                            "id": "b6090267-68f9-54f5-96d8-cb2eeea24646",
-                            "migration_identifier": null,
-                            "datetime": "2025-07-05T20:00:00.000+02:00",
-                            "duration": 14400,
-                            "localizations": {
-                              "fr": {
-                                "id": "f6a36b4d-2328-5fe9-8474-b69c51fc435b",
-                                "migration_identifier": null,
-                                "place": null,
-                                "slug": "05-20-00",
-                                "add_to_calendar_urls": null,
-                                "created_at": "2026-08-31T10:32:39.326+02:00",
-                                "updated_at": "2026-08-31T10:32:39.326+02:00"
-                              }
-                            },
-                            "created_at": "2026-08-31T10:32:39.330+02:00",
-                            "updated_at": "2026-08-31T10:32:39.330+02:00"
-                          }
-                        ],
-                        "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.332+02:00",
-                        "updated_at": "2026-08-31T10:32:39.332+02:00"
+                        "created_at": "2026-12-31T00:33:34.005+01:00",
+                        "updated_at": "2026-12-31T00:33:34.005+01:00"
                       }
                     ]
                   }
@@ -7887,7 +7899,7 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "8e2abc96-77e9-42b1-8792-c90c8c72c1ee",
+                      "id": "6d2eefb9-c344-495a-bd12-eb415e435581",
                       "migration_identifier": "event-from-api-1",
                       "from_day": "2024-12-24",
                       "to_day": "2024-12-24",
@@ -7896,7 +7908,7 @@
                       "parent_id": null,
                       "localizations": {
                         "fr": {
-                          "id": "54b923f6-bf56-4c1c-9e6d-c1a64fb24025",
+                          "id": "7b6fd394-fa6e-4d94-84f3-70ebb636c241",
                           "migration_identifier": "event-from-api-1-fr",
                           "title": "Noël",
                           "featured_media_id": null,
@@ -7923,17 +7935,17 @@
                             "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&ST=20241224&ET=20241224&DUR=allday&DESC=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
                             "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24&enddt=2024-12-25&allday=true&body=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
                             "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24&enddt=2024-12-25&allday=true&body=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
-                            "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART;VALUE=DATE:20241224%0ADTEND;VALUE=DATE:20241225%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:Le%20repas%20de%20No%C3%ABl%20en%20famille.%0AUID:-20241223T230000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR"
+                            "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART;VALUE=DATE:20241224%0ADTEND;VALUE=DATE:20241225%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:Le%20repas%20de%20No%C3%ABl%20en%20famille.%0AUID:-20241223T230000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR"
                           },
                           "aliases": [
                             {
-                              "id": "e0083f0a-2479-45fe-8d74-a3641ef502d4",
+                              "id": "f63ab231-6c75-496f-8bd5-044b88b77029",
                               "path": "/repas-de-noel/"
                             }
                           ],
                           "blocks": [
                             {
-                              "id": "3aa3570a-46c9-45de-a0f6-22318fbb599a",
+                              "id": "736b3455-f650-4c46-80df-61784f392029",
                               "migration_identifier": "event-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -7951,46 +7963,46 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:40.485+02:00",
-                              "updated_at": "2026-08-31T10:32:40.485+02:00"
+                              "created_at": "2026-12-31T00:33:35.234+01:00",
+                              "updated_at": "2026-12-31T00:33:35.234+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:40.484+02:00",
-                          "updated_at": "2026-08-31T10:32:40.530+02:00"
+                          "created_at": "2026-12-31T00:33:35.232+01:00",
+                          "updated_at": "2026-12-31T00:33:35.266+01:00"
                         }
                       },
                       "time_slots": [
                         {
-                          "id": "9d5a1c5a-b7a4-40d4-a92f-94eecb7b0813",
+                          "id": "60e99222-c43a-4e02-8c80-7811e84d82db",
                           "migration_identifier": "event-from-api-1-time-slot-1",
                           "datetime": "2024-12-24T19:00:00.000+01:00",
                           "duration": 10800,
                           "localizations": {
                             "fr": {
-                              "id": "2d913915-cf38-470f-bde1-8b062fa4db39",
+                              "id": "0666adb4-1067-46d7-b21e-3009dd8c1c02",
                               "migration_identifier": "event-from-api-1-time-slot-1-fr",
                               "place": "Salle à manger",
                               "slug": "24-19-00",
                               "add_to_calendar_urls": {
-                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART:20241224T180000Z%0ADTEND:20241224T210000Z%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E%0AUID:-20241224T180000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR",
+                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART:20241224T180000Z%0ADTEND:20241224T210000Z%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E%0AUID:-20241224T180000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR",
                                 "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&ST=20241224T180000Z&DUR=0300&DESC=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                 "google": "https://www.google.com/calendar/render?action=TEMPLATE&text=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&dates=20241224T190000/20241224T220000&ctz=Europe/Paris&details=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                 "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24T18:00:00Z&enddt=2024-12-24T21:00:00Z&body=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                 "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24T18:00:00Z&enddt=2024-12-24T21:00:00Z&body=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E"
                               },
-                              "created_at": "2026-08-31T10:32:40.493+02:00",
-                              "updated_at": "2026-08-31T10:32:40.493+02:00"
+                              "created_at": "2026-12-31T00:33:35.243+01:00",
+                              "updated_at": "2026-12-31T00:33:35.243+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:40.490+02:00",
-                          "updated_at": "2026-08-31T10:32:40.495+02:00"
+                          "created_at": "2026-12-31T00:33:35.241+01:00",
+                          "updated_at": "2026-12-31T00:33:35.245+01:00"
                         }
                       ],
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:40.482+02:00",
-                      "updated_at": "2026-08-31T10:32:40.531+02:00"
+                      "created_at": "2026-12-31T00:33:35.229+01:00",
+                      "updated_at": "2026-12-31T00:33:35.267+01:00"
                     }
                   }
                 }
@@ -8117,7 +8129,7 @@
                     "value": {
                       "created": [
                         {
-                          "id": "ab9fa2fe-203c-4836-a2d5-9805e8dbe0a4",
+                          "id": "4e64f488-ea94-4452-8ef0-27b3e1832076",
                           "migration_identifier": "event-from-api-1",
                           "from_day": "2024-12-24",
                           "to_day": "2024-12-24",
@@ -8126,7 +8138,7 @@
                           "parent_id": null,
                           "localizations": {
                             "fr": {
-                              "id": "732129b7-42b9-4ff0-a1ae-279f4552fa17",
+                              "id": "d1523ed5-a50b-4de6-afe5-4a235efd2552",
                               "migration_identifier": "event-from-api-1-fr",
                               "title": "Noël",
                               "featured_media_id": null,
@@ -8153,12 +8165,12 @@
                                 "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&ST=20241224&ET=20241224&DUR=allday&DESC=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
                                 "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24&enddt=2024-12-25&allday=true&body=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
                                 "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24&enddt=2024-12-25&allday=true&body=Le%20repas%20de%20No%C3%ABl%20en%20famille.",
-                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART;VALUE=DATE:20241224%0ADTEND;VALUE=DATE:20241225%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:Le%20repas%20de%20No%C3%ABl%20en%20famille.%0AUID:-20241223T230000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR"
+                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART;VALUE=DATE:20241224%0ADTEND;VALUE=DATE:20241225%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:Le%20repas%20de%20No%C3%ABl%20en%20famille.%0AUID:-20241223T230000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR"
                               },
                               "aliases": [],
                               "blocks": [
                                 {
-                                  "id": "90f33a3f-c0d4-45fa-9793-e1851cb111d2",
+                                  "id": "628448e4-cdca-4170-8c53-4fb19388575c",
                                   "migration_identifier": "event-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -8176,46 +8188,46 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:40.619+02:00",
-                                  "updated_at": "2026-08-31T10:32:40.619+02:00"
+                                  "created_at": "2026-12-31T00:33:35.329+01:00",
+                                  "updated_at": "2026-12-31T00:33:35.329+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:40.617+02:00",
-                              "updated_at": "2026-08-31T10:32:40.623+02:00"
+                              "created_at": "2026-12-31T00:33:35.328+01:00",
+                              "updated_at": "2026-12-31T00:33:35.331+01:00"
                             }
                           },
                           "time_slots": [
                             {
-                              "id": "97f48d18-47dc-4210-8c22-263366e33c60",
+                              "id": "0fba7640-2c14-4c75-a129-8608ec5032e9",
                               "migration_identifier": "event-from-api-1-time-slot-1",
                               "datetime": "2024-12-24T19:00:00.000+01:00",
                               "duration": 10800,
                               "localizations": {
                                 "fr": {
-                                  "id": "653fb591-d8d1-4d07-935e-5bf263bf32af",
+                                  "id": "8811f0b0-9919-4ef5-bf46-b2a9c4b74ff0",
                                   "migration_identifier": "event-from-api-1-time-slot-1-fr",
                                   "place": "Salle à manger",
                                   "slug": "24-19-00",
                                   "add_to_calendar_urls": {
-                                    "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART:20241224T180000Z%0ADTEND:20241224T210000Z%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E%0AUID:-20241224T180000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR",
+                                    "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART:20241224T180000Z%0ADTEND:20241224T210000Z%0ASUMMARY:No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0ADESCRIPTION:%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E%0AUID:-20241224T180000Z-No%C3%ABl%20Le%20repas%20de%20No%C3%ABl%0AEND:VEVENT%0AEND:VCALENDAR",
                                     "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&ST=20241224T180000Z&DUR=0300&DESC=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                     "google": "https://www.google.com/calendar/render?action=TEMPLATE&text=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&dates=20241224T190000/20241224T220000&ctz=Europe/Paris&details=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                     "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24T18:00:00Z&enddt=2024-12-24T21:00:00Z&body=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E",
                                     "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=No%C3%ABl%20Le%20repas%20de%20No%C3%ABl&startdt=2024-12-24T18:00:00Z&enddt=2024-12-24T21:00:00Z&body=%3Cp%3ELe%20repas%20de%20No%C3%ABl%20en%20famille.%3C%2Fp%3E"
                                   },
-                                  "created_at": "2026-08-31T10:32:40.629+02:00",
-                                  "updated_at": "2026-08-31T10:32:40.629+02:00"
+                                  "created_at": "2026-12-31T00:33:35.335+01:00",
+                                  "updated_at": "2026-12-31T00:33:35.335+01:00"
                                 }
                               },
-                              "created_at": "2026-08-31T10:32:40.626+02:00",
-                              "updated_at": "2026-08-31T10:32:40.630+02:00"
+                              "created_at": "2026-12-31T00:33:35.333+01:00",
+                              "updated_at": "2026-12-31T00:33:35.336+01:00"
                             }
                           ],
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:40.614+02:00",
-                          "updated_at": "2026-08-31T10:32:40.654+02:00"
+                          "created_at": "2026-12-31T00:33:35.327+01:00",
+                          "updated_at": "2026-12-31T00:33:35.347+01:00"
                         }
                       ],
                       "updated": [
@@ -8256,12 +8268,12 @@
                                 "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=Mon%20nouveau%20titre%20&ST=20240712&ET=20240712&DUR=allday",
                                 "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12&enddt=2024-07-13&allday=true",
                                 "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12&enddt=2024-07-13&allday=true",
-                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART;VALUE=DATE:20240712%0ADTEND;VALUE=DATE:20240713%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240711T220000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR"
+                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART;VALUE=DATE:20240712%0ADTEND;VALUE=DATE:20240713%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240711T220000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR"
                               },
                               "aliases": [],
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.322+02:00",
-                              "updated_at": "2026-08-31T10:32:40.740+02:00"
+                              "created_at": "2026-12-31T00:33:33.998+01:00",
+                              "updated_at": "2026-12-31T00:33:35.406+01:00"
                             }
                           },
                           "time_slots": [
@@ -8277,25 +8289,25 @@
                                   "place": "Salon",
                                   "slug": "12-08-00",
                                   "add_to_calendar_urls": {
-                                    "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART:20240712T060000Z%0ADTEND:20240712T080000Z%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240712T060000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR",
+                                    "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART:20240712T060000Z%0ADTEND:20240712T080000Z%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240712T060000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR",
                                     "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=Mon%20nouveau%20titre%20&ST=20240712T060000Z&DUR=0200",
                                     "google": "https://www.google.com/calendar/render?action=TEMPLATE&text=Mon%20nouveau%20titre%20&dates=20240712T080000/20240712T100000&ctz=Europe/Paris",
                                     "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T08:00:00Z",
                                     "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T08:00:00Z"
                                   },
-                                  "created_at": "2026-08-31T10:32:39.326+02:00",
-                                  "updated_at": "2026-08-31T10:32:40.763+02:00"
+                                  "created_at": "2026-12-31T00:33:34.001+01:00",
+                                  "updated_at": "2026-12-31T00:33:35.449+01:00"
                                 }
                               },
-                              "created_at": "2026-08-31T10:32:39.330+02:00",
-                              "updated_at": "2026-08-31T10:32:40.764+02:00"
+                              "created_at": "2026-12-31T00:33:34.003+01:00",
+                              "updated_at": "2026-12-31T00:33:35.451+01:00"
                             }
                           ],
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:39.332+02:00",
-                          "updated_at": "2026-08-31T10:32:40.774+02:00"
+                          "created_at": "2026-12-31T00:33:34.005+01:00",
+                          "updated_at": "2026-12-31T00:33:35.461+01:00"
                         }
                       ],
                       "errors": []
@@ -8493,8 +8505,8 @@
                           },
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.322+02:00",
-                          "updated_at": "2026-08-31T10:32:39.322+02:00"
+                          "created_at": "2026-12-31T00:33:33.998+01:00",
+                          "updated_at": "2026-12-31T00:33:33.998+01:00"
                         }
                       },
                       "time_slots": [
@@ -8516,19 +8528,19 @@
                                 "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Coupe%20du%20Monde%20d%27Escalade%202024%20-%20Chamonix%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T10:00:00Z",
                                 "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Coupe%20du%20Monde%20d%27Escalade%202024%20-%20Chamonix%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T10:00:00Z"
                               },
-                              "created_at": "2026-08-31T10:32:39.326+02:00",
-                              "updated_at": "2026-08-31T10:32:39.326+02:00"
+                              "created_at": "2026-12-31T00:33:34.001+01:00",
+                              "updated_at": "2026-12-31T00:33:34.001+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.330+02:00",
-                          "updated_at": "2026-08-31T10:32:39.330+02:00"
+                          "created_at": "2026-12-31T00:33:34.003+01:00",
+                          "updated_at": "2026-12-31T00:33:34.003+01:00"
                         }
                       ],
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.332+02:00",
-                      "updated_at": "2026-08-31T10:32:39.332+02:00"
+                      "created_at": "2026-12-31T00:33:34.005+01:00",
+                      "updated_at": "2026-12-31T00:33:34.005+01:00"
                     }
                   }
                 }
@@ -8644,12 +8656,12 @@
                             "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=Mon%20nouveau%20titre%20&ST=20240712&ET=20240712&DUR=allday",
                             "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12&enddt=2024-07-13&allday=true",
                             "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12&enddt=2024-07-13&allday=true",
-                            "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART;VALUE=DATE:20240712%0ADTEND;VALUE=DATE:20240713%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240711T220000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR"
+                            "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART;VALUE=DATE:20240712%0ADTEND;VALUE=DATE:20240713%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240711T220000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR"
                           },
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.322+02:00",
-                          "updated_at": "2026-08-31T10:32:40.893+02:00"
+                          "created_at": "2026-12-31T00:33:33.998+01:00",
+                          "updated_at": "2026-12-31T00:33:35.589+01:00"
                         }
                       },
                       "time_slots": [
@@ -8665,25 +8677,25 @@
                               "place": "Salon",
                               "slug": "12-08-00",
                               "add_to_calendar_urls": {
-                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20260831T103240Z%0ADTSTART:20240712T060000Z%0ADTEND:20240712T080000Z%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240712T060000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR",
+                                "ical": "data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//AddToCalendar//RubyGem//EN%0ABEGIN:VEVENT%0ADTSTAMP:20261231T003335Z%0ADTSTART:20240712T060000Z%0ADTEND:20240712T080000Z%0ASUMMARY:Mon%20nouveau%20titre%20%0AUID:-20240712T060000Z-Mon%20nouveau%20titre%20%0AEND:VEVENT%0AEND:VCALENDAR",
                                 "yahoo": "https://calendar.yahoo.com/?v=60&TITLE=Mon%20nouveau%20titre%20&ST=20240712T060000Z&DUR=0200",
                                 "google": "https://www.google.com/calendar/render?action=TEMPLATE&text=Mon%20nouveau%20titre%20&dates=20240712T080000/20240712T100000&ctz=Europe/Paris",
                                 "office": "https://outlook.office.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T08:00:00Z",
                                 "outlook": "https://outlook.live.com/calendar/0/action/compose?rru=addevent&subject=Mon%20nouveau%20titre%20&startdt=2024-07-12T06:00:00Z&enddt=2024-07-12T08:00:00Z"
                               },
-                              "created_at": "2026-08-31T10:32:39.326+02:00",
-                              "updated_at": "2026-08-31T10:32:40.917+02:00"
+                              "created_at": "2026-12-31T00:33:34.001+01:00",
+                              "updated_at": "2026-12-31T00:33:35.611+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.330+02:00",
-                          "updated_at": "2026-08-31T10:32:40.918+02:00"
+                          "created_at": "2026-12-31T00:33:34.003+01:00",
+                          "updated_at": "2026-12-31T00:33:35.612+01:00"
                         }
                       ],
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.332+02:00",
-                      "updated_at": "2026-08-31T10:32:40.926+02:00"
+                      "created_at": "2026-12-31T00:33:34.005+01:00",
+                      "updated_at": "2026-12-31T00:33:35.623+01:00"
                     }
                   }
                 }
@@ -8927,12 +8939,12 @@
                             "slug": "categorie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.351+02:00",
-                            "updated_at": "2026-08-31T10:32:39.351+02:00"
+                            "created_at": "2026-12-31T00:33:34.019+01:00",
+                            "updated_at": "2026-12-31T00:33:34.019+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.347+02:00",
-                        "updated_at": "2026-08-31T10:32:39.347+02:00"
+                        "created_at": "2026-12-31T00:33:34.017+01:00",
+                        "updated_at": "2026-12-31T00:33:34.017+01:00"
                       },
                       {
                         "id": "106650c4-d6f6-5c43-ba44-fdd4353b369b",
@@ -8963,12 +8975,12 @@
                             "slug": "taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.351+02:00",
-                            "updated_at": "2026-08-31T10:32:39.351+02:00"
+                            "created_at": "2026-12-31T00:33:34.019+01:00",
+                            "updated_at": "2026-12-31T00:33:34.019+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.347+02:00",
-                        "updated_at": "2026-08-31T10:32:39.347+02:00"
+                        "created_at": "2026-12-31T00:33:34.017+01:00",
+                        "updated_at": "2026-12-31T00:33:34.017+01:00"
                       },
                       {
                         "id": "90b8e848-5d73-5866-a250-c1f5d33eb3d7",
@@ -8999,12 +9011,12 @@
                             "slug": "element-de-taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.351+02:00",
-                            "updated_at": "2026-08-31T10:32:39.351+02:00"
+                            "created_at": "2026-12-31T00:33:34.019+01:00",
+                            "updated_at": "2026-12-31T00:33:34.019+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.347+02:00",
-                        "updated_at": "2026-08-31T10:32:39.347+02:00"
+                        "created_at": "2026-12-31T00:33:34.017+01:00",
+                        "updated_at": "2026-12-31T00:33:34.017+01:00"
                       }
                     ]
                   }
@@ -9077,14 +9089,14 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "69c64757-79b6-432a-83e8-fb91dd35d616",
+                      "id": "5bab2e65-309a-48f1-abf3-0a7c9c3f0306",
                       "migration_identifier": "page-category-from-api-1",
                       "parent_id": null,
                       "position": 3,
                       "is_taxonomy": false,
                       "localizations": {
                         "fr": {
-                          "id": "a7761b36-db06-4d6a-b55e-d62ece43dee6",
+                          "id": "0135ddc5-0bba-4d57-8a62-53c0236ce3ca",
                           "migration_identifier": "page-category-from-api-1-fr",
                           "name": "Ma nouvelle catégorie",
                           "breadcrumb_title": null,
@@ -9106,7 +9118,7 @@
                           "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                           "blocks": [
                             {
-                              "id": "bbd27966-cb77-49ee-a5bc-b941cc38df89",
+                              "id": "bcf2e1b9-5d7d-4436-808b-c44f2e208527",
                               "migration_identifier": "page-category-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -9124,16 +9136,16 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:41.057+02:00",
-                              "updated_at": "2026-08-31T10:32:41.057+02:00"
+                              "created_at": "2026-12-31T00:33:35.753+01:00",
+                              "updated_at": "2026-12-31T00:33:35.753+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:41.056+02:00",
-                          "updated_at": "2026-08-31T10:32:41.059+02:00"
+                          "created_at": "2026-12-31T00:33:35.751+01:00",
+                          "updated_at": "2026-12-31T00:33:35.756+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:41.054+02:00",
-                      "updated_at": "2026-08-31T10:32:41.060+02:00"
+                      "created_at": "2026-12-31T00:33:35.749+01:00",
+                      "updated_at": "2026-12-31T00:33:35.757+01:00"
                     }
                   }
                 }
@@ -9259,14 +9271,14 @@
                     "value": {
                       "created": [
                         {
-                          "id": "fe6780e3-0c1d-4c53-8aa3-2a054f37a18d",
+                          "id": "028fdc40-6458-4489-a849-c8c613930bf3",
                           "migration_identifier": "page-category-from-api-1",
                           "parent_id": null,
                           "position": 3,
                           "is_taxonomy": false,
                           "localizations": {
                             "fr": {
-                              "id": "63f91b65-a83e-4bc9-b473-a9bdc779f660",
+                              "id": "de420f06-c5f0-4790-a44b-ce80c1321a26",
                               "migration_identifier": "page-category-from-api-1-fr",
                               "name": "Ma nouvelle catégorie",
                               "breadcrumb_title": null,
@@ -9288,7 +9300,7 @@
                               "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                               "blocks": [
                                 {
-                                  "id": "be059e0b-1425-4752-a9c5-bc03740770fe",
+                                  "id": "273fbfb4-1501-418e-948f-a530238d5b56",
                                   "migration_identifier": "page-category-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -9306,16 +9318,16 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:41.106+02:00",
-                                  "updated_at": "2026-08-31T10:32:41.106+02:00"
+                                  "created_at": "2026-12-31T00:33:35.812+01:00",
+                                  "updated_at": "2026-12-31T00:33:35.812+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:41.105+02:00",
-                              "updated_at": "2026-08-31T10:32:41.109+02:00"
+                              "created_at": "2026-12-31T00:33:35.811+01:00",
+                              "updated_at": "2026-12-31T00:33:35.814+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:41.104+02:00",
-                          "updated_at": "2026-08-31T10:32:41.110+02:00"
+                          "created_at": "2026-12-31T00:33:35.809+01:00",
+                          "updated_at": "2026-12-31T00:33:35.815+01:00"
                         }
                       ],
                       "updated": [
@@ -9348,12 +9360,12 @@
                               "slug": "categorie-de-test",
                               "summary": null,
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.351+02:00",
-                              "updated_at": "2026-08-31T10:32:41.120+02:00"
+                              "created_at": "2026-12-31T00:33:34.019+01:00",
+                              "updated_at": "2026-12-31T00:33:35.827+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.347+02:00",
-                          "updated_at": "2026-08-31T10:32:41.121+02:00"
+                          "created_at": "2026-12-31T00:33:34.017+01:00",
+                          "updated_at": "2026-12-31T00:33:35.827+01:00"
                         }
                       ],
                       "errors": []
@@ -9538,12 +9550,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.351+02:00",
-                          "updated_at": "2026-08-31T10:32:39.351+02:00"
+                          "created_at": "2026-12-31T00:33:34.019+01:00",
+                          "updated_at": "2026-12-31T00:33:34.019+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.347+02:00",
-                      "updated_at": "2026-08-31T10:32:39.347+02:00"
+                      "created_at": "2026-12-31T00:33:34.017+01:00",
+                      "updated_at": "2026-12-31T00:33:34.017+01:00"
                     }
                   }
                 }
@@ -9651,12 +9663,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.351+02:00",
-                          "updated_at": "2026-08-31T10:32:41.194+02:00"
+                          "created_at": "2026-12-31T00:33:34.019+01:00",
+                          "updated_at": "2026-12-31T00:33:35.893+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.347+02:00",
-                      "updated_at": "2026-08-31T10:32:41.195+02:00"
+                      "created_at": "2026-12-31T00:33:34.017+01:00",
+                      "updated_at": "2026-12-31T00:33:35.893+01:00"
                     }
                   }
                 }
@@ -9905,13 +9917,13 @@
                             "header_cta_url": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.354+02:00",
-                            "updated_at": "2026-08-31T10:32:39.354+02:00"
+                            "created_at": "2026-12-31T00:33:34.022+01:00",
+                            "updated_at": "2026-12-31T00:33:34.022+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.358+02:00",
-                        "updated_at": "2026-08-31T10:32:39.358+02:00"
+                        "created_at": "2026-12-31T00:33:34.024+01:00",
+                        "updated_at": "2026-12-31T00:33:34.024+01:00"
                       },
                       {
                         "id": "aa9402a0-16f6-5075-b5b0-5467750ed326",
@@ -9947,15 +9959,15 @@
                             "header_cta_url": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.354+02:00",
-                            "updated_at": "2026-08-31T10:32:39.354+02:00"
+                            "created_at": "2026-12-31T00:33:34.022+01:00",
+                            "updated_at": "2026-12-31T00:33:34.022+01:00"
                           }
                         },
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.358+02:00",
-                        "updated_at": "2026-08-31T10:32:39.358+02:00"
+                        "created_at": "2026-12-31T00:33:34.024+01:00",
+                        "updated_at": "2026-12-31T00:33:34.024+01:00"
                       },
                       {
                         "id": "6e49bb62-957c-53e7-a05a-195160b0abdb",
@@ -9991,13 +10003,13 @@
                             "header_cta_url": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.354+02:00",
-                            "updated_at": "2026-08-31T10:32:39.354+02:00"
+                            "created_at": "2026-12-31T00:33:34.022+01:00",
+                            "updated_at": "2026-12-31T00:33:34.022+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.358+02:00",
-                        "updated_at": "2026-08-31T10:32:39.358+02:00"
+                        "created_at": "2026-12-31T00:33:34.024+01:00",
+                        "updated_at": "2026-12-31T00:33:34.024+01:00"
                       }
                     ]
                   }
@@ -10070,7 +10082,7 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "288b623d-3a67-4746-b7f6-cb108205cbd8",
+                      "id": "06f4981e-c02b-478e-99d5-fd47602f9b6e",
                       "migration_identifier": "page-from-api-1",
                       "type": null,
                       "parent_id": "aa678357-9416-5d2e-a7ec-f112e37c64e6",
@@ -10079,7 +10091,7 @@
                       "full_width": true,
                       "localizations": {
                         "fr": {
-                          "id": "ca503e11-f61a-4ebf-b7c6-13b66d505246",
+                          "id": "fc0e6edb-b388-4ed5-b96f-3ca0718c0032",
                           "migration_identifier": "page-from-api-1-fr",
                           "title": "Ma nouvelle page",
                           "breadcrumb_title": "Nouvelle page",
@@ -10103,13 +10115,13 @@
                           "header_cta_url": "https://www.example.com",
                           "aliases": [
                             {
-                              "id": "b2b23044-f790-4fb1-accc-7d845c70bdd1",
+                              "id": "a03c9f8d-b132-4dd3-a189-ad30e298e4fa",
                               "path": "/mon-ancien-lien/"
                             }
                           ],
                           "blocks": [
                             {
-                              "id": "9969387b-d164-4a03-9793-5b6c2e56bb4d",
+                              "id": "cc596f19-e0a8-43ff-8b2d-5017afe16dd3",
                               "migration_identifier": "page-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -10127,19 +10139,19 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:41.301+02:00",
-                              "updated_at": "2026-08-31T10:32:41.301+02:00"
+                              "created_at": "2026-12-31T00:33:36.035+01:00",
+                              "updated_at": "2026-12-31T00:33:36.035+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:41.300+02:00",
-                          "updated_at": "2026-08-31T10:32:41.312+02:00"
+                          "created_at": "2026-12-31T00:33:36.034+01:00",
+                          "updated_at": "2026-12-31T00:33:36.048+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:41.299+02:00",
-                      "updated_at": "2026-08-31T10:32:41.313+02:00"
+                      "created_at": "2026-12-31T00:33:36.032+01:00",
+                      "updated_at": "2026-12-31T00:33:36.049+01:00"
                     }
                   }
                 }
@@ -10261,7 +10273,7 @@
                     "value": {
                       "created": [
                         {
-                          "id": "8d34e9de-3b1b-438a-92d2-4b24ad88cf31",
+                          "id": "489723bf-24a9-44d4-91fe-9428e2e8fcd4",
                           "migration_identifier": "page-from-api-1",
                           "type": null,
                           "parent_id": "aa678357-9416-5d2e-a7ec-f112e37c64e6",
@@ -10270,7 +10282,7 @@
                           "full_width": true,
                           "localizations": {
                             "fr": {
-                              "id": "515d0864-b869-4ad6-819b-ea32ade689e0",
+                              "id": "23b4e766-8f58-4a90-972c-b929a9e69690",
                               "migration_identifier": "page-from-api-1-fr",
                               "title": "Ma nouvelle page",
                               "breadcrumb_title": "Nouvelle page",
@@ -10295,7 +10307,7 @@
                               "aliases": [],
                               "blocks": [
                                 {
-                                  "id": "8a9ac8bd-2337-403c-bb0a-47e21a1cdd71",
+                                  "id": "ad6613a8-1490-47f9-9968-a501204f3e7e",
                                   "migration_identifier": "page-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -10313,19 +10325,19 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:41.383+02:00",
-                                  "updated_at": "2026-08-31T10:32:41.383+02:00"
+                                  "created_at": "2026-12-31T00:33:36.100+01:00",
+                                  "updated_at": "2026-12-31T00:33:36.100+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:41.382+02:00",
-                              "updated_at": "2026-08-31T10:32:41.385+02:00"
+                              "created_at": "2026-12-31T00:33:36.099+01:00",
+                              "updated_at": "2026-12-31T00:33:36.102+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:41.381+02:00",
-                          "updated_at": "2026-08-31T10:32:41.386+02:00"
+                          "created_at": "2026-12-31T00:33:36.097+01:00",
+                          "updated_at": "2026-12-31T00:33:36.102+01:00"
                         }
                       ],
                       "updated": [
@@ -10363,15 +10375,15 @@
                               "header_cta_url": null,
                               "aliases": [],
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.354+02:00",
-                              "updated_at": "2026-08-31T10:32:41.405+02:00"
+                              "created_at": "2026-12-31T00:33:34.022+01:00",
+                              "updated_at": "2026-12-31T00:33:36.118+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:39.358+02:00",
-                          "updated_at": "2026-08-31T10:32:41.406+02:00"
+                          "created_at": "2026-12-31T00:33:34.024+01:00",
+                          "updated_at": "2026-12-31T00:33:36.119+01:00"
                         }
                       ],
                       "errors": []
@@ -10557,15 +10569,15 @@
                           "header_cta_url": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.354+02:00",
-                          "updated_at": "2026-08-31T10:32:39.354+02:00"
+                          "created_at": "2026-12-31T00:33:34.022+01:00",
+                          "updated_at": "2026-12-31T00:33:34.022+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.358+02:00",
-                      "updated_at": "2026-08-31T10:32:39.358+02:00"
+                      "created_at": "2026-12-31T00:33:34.024+01:00",
+                      "updated_at": "2026-12-31T00:33:34.024+01:00"
                     }
                   }
                 }
@@ -10678,15 +10690,15 @@
                           "header_cta_url": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.354+02:00",
-                          "updated_at": "2026-08-31T10:32:41.486+02:00"
+                          "created_at": "2026-12-31T00:33:34.022+01:00",
+                          "updated_at": "2026-12-31T00:33:36.198+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.358+02:00",
-                      "updated_at": "2026-08-31T10:32:41.487+02:00"
+                      "created_at": "2026-12-31T00:33:34.024+01:00",
+                      "updated_at": "2026-12-31T00:33:36.198+01:00"
                     }
                   }
                 }
@@ -10931,12 +10943,12 @@
                             "slug": "categorie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.366+02:00",
-                            "updated_at": "2026-08-31T10:32:39.366+02:00"
+                            "created_at": "2026-12-31T00:33:34.028+01:00",
+                            "updated_at": "2026-12-31T00:33:34.028+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.362+02:00",
-                        "updated_at": "2026-08-31T10:32:39.362+02:00"
+                        "created_at": "2026-12-31T00:33:34.026+01:00",
+                        "updated_at": "2026-12-31T00:33:34.026+01:00"
                       },
                       {
                         "id": "106650c4-d6f6-5c43-ba44-fdd4353b369b",
@@ -10968,12 +10980,12 @@
                             "slug": "taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.366+02:00",
-                            "updated_at": "2026-08-31T10:32:39.366+02:00"
+                            "created_at": "2026-12-31T00:33:34.028+01:00",
+                            "updated_at": "2026-12-31T00:33:34.028+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.362+02:00",
-                        "updated_at": "2026-08-31T10:32:39.362+02:00"
+                        "created_at": "2026-12-31T00:33:34.026+01:00",
+                        "updated_at": "2026-12-31T00:33:34.026+01:00"
                       },
                       {
                         "id": "90b8e848-5d73-5866-a250-c1f5d33eb3d7",
@@ -11005,12 +11017,12 @@
                             "slug": "element-de-taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.366+02:00",
-                            "updated_at": "2026-08-31T10:32:39.366+02:00"
+                            "created_at": "2026-12-31T00:33:34.028+01:00",
+                            "updated_at": "2026-12-31T00:33:34.028+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.362+02:00",
-                        "updated_at": "2026-08-31T10:32:39.362+02:00"
+                        "created_at": "2026-12-31T00:33:34.026+01:00",
+                        "updated_at": "2026-12-31T00:33:34.026+01:00"
                       }
                     ]
                   }
@@ -11083,7 +11095,7 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "25511078-47de-4e0d-b596-494be80408ae",
+                      "id": "03b34e43-86bd-4a92-b82b-8c0a637bec6b",
                       "migration_identifier": "portfolio-category-from-api-1",
                       "parent_id": null,
                       "position": 3,
@@ -11091,7 +11103,7 @@
                       "bodyclass": null,
                       "localizations": {
                         "fr": {
-                          "id": "96501dc2-7a27-4c3d-89c1-d04d72a1794d",
+                          "id": "e0e0895a-c486-4a38-b9b3-e3e87fe6ac3c",
                           "migration_identifier": "portfolio-category-from-api-1-fr",
                           "name": "Ma nouvelle catégorie",
                           "breadcrumb_title": null,
@@ -11113,7 +11125,7 @@
                           "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                           "blocks": [
                             {
-                              "id": "a9f717a6-d89c-4bd4-9321-926443bf0bae",
+                              "id": "af61ba1b-dfc9-4151-899e-6fbe5291c9ef",
                               "migration_identifier": "portfolio-category-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -11131,16 +11143,16 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:41.601+02:00",
-                              "updated_at": "2026-08-31T10:32:41.601+02:00"
+                              "created_at": "2026-12-31T00:33:36.309+01:00",
+                              "updated_at": "2026-12-31T00:33:36.309+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:41.599+02:00",
-                          "updated_at": "2026-08-31T10:32:41.605+02:00"
+                          "created_at": "2026-12-31T00:33:36.308+01:00",
+                          "updated_at": "2026-12-31T00:33:36.311+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:41.598+02:00",
-                      "updated_at": "2026-08-31T10:32:41.606+02:00"
+                      "created_at": "2026-12-31T00:33:36.306+01:00",
+                      "updated_at": "2026-12-31T00:33:36.312+01:00"
                     }
                   }
                 }
@@ -11266,7 +11278,7 @@
                     "value": {
                       "created": [
                         {
-                          "id": "92b90e02-32b8-427a-ad7a-95887a88057b",
+                          "id": "127ca9a4-0705-4495-b430-77f70a1cecaa",
                           "migration_identifier": "portfolio-category-from-api-1",
                           "parent_id": null,
                           "position": 3,
@@ -11274,7 +11286,7 @@
                           "bodyclass": null,
                           "localizations": {
                             "fr": {
-                              "id": "e83a7c10-9710-4229-80dc-5c5cfbfb8793",
+                              "id": "f90dedca-5e9c-40ef-bfd3-7ea61e133011",
                               "migration_identifier": "portfolio-category-from-api-1-fr",
                               "name": "Ma nouvelle catégorie",
                               "breadcrumb_title": null,
@@ -11296,7 +11308,7 @@
                               "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                               "blocks": [
                                 {
-                                  "id": "17b5df29-eac4-4be2-84f7-b4ea93072179",
+                                  "id": "e7369054-3f2f-4532-a5e7-2f53f7c53333",
                                   "migration_identifier": "portfolio-category-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -11314,16 +11326,16 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:41.659+02:00",
-                                  "updated_at": "2026-08-31T10:32:41.659+02:00"
+                                  "created_at": "2026-12-31T00:33:36.353+01:00",
+                                  "updated_at": "2026-12-31T00:33:36.353+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:41.658+02:00",
-                              "updated_at": "2026-08-31T10:32:41.669+02:00"
+                              "created_at": "2026-12-31T00:33:36.352+01:00",
+                              "updated_at": "2026-12-31T00:33:36.355+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:41.657+02:00",
-                          "updated_at": "2026-08-31T10:32:41.670+02:00"
+                          "created_at": "2026-12-31T00:33:36.351+01:00",
+                          "updated_at": "2026-12-31T00:33:36.356+01:00"
                         }
                       ],
                       "updated": [
@@ -11357,12 +11369,12 @@
                               "slug": "categorie-de-test",
                               "summary": null,
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.366+02:00",
-                              "updated_at": "2026-08-31T10:32:41.678+02:00"
+                              "created_at": "2026-12-31T00:33:34.028+01:00",
+                              "updated_at": "2026-12-31T00:33:36.366+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.362+02:00",
-                          "updated_at": "2026-08-31T10:32:41.679+02:00"
+                          "created_at": "2026-12-31T00:33:34.026+01:00",
+                          "updated_at": "2026-12-31T00:33:36.367+01:00"
                         }
                       ],
                       "errors": []
@@ -11548,12 +11560,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.366+02:00",
-                          "updated_at": "2026-08-31T10:32:39.366+02:00"
+                          "created_at": "2026-12-31T00:33:34.028+01:00",
+                          "updated_at": "2026-12-31T00:33:34.028+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.362+02:00",
-                      "updated_at": "2026-08-31T10:32:39.362+02:00"
+                      "created_at": "2026-12-31T00:33:34.026+01:00",
+                      "updated_at": "2026-12-31T00:33:34.026+01:00"
                     }
                   }
                 }
@@ -11662,12 +11674,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.366+02:00",
-                          "updated_at": "2026-08-31T10:32:41.744+02:00"
+                          "created_at": "2026-12-31T00:33:34.028+01:00",
+                          "updated_at": "2026-12-31T00:33:36.453+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.362+02:00",
-                      "updated_at": "2026-08-31T10:32:41.744+02:00"
+                      "created_at": "2026-12-31T00:33:34.026+01:00",
+                      "updated_at": "2026-12-31T00:33:36.454+01:00"
                     }
                   }
                 }
@@ -11910,15 +11922,15 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.369+02:00",
-                            "updated_at": "2026-08-31T10:32:39.369+02:00"
+                            "created_at": "2026-12-31T00:33:34.030+01:00",
+                            "updated_at": "2026-12-31T00:33:34.030+01:00"
                           }
                         },
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.372+02:00",
-                        "updated_at": "2026-08-31T10:32:39.372+02:00"
+                        "created_at": "2026-12-31T00:33:34.032+01:00",
+                        "updated_at": "2026-12-31T00:33:34.032+01:00"
                       },
                       {
                         "id": "6001c76a-49c9-5147-9f48-17d28f4a4ff6",
@@ -11948,13 +11960,13 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.369+02:00",
-                            "updated_at": "2026-08-31T10:32:39.369+02:00"
+                            "created_at": "2026-12-31T00:33:34.030+01:00",
+                            "updated_at": "2026-12-31T00:33:34.030+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.372+02:00",
-                        "updated_at": "2026-08-31T10:32:39.372+02:00"
+                        "created_at": "2026-12-31T00:33:34.032+01:00",
+                        "updated_at": "2026-12-31T00:33:34.032+01:00"
                       },
                       {
                         "id": "c6de9fa1-7b90-516a-95ac-ac48a47d226a",
@@ -11984,13 +11996,13 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.369+02:00",
-                            "updated_at": "2026-08-31T10:32:39.369+02:00"
+                            "created_at": "2026-12-31T00:33:34.030+01:00",
+                            "updated_at": "2026-12-31T00:33:34.030+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.372+02:00",
-                        "updated_at": "2026-08-31T10:32:39.372+02:00"
+                        "created_at": "2026-12-31T00:33:34.032+01:00",
+                        "updated_at": "2026-12-31T00:33:34.032+01:00"
                       }
                     ]
                   }
@@ -12063,7 +12075,7 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "99a1f123-ba79-4745-8c0e-df49ce08c590",
+                      "id": "6dabd160-4250-497d-ab29-aef61d516a3b",
                       "migration_identifier": "project-from-api-1",
                       "full_width": false,
                       "year": 2026,
@@ -12071,7 +12083,7 @@
                       "bodyclass": null,
                       "localizations": {
                         "fr": {
-                          "id": "840f87ab-6b3f-42e7-a1e8-3dd4cf4de9a6",
+                          "id": "01d93399-ce93-469f-b7c9-eab20d3dcfa2",
                           "migration_identifier": "project-from-api-1-fr",
                           "title": "Mon nouveau projet",
                           "featured_media_id": null,
@@ -12090,13 +12102,13 @@
                           "summary": "<p>Ceci est un nouveau projet créé depuis l'API.</p>",
                           "aliases": [
                             {
-                              "id": "0c9bb515-304d-432d-99c4-3bf5b5bc8b49",
+                              "id": "0ccefac8-58bb-4952-a91c-f0e464b51166",
                               "path": "/nouveau-projet/"
                             }
                           ],
                           "blocks": [
                             {
-                              "id": "b794deb4-981c-474f-a2ed-de640cb83bd9",
+                              "id": "7f8c9527-0d7e-486c-82fb-f1db9821f210",
                               "migration_identifier": "project-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -12114,19 +12126,19 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:41.856+02:00",
-                              "updated_at": "2026-08-31T10:32:41.856+02:00"
+                              "created_at": "2026-12-31T00:33:36.581+01:00",
+                              "updated_at": "2026-12-31T00:33:36.581+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:41.854+02:00",
-                          "updated_at": "2026-08-31T10:32:41.867+02:00"
+                          "created_at": "2026-12-31T00:33:36.579+01:00",
+                          "updated_at": "2026-12-31T00:33:36.593+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:41.853+02:00",
-                      "updated_at": "2026-08-31T10:32:41.868+02:00"
+                      "created_at": "2026-12-31T00:33:36.575+01:00",
+                      "updated_at": "2026-12-31T00:33:36.594+01:00"
                     }
                   }
                 }
@@ -12255,7 +12267,7 @@
                     "value": {
                       "created": [
                         {
-                          "id": "918d0095-dac3-45e0-83ca-e42da58bd454",
+                          "id": "03c5b6fb-e792-4475-9773-fe80eda13b56",
                           "migration_identifier": "project-from-api-1",
                           "full_width": false,
                           "year": 2026,
@@ -12263,7 +12275,7 @@
                           "bodyclass": null,
                           "localizations": {
                             "fr": {
-                              "id": "93ed262e-3d68-4e41-8e81-c50b21b2c183",
+                              "id": "862ec09c-548a-460c-bdcf-e949d9886b59",
                               "migration_identifier": "project-from-api-1-fr",
                               "title": "Mon nouveau projet",
                               "featured_media_id": null,
@@ -12283,7 +12295,7 @@
                               "aliases": [],
                               "blocks": [
                                 {
-                                  "id": "661d477e-d77a-4b43-9c8e-bf73d96e6dde",
+                                  "id": "9026908f-26ed-427a-a28a-ea7838928498",
                                   "migration_identifier": "project-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -12301,19 +12313,19 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:41.912+02:00",
-                                  "updated_at": "2026-08-31T10:32:41.912+02:00"
+                                  "created_at": "2026-12-31T00:33:36.642+01:00",
+                                  "updated_at": "2026-12-31T00:33:36.642+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:41.911+02:00",
-                              "updated_at": "2026-08-31T10:32:41.914+02:00"
+                              "created_at": "2026-12-31T00:33:36.641+01:00",
+                              "updated_at": "2026-12-31T00:33:36.645+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:41.910+02:00",
-                          "updated_at": "2026-08-31T10:32:41.914+02:00"
+                          "created_at": "2026-12-31T00:33:36.640+01:00",
+                          "updated_at": "2026-12-31T00:33:36.646+01:00"
                         }
                       ],
                       "updated": [
@@ -12345,15 +12357,15 @@
                               "summary": null,
                               "aliases": [],
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.369+02:00",
-                              "updated_at": "2026-08-31T10:32:41.929+02:00"
+                              "created_at": "2026-12-31T00:33:34.030+01:00",
+                              "updated_at": "2026-12-31T00:33:36.659+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:39.372+02:00",
-                          "updated_at": "2026-08-31T10:32:41.930+02:00"
+                          "created_at": "2026-12-31T00:33:34.032+01:00",
+                          "updated_at": "2026-12-31T00:33:36.660+01:00"
                         }
                       ],
                       "errors": []
@@ -12537,15 +12549,15 @@
                           "summary": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.369+02:00",
-                          "updated_at": "2026-08-31T10:32:39.369+02:00"
+                          "created_at": "2026-12-31T00:33:34.030+01:00",
+                          "updated_at": "2026-12-31T00:33:34.030+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.372+02:00",
-                      "updated_at": "2026-08-31T10:32:39.372+02:00"
+                      "created_at": "2026-12-31T00:33:34.032+01:00",
+                      "updated_at": "2026-12-31T00:33:34.032+01:00"
                     }
                   }
                 }
@@ -12652,15 +12664,15 @@
                           "summary": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.369+02:00",
-                          "updated_at": "2026-08-31T10:32:42.022+02:00"
+                          "created_at": "2026-12-31T00:33:34.030+01:00",
+                          "updated_at": "2026-12-31T00:33:36.759+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.372+02:00",
-                      "updated_at": "2026-08-31T10:32:42.023+02:00"
+                      "created_at": "2026-12-31T00:33:34.032+01:00",
+                      "updated_at": "2026-12-31T00:33:36.760+01:00"
                     }
                   }
                 }
@@ -12904,12 +12916,12 @@
                             "slug": "categorie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.379+02:00",
-                            "updated_at": "2026-08-31T10:32:39.379+02:00"
+                            "created_at": "2026-12-31T00:33:34.037+01:00",
+                            "updated_at": "2026-12-31T00:33:34.037+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.376+02:00",
-                        "updated_at": "2026-08-31T10:32:39.376+02:00"
+                        "created_at": "2026-12-31T00:33:34.035+01:00",
+                        "updated_at": "2026-12-31T00:33:34.035+01:00"
                       },
                       {
                         "id": "106650c4-d6f6-5c43-ba44-fdd4353b369b",
@@ -12940,12 +12952,12 @@
                             "slug": "taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.379+02:00",
-                            "updated_at": "2026-08-31T10:32:39.379+02:00"
+                            "created_at": "2026-12-31T00:33:34.037+01:00",
+                            "updated_at": "2026-12-31T00:33:34.037+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.376+02:00",
-                        "updated_at": "2026-08-31T10:32:39.376+02:00"
+                        "created_at": "2026-12-31T00:33:34.035+01:00",
+                        "updated_at": "2026-12-31T00:33:34.035+01:00"
                       },
                       {
                         "id": "90b8e848-5d73-5866-a250-c1f5d33eb3d7",
@@ -12976,12 +12988,12 @@
                             "slug": "element-de-taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.379+02:00",
-                            "updated_at": "2026-08-31T10:32:39.379+02:00"
+                            "created_at": "2026-12-31T00:33:34.037+01:00",
+                            "updated_at": "2026-12-31T00:33:34.037+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.376+02:00",
-                        "updated_at": "2026-08-31T10:32:39.376+02:00"
+                        "created_at": "2026-12-31T00:33:34.035+01:00",
+                        "updated_at": "2026-12-31T00:33:34.035+01:00"
                       }
                     ]
                   }
@@ -13054,14 +13066,14 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "220a7756-7df5-4a33-9500-2584b45f225e",
+                      "id": "091762ae-f397-4250-985b-35b913730c07",
                       "migration_identifier": "post-category-from-api-1",
                       "parent_id": null,
                       "position": 3,
                       "is_taxonomy": false,
                       "localizations": {
                         "fr": {
-                          "id": "ecc1df80-1552-4b92-965e-eac0858a2cb6",
+                          "id": "b8961b08-78bf-44b9-931d-e08922ff4f42",
                           "migration_identifier": "post-category-from-api-1-fr",
                           "name": "Ma nouvelle catégorie",
                           "breadcrumb_title": null,
@@ -13083,7 +13095,7 @@
                           "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                           "blocks": [
                             {
-                              "id": "a2b2de45-f193-4dbb-9781-8d1d98d1ba58",
+                              "id": "028e51d7-7bc2-48c3-b16b-b8a4eec8bd45",
                               "migration_identifier": "post-category-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -13101,16 +13113,16 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:42.130+02:00",
-                              "updated_at": "2026-08-31T10:32:42.130+02:00"
+                              "created_at": "2026-12-31T00:33:36.927+01:00",
+                              "updated_at": "2026-12-31T00:33:36.927+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:42.129+02:00",
-                          "updated_at": "2026-08-31T10:32:42.132+02:00"
+                          "created_at": "2026-12-31T00:33:36.926+01:00",
+                          "updated_at": "2026-12-31T00:33:36.930+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:42.127+02:00",
-                      "updated_at": "2026-08-31T10:32:42.133+02:00"
+                      "created_at": "2026-12-31T00:33:36.925+01:00",
+                      "updated_at": "2026-12-31T00:33:36.931+01:00"
                     }
                   }
                 }
@@ -13236,14 +13248,14 @@
                     "value": {
                       "created": [
                         {
-                          "id": "ba3e8764-e5a0-46ed-8c3e-522c31bbb3c9",
+                          "id": "2e9424e6-4921-4381-9495-733dcd913572",
                           "migration_identifier": "post-category-from-api-1",
                           "parent_id": null,
                           "position": 3,
                           "is_taxonomy": false,
                           "localizations": {
                             "fr": {
-                              "id": "00c8719e-65bd-4262-b010-e78db58a0250",
+                              "id": "16831c68-c186-41f0-a745-1d7ccbd3c2e0",
                               "migration_identifier": "post-category-from-api-1-fr",
                               "name": "Ma nouvelle catégorie",
                               "breadcrumb_title": null,
@@ -13265,7 +13277,7 @@
                               "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                               "blocks": [
                                 {
-                                  "id": "e825be5c-67ce-49cb-8b1a-ac7a53da1373",
+                                  "id": "ca217f7a-e3f1-4ace-9064-3e19d3d72144",
                                   "migration_identifier": "post-category-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -13283,16 +13295,16 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:42.175+02:00",
-                                  "updated_at": "2026-08-31T10:32:42.175+02:00"
+                                  "created_at": "2026-12-31T00:33:36.980+01:00",
+                                  "updated_at": "2026-12-31T00:33:36.980+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:42.174+02:00",
-                              "updated_at": "2026-08-31T10:32:42.177+02:00"
+                              "created_at": "2026-12-31T00:33:36.976+01:00",
+                              "updated_at": "2026-12-31T00:33:36.983+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:42.173+02:00",
-                          "updated_at": "2026-08-31T10:32:42.178+02:00"
+                          "created_at": "2026-12-31T00:33:36.974+01:00",
+                          "updated_at": "2026-12-31T00:33:36.984+01:00"
                         }
                       ],
                       "updated": [
@@ -13325,12 +13337,12 @@
                               "slug": "categorie-de-test",
                               "summary": null,
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.379+02:00",
-                              "updated_at": "2026-08-31T10:32:42.188+02:00"
+                              "created_at": "2026-12-31T00:33:34.037+01:00",
+                              "updated_at": "2026-12-31T00:33:36.992+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.376+02:00",
-                          "updated_at": "2026-08-31T10:32:42.188+02:00"
+                          "created_at": "2026-12-31T00:33:34.035+01:00",
+                          "updated_at": "2026-12-31T00:33:36.993+01:00"
                         }
                       ],
                       "errors": []
@@ -13515,12 +13527,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.379+02:00",
-                          "updated_at": "2026-08-31T10:32:39.379+02:00"
+                          "created_at": "2026-12-31T00:33:34.037+01:00",
+                          "updated_at": "2026-12-31T00:33:34.037+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.376+02:00",
-                      "updated_at": "2026-08-31T10:32:39.376+02:00"
+                      "created_at": "2026-12-31T00:33:34.035+01:00",
+                      "updated_at": "2026-12-31T00:33:34.035+01:00"
                     }
                   }
                 }
@@ -13628,12 +13640,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.379+02:00",
-                          "updated_at": "2026-08-31T10:32:42.271+02:00"
+                          "created_at": "2026-12-31T00:33:34.037+01:00",
+                          "updated_at": "2026-12-31T00:33:37.054+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.376+02:00",
-                      "updated_at": "2026-08-31T10:32:42.272+02:00"
+                      "created_at": "2026-12-31T00:33:34.035+01:00",
+                      "updated_at": "2026-12-31T00:33:37.055+01:00"
                     }
                   }
                 }
@@ -13874,15 +13886,15 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.382+02:00",
-                            "updated_at": "2026-08-31T10:32:39.382+02:00"
+                            "created_at": "2026-12-31T00:33:34.039+01:00",
+                            "updated_at": "2026-12-31T00:33:34.039+01:00"
                           }
                         },
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.386+02:00",
-                        "updated_at": "2026-08-31T10:32:39.386+02:00"
+                        "created_at": "2026-12-31T00:33:34.041+01:00",
+                        "updated_at": "2026-12-31T00:33:34.041+01:00"
                       },
                       {
                         "id": "253a800b-42fe-5586-8114-0c8d6913bbbc",
@@ -13910,13 +13922,13 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.382+02:00",
-                            "updated_at": "2026-08-31T10:32:39.382+02:00"
+                            "created_at": "2026-12-31T00:33:34.039+01:00",
+                            "updated_at": "2026-12-31T00:33:34.039+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.386+02:00",
-                        "updated_at": "2026-08-31T10:32:39.386+02:00"
+                        "created_at": "2026-12-31T00:33:34.041+01:00",
+                        "updated_at": "2026-12-31T00:33:34.041+01:00"
                       },
                       {
                         "id": "f28734c1-0052-554d-a50e-b2356d8c66e4",
@@ -13944,13 +13956,13 @@
                             "summary": null,
                             "aliases": [],
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.382+02:00",
-                            "updated_at": "2026-08-31T10:32:39.382+02:00"
+                            "created_at": "2026-12-31T00:33:34.039+01:00",
+                            "updated_at": "2026-12-31T00:33:34.039+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.386+02:00",
-                        "updated_at": "2026-08-31T10:32:39.386+02:00"
+                        "created_at": "2026-12-31T00:33:34.041+01:00",
+                        "updated_at": "2026-12-31T00:33:34.041+01:00"
                       }
                     ]
                   }
@@ -14023,12 +14035,12 @@
                 "examples": {
                   "Successful creation with featured image blob id": {
                     "value": {
-                      "id": "a3b48db0-eeed-4f2a-b6a3-ab4ce7927e58",
+                      "id": "34ee4253-8465-4151-b33b-4ff1f9da3f46",
                       "migration_identifier": "post-from-api-1",
                       "full_width": false,
                       "localizations": {
                         "fr": {
-                          "id": "30429afe-e6bd-4fef-a342-8f90997365d1",
+                          "id": "3a67e7ac-b074-4233-a51e-2100957c1a56",
                           "migration_identifier": "post-from-api-1-fr",
                           "title": "Ma nouvelle actualité",
                           "featured_media_id": "40fda714-449b-524f-abf6-d148aaf9e072",
@@ -14037,7 +14049,7 @@
                             "blob_id": "40fda714-449b-524f-abf6-d148aaf9e072",
                             "alt": "La lumière brille sur les parois du canyon",
                             "credit": "Dan Gold",
-                            "url": "http://my-university.osuny.test/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJtUkg2d0xVTGhMWEFkVHc2YkFXNFVxclYiLCJkaXNwb3NpdGlvbiI6ImlubGluZTsgZmlsZW5hbWU9XCJkYW4tZ29sZC5qcGVnXCI7IGZpbGVuYW1lKj1VVEYtOCcnZGFuLWdvbGQuanBlZyIsImNvbnRlbnRfdHlwZSI6ImltYWdlL2pwZWciLCJzZXJ2aWNlX25hbWUiOiJ0ZXN0In0sImV4cCI6IjIwMjYtMDgtMzFUMDk6MzI6NDIuNDE1WiIsInB1ciI6ImJsb2Jfa2V5In19--84998d3aa0e9d431a2b71a2bbf91109db5478d5c/dan-gold.jpeg"
+                            "url": "http://my-university.osuny.test/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJhdmd6TnBVdnVDZml3aUtEeTZ1TURUekUiLCJkaXNwb3NpdGlvbiI6ImlubGluZTsgZmlsZW5hbWU9XCJkYW4tZ29sZC5qcGVnXCI7IGZpbGVuYW1lKj1VVEYtOCcnZGFuLWdvbGQuanBlZyIsImNvbnRlbnRfdHlwZSI6ImltYWdlL2pwZWciLCJzZXJ2aWNlX25hbWUiOiJ0ZXN0In0sImV4cCI6IjIwMjYtMTItMzFUMDA6MzM6MzcuMTkwWiIsInB1ciI6ImJsb2Jfa2V5In19--02f9ebaf4b374a0169ba024ef4cb56accc471ab7/dan-gold.jpeg"
                           },
                           "meta_description": "Une nouvelle actualité depuis l'API",
                           "pinned": false,
@@ -14048,23 +14060,23 @@
                           "summary": "<p>Ceci est une nouvelle actualité créée depuis l'API.</p>",
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:42.404+02:00",
-                          "updated_at": "2026-08-31T10:32:42.397+02:00"
+                          "created_at": "2026-12-31T00:33:37.166+01:00",
+                          "updated_at": "2026-12-31T00:33:37.159+01:00"
                         }
                       },
                       "category_ids": [],
-                      "created_at": "2026-08-31T10:32:42.402+02:00",
-                      "updated_at": "2026-08-31T10:32:42.405+02:00"
+                      "created_at": "2026-12-31T00:33:37.164+01:00",
+                      "updated_at": "2026-12-31T00:33:37.168+01:00"
                     }
                   },
                   "Successful creation with featured media id": {
                     "value": {
-                      "id": "15bf92b0-adca-455e-b64f-b5f5a308cc26",
+                      "id": "2ec10b96-e804-41cd-a00a-3f9a8044e3cc",
                       "migration_identifier": "post-from-api-1",
                       "full_width": false,
                       "localizations": {
                         "fr": {
-                          "id": "20bcab50-411c-4125-8d9e-019db36fea7a",
+                          "id": "30cd716b-a91d-4a63-b77a-a8854686bf69",
                           "migration_identifier": "post-from-api-1-fr",
                           "title": "Ma nouvelle actualité",
                           "featured_media_id": "40fda714-449b-524f-abf6-d148aaf9e072",
@@ -14073,7 +14085,7 @@
                             "blob_id": "40fda714-449b-524f-abf6-d148aaf9e072",
                             "alt": null,
                             "credit": "Dan Gold",
-                            "url": "http://my-university.osuny.test/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJtUkg2d0xVTGhMWEFkVHc2YkFXNFVxclYiLCJkaXNwb3NpdGlvbiI6ImlubGluZTsgZmlsZW5hbWU9XCJkYW4tZ29sZC5qcGVnXCI7IGZpbGVuYW1lKj1VVEYtOCcnZGFuLWdvbGQuanBlZyIsImNvbnRlbnRfdHlwZSI6ImltYWdlL2pwZWciLCJzZXJ2aWNlX25hbWUiOiJ0ZXN0In0sImV4cCI6IjIwMjYtMDgtMzFUMDk6MzI6NDIuNDQxWiIsInB1ciI6ImJsb2Jfa2V5In19--aa08e5a5db17c2511c5b59f3f158f88f2d5ae201/dan-gold.jpeg"
+                            "url": "http://my-university.osuny.test/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJhdmd6TnBVdnVDZml3aUtEeTZ1TURUekUiLCJkaXNwb3NpdGlvbiI6ImlubGluZTsgZmlsZW5hbWU9XCJkYW4tZ29sZC5qcGVnXCI7IGZpbGVuYW1lKj1VVEYtOCcnZGFuLWdvbGQuanBlZyIsImNvbnRlbnRfdHlwZSI6ImltYWdlL2pwZWciLCJzZXJ2aWNlX25hbWUiOiJ0ZXN0In0sImV4cCI6IjIwMjYtMTItMzFUMDA6MzM6MzcuMjE4WiIsInB1ciI6ImJsb2Jfa2V5In19--c277490de2d30051648b314c28548e5c39d0773f/dan-gold.jpeg"
                           },
                           "meta_description": "Une nouvelle actualité depuis l'API",
                           "pinned": false,
@@ -14084,23 +14096,23 @@
                           "summary": "<p>Ceci est une nouvelle actualité créée depuis l'API.</p>",
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:42.431+02:00",
-                          "updated_at": "2026-08-31T10:32:42.431+02:00"
+                          "created_at": "2026-12-31T00:33:37.206+01:00",
+                          "updated_at": "2026-12-31T00:33:37.206+01:00"
                         }
                       },
                       "category_ids": [],
-                      "created_at": "2026-08-31T10:32:42.430+02:00",
-                      "updated_at": "2026-08-31T10:32:42.432+02:00"
+                      "created_at": "2026-12-31T00:33:37.205+01:00",
+                      "updated_at": "2026-12-31T00:33:37.207+01:00"
                     }
                   },
                   "Successful creation with image block": {
                     "value": {
-                      "id": "7f1e3ac0-0eec-415c-97cc-d8211b2177d2",
+                      "id": "ef2f4dd4-1273-49e9-9a49-2b5765c2c97d",
                       "migration_identifier": "post-from-api-1",
                       "full_width": false,
                       "localizations": {
                         "fr": {
-                          "id": "68a6f4dc-61f5-4880-afe3-5bac92188c34",
+                          "id": "9dc3466c-514a-426c-8248-ddaec6954e57",
                           "migration_identifier": "post-from-api-1-fr",
                           "title": "Ma nouvelle actualité",
                           "featured_media_id": null,
@@ -14121,7 +14133,7 @@
                           "aliases": [],
                           "blocks": [
                             {
-                              "id": "8a3d22a8-f38a-4c70-8bfd-f2634d61ba48",
+                              "id": "754a9a30-b9fe-463d-bbc0-19701a506a1f",
                               "migration_identifier": "post-from-api-1-fr-block-1",
                               "template_kind": "image",
                               "title": "Mon premier chapitre",
@@ -14139,27 +14151,27 @@
                                 "credit": "<p>Crédit de l'image</p>",
                                 "text": "<p>Description de l'image</p>"
                               },
-                              "created_at": "2026-08-31T10:32:42.458+02:00",
-                              "updated_at": "2026-08-31T10:32:42.458+02:00"
+                              "created_at": "2026-12-31T00:33:37.234+01:00",
+                              "updated_at": "2026-12-31T00:33:37.234+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:42.457+02:00",
-                          "updated_at": "2026-08-31T10:32:42.468+02:00"
+                          "created_at": "2026-12-31T00:33:37.233+01:00",
+                          "updated_at": "2026-12-31T00:33:37.241+01:00"
                         }
                       },
                       "category_ids": [],
-                      "created_at": "2026-08-31T10:32:42.456+02:00",
-                      "updated_at": "2026-08-31T10:32:42.469+02:00"
+                      "created_at": "2026-12-31T00:33:37.233+01:00",
+                      "updated_at": "2026-12-31T00:33:37.241+01:00"
                     }
                   },
                   "Successful creation": {
                     "value": {
-                      "id": "57f3e641-2b77-4f43-bbab-33d5467ad6b9",
+                      "id": "bc466ea7-ba5e-4466-b15c-df4911a07137",
                       "migration_identifier": "post-from-api-1",
                       "full_width": false,
                       "localizations": {
                         "fr": {
-                          "id": "9e736226-ae89-4539-b428-366b831be32f",
+                          "id": "15234361-7cd8-493c-9e4d-d6b7315920b7",
                           "migration_identifier": "post-from-api-1-fr",
                           "title": "Ma nouvelle actualité",
                           "featured_media_id": null,
@@ -14179,13 +14191,13 @@
                           "summary": "<p>Ceci est une nouvelle actualité créée depuis l'API.</p>",
                           "aliases": [
                             {
-                              "id": "3de68d79-3f95-40c3-8234-625b9322422f",
+                              "id": "340e57e4-5500-4190-a688-6a933efac5b8",
                               "path": "/fr/actus/nouvelle-actu/"
                             }
                           ],
                           "blocks": [
                             {
-                              "id": "66147547-e936-4475-b69a-c8e42512a2f2",
+                              "id": "24fcea9f-6b09-4982-a541-73507790fdb2",
                               "migration_identifier": "post-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -14203,19 +14215,19 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:42.501+02:00",
-                              "updated_at": "2026-08-31T10:32:42.501+02:00"
+                              "created_at": "2026-12-31T00:33:37.269+01:00",
+                              "updated_at": "2026-12-31T00:33:37.269+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:42.500+02:00",
-                          "updated_at": "2026-08-31T10:32:42.511+02:00"
+                          "created_at": "2026-12-31T00:33:37.268+01:00",
+                          "updated_at": "2026-12-31T00:33:37.277+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:42.499+02:00",
-                      "updated_at": "2026-08-31T10:32:42.512+02:00"
+                      "created_at": "2026-12-31T00:33:37.267+01:00",
+                      "updated_at": "2026-12-31T00:33:37.278+01:00"
                     }
                   }
                 }
@@ -14341,12 +14353,12 @@
                     "value": {
                       "created": [
                         {
-                          "id": "bdabb1b9-5e70-4cc3-b1ec-e00aa5448914",
+                          "id": "ca6f51dd-3001-4fb7-8cdb-e937f0cf52bb",
                           "migration_identifier": "post-from-api-1",
                           "full_width": false,
                           "localizations": {
                             "fr": {
-                              "id": "15564d1f-6a23-402f-aa6a-d4c5309e7152",
+                              "id": "7bce822a-78db-4db6-ae36-14dbf0a2bd93",
                               "migration_identifier": "post-from-api-1-fr",
                               "title": "Ma nouvelle actualité",
                               "featured_media_id": null,
@@ -14367,7 +14379,7 @@
                               "aliases": [],
                               "blocks": [
                                 {
-                                  "id": "7697da7e-ec92-4c6c-b090-079c400f939a",
+                                  "id": "6ab19efa-293f-4bf1-aa59-854f8d3c55f8",
                                   "migration_identifier": "post-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -14385,19 +14397,19 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:42.616+02:00",
-                                  "updated_at": "2026-08-31T10:32:42.616+02:00"
+                                  "created_at": "2026-12-31T00:33:37.359+01:00",
+                                  "updated_at": "2026-12-31T00:33:37.359+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:42.615+02:00",
-                              "updated_at": "2026-08-31T10:32:42.618+02:00"
+                              "created_at": "2026-12-31T00:33:37.358+01:00",
+                              "updated_at": "2026-12-31T00:33:37.361+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:42.614+02:00",
-                          "updated_at": "2026-08-31T10:32:42.619+02:00"
+                          "created_at": "2026-12-31T00:33:37.357+01:00",
+                          "updated_at": "2026-12-31T00:33:37.362+01:00"
                         }
                       ],
                       "updated": [
@@ -14427,15 +14439,15 @@
                               "summary": null,
                               "aliases": [],
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.382+02:00",
-                              "updated_at": "2026-08-31T10:32:42.633+02:00"
+                              "created_at": "2026-12-31T00:33:34.039+01:00",
+                              "updated_at": "2026-12-31T00:33:37.377+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:39.386+02:00",
-                          "updated_at": "2026-08-31T10:32:42.634+02:00"
+                          "created_at": "2026-12-31T00:33:34.041+01:00",
+                          "updated_at": "2026-12-31T00:33:37.378+01:00"
                         }
                       ],
                       "errors": []
@@ -14617,15 +14629,15 @@
                           "summary": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.382+02:00",
-                          "updated_at": "2026-08-31T10:32:39.382+02:00"
+                          "created_at": "2026-12-31T00:33:34.039+01:00",
+                          "updated_at": "2026-12-31T00:33:34.039+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.386+02:00",
-                      "updated_at": "2026-08-31T10:32:39.386+02:00"
+                      "created_at": "2026-12-31T00:33:34.041+01:00",
+                      "updated_at": "2026-12-31T00:33:34.041+01:00"
                     }
                   }
                 }
@@ -14730,15 +14742,15 @@
                           "summary": null,
                           "aliases": [],
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.382+02:00",
-                          "updated_at": "2026-08-31T10:32:42.713+02:00"
+                          "created_at": "2026-12-31T00:33:34.039+01:00",
+                          "updated_at": "2026-12-31T00:33:37.457+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.386+02:00",
-                      "updated_at": "2026-08-31T10:32:42.714+02:00"
+                      "created_at": "2026-12-31T00:33:34.041+01:00",
+                      "updated_at": "2026-12-31T00:33:37.458+01:00"
                     }
                   }
                 }
@@ -14952,6 +14964,10 @@
                           "hosting": false,
                           "identifier": null
                         },
+                        "quixot": {
+                          "hosting": false,
+                          "identifier": null
+                        },
                         "features": {
                           "agenda": true,
                           "portfolio": false,
@@ -14985,18 +15001,22 @@
                             "social_vimeo": null,
                             "social_x": null,
                             "social_youtube": null,
-                            "created_at": "2026-08-31T10:32:39.343+02:00",
-                            "updated_at": "2026-08-31T10:32:39.343+02:00"
+                            "created_at": "2026-12-31T00:33:34.014+01:00",
+                            "updated_at": "2026-12-31T00:33:34.014+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.390+02:00",
-                        "updated_at": "2026-08-31T10:32:39.390+02:00"
+                        "created_at": "2026-12-31T00:33:34.043+01:00",
+                        "updated_at": "2026-12-31T00:33:34.043+01:00"
                       },
                       {
                         "id": "a3f63673-fb05-5751-8634-a2a8bccc1f3d",
                         "url": null,
                         "hosting": "undefined",
                         "deuxfleurs": {
+                          "hosting": false,
+                          "identifier": null
+                        },
+                        "quixot": {
                           "hosting": false,
                           "identifier": null
                         },
@@ -15033,8 +15053,8 @@
                             "social_vimeo": null,
                             "social_x": null,
                             "social_youtube": null,
-                            "created_at": "2026-08-31T10:32:39.343+02:00",
-                            "updated_at": "2026-08-31T10:32:39.343+02:00"
+                            "created_at": "2026-12-31T00:33:34.014+01:00",
+                            "updated_at": "2026-12-31T00:33:34.014+01:00"
                           },
                           "en": {
                             "id": "f55e6093-cf39-525e-b83c-331d90fad1c6",
@@ -15052,12 +15072,12 @@
                             "social_vimeo": null,
                             "social_x": null,
                             "social_youtube": null,
-                            "created_at": "2026-08-31T10:32:39.343+02:00",
-                            "updated_at": "2026-08-31T10:32:39.343+02:00"
+                            "created_at": "2026-12-31T00:33:34.014+01:00",
+                            "updated_at": "2026-12-31T00:33:34.014+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.390+02:00",
-                        "updated_at": "2026-08-31T10:32:39.390+02:00"
+                        "created_at": "2026-12-31T00:33:34.043+01:00",
+                        "updated_at": "2026-12-31T00:33:34.043+01:00"
                       }
                     ]
                   }
@@ -15125,6 +15145,10 @@
                         "hosting": false,
                         "identifier": null
                       },
+                      "quixot": {
+                        "hosting": false,
+                        "identifier": null
+                      },
                       "features": {
                         "agenda": true,
                         "portfolio": false,
@@ -15158,12 +15182,12 @@
                           "social_vimeo": null,
                           "social_x": null,
                           "social_youtube": null,
-                          "created_at": "2026-08-31T10:32:39.343+02:00",
-                          "updated_at": "2026-08-31T10:32:39.343+02:00"
+                          "created_at": "2026-12-31T00:33:34.014+01:00",
+                          "updated_at": "2026-12-31T00:33:34.014+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.390+02:00",
-                      "updated_at": "2026-08-31T10:32:39.390+02:00"
+                      "created_at": "2026-12-31T00:33:34.043+01:00",
+                      "updated_at": "2026-12-31T00:33:34.043+01:00"
                     }
                   }
                 },
@@ -15274,12 +15298,12 @@
                             "slug": "categorie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.428+02:00",
-                            "updated_at": "2026-08-31T10:32:39.428+02:00"
+                            "created_at": "2026-12-31T00:33:34.065+01:00",
+                            "updated_at": "2026-12-31T00:33:34.065+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.425+02:00",
-                        "updated_at": "2026-08-31T10:32:39.425+02:00"
+                        "created_at": "2026-12-31T00:33:34.064+01:00",
+                        "updated_at": "2026-12-31T00:33:34.064+01:00"
                       },
                       {
                         "id": "106650c4-d6f6-5c43-ba44-fdd4353b369b",
@@ -15309,12 +15333,12 @@
                             "slug": "taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.428+02:00",
-                            "updated_at": "2026-08-31T10:32:39.428+02:00"
+                            "created_at": "2026-12-31T00:33:34.065+01:00",
+                            "updated_at": "2026-12-31T00:33:34.065+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.425+02:00",
-                        "updated_at": "2026-08-31T10:32:39.425+02:00"
+                        "created_at": "2026-12-31T00:33:34.064+01:00",
+                        "updated_at": "2026-12-31T00:33:34.064+01:00"
                       },
                       {
                         "id": "90b8e848-5d73-5866-a250-c1f5d33eb3d7",
@@ -15344,12 +15368,12 @@
                             "slug": "element-de-taxonomie-de-test",
                             "summary": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.428+02:00",
-                            "updated_at": "2026-08-31T10:32:39.428+02:00"
+                            "created_at": "2026-12-31T00:33:34.065+01:00",
+                            "updated_at": "2026-12-31T00:33:34.065+01:00"
                           }
                         },
-                        "created_at": "2026-08-31T10:32:39.425+02:00",
-                        "updated_at": "2026-08-31T10:32:39.425+02:00"
+                        "created_at": "2026-12-31T00:33:34.064+01:00",
+                        "updated_at": "2026-12-31T00:33:34.064+01:00"
                       }
                     ]
                   }
@@ -15398,14 +15422,14 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "69bb57b0-a84d-4abf-9851-cf7cc74fd1f4",
+                      "id": "ca7fd827-e247-4929-bb5b-964c01ba0a90",
                       "migration_identifier": "organization-category-from-api-1",
                       "parent_id": null,
                       "position": 3,
                       "is_taxonomy": false,
                       "localizations": {
                         "fr": {
-                          "id": "359b8afb-7663-4302-abdd-65112f8f805a",
+                          "id": "95ce8f7d-7449-4f91-bf36-d2b1cc79effb",
                           "migration_identifier": "organization-category-from-api-1-fr",
                           "name": "Ma nouvelle catégorie",
                           "breadcrumb_title": null,
@@ -15426,7 +15450,7 @@
                           "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                           "blocks": [
                             {
-                              "id": "97344ccf-dea4-460f-9c73-7e5ec559f71e",
+                              "id": "dcd5d0b7-9994-4c64-99cd-5d446f8397b1",
                               "migration_identifier": "organization-category-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -15444,16 +15468,16 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:42.866+02:00",
-                              "updated_at": "2026-08-31T10:32:42.866+02:00"
+                              "created_at": "2026-12-31T00:33:37.613+01:00",
+                              "updated_at": "2026-12-31T00:33:37.613+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:42.863+02:00",
-                          "updated_at": "2026-08-31T10:32:42.868+02:00"
+                          "created_at": "2026-12-31T00:33:37.612+01:00",
+                          "updated_at": "2026-12-31T00:33:37.615+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:42.862+02:00",
-                      "updated_at": "2026-08-31T10:32:42.869+02:00"
+                      "created_at": "2026-12-31T00:33:37.612+01:00",
+                      "updated_at": "2026-12-31T00:33:37.616+01:00"
                     }
                   }
                 }
@@ -15555,14 +15579,14 @@
                     "value": {
                       "created": [
                         {
-                          "id": "c63e3006-8b4b-4395-a236-75a61e3fa462",
+                          "id": "bb328ee0-2ffe-479d-8010-ddf45b4051ea",
                           "migration_identifier": "organization-category-from-api-1",
                           "parent_id": null,
                           "position": 3,
                           "is_taxonomy": false,
                           "localizations": {
                             "fr": {
-                              "id": "3a47e064-a646-41e2-85f7-e592d065c42e",
+                              "id": "96822784-32cf-4d77-bcef-1b010f4d491e",
                               "migration_identifier": "organization-category-from-api-1-fr",
                               "name": "Ma nouvelle catégorie",
                               "breadcrumb_title": null,
@@ -15583,7 +15607,7 @@
                               "summary": "<p>Ceci est une nouvelle catégorie créée depuis l'API.</p>",
                               "blocks": [
                                 {
-                                  "id": "8b6113a7-da64-4efc-9266-b365aac3d9f6",
+                                  "id": "9f45dd3b-3b9a-4aa8-8184-4aa92b586dd3",
                                   "migration_identifier": "organization-category-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -15601,16 +15625,16 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:42.901+02:00",
-                                  "updated_at": "2026-08-31T10:32:42.901+02:00"
+                                  "created_at": "2026-12-31T00:33:37.650+01:00",
+                                  "updated_at": "2026-12-31T00:33:37.650+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:42.900+02:00",
-                              "updated_at": "2026-08-31T10:32:42.903+02:00"
+                              "created_at": "2026-12-31T00:33:37.649+01:00",
+                              "updated_at": "2026-12-31T00:33:37.652+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:42.900+02:00",
-                          "updated_at": "2026-08-31T10:32:42.903+02:00"
+                          "created_at": "2026-12-31T00:33:37.648+01:00",
+                          "updated_at": "2026-12-31T00:33:37.653+01:00"
                         }
                       ],
                       "updated": [
@@ -15642,12 +15666,12 @@
                               "slug": "categorie-de-test",
                               "summary": null,
                               "blocks": [],
-                              "created_at": "2026-08-31T10:32:39.428+02:00",
-                              "updated_at": "2026-08-31T10:32:42.911+02:00"
+                              "created_at": "2026-12-31T00:33:34.065+01:00",
+                              "updated_at": "2026-12-31T00:33:37.662+01:00"
                             }
                           },
-                          "created_at": "2026-08-31T10:32:39.425+02:00",
-                          "updated_at": "2026-08-31T10:32:42.912+02:00"
+                          "created_at": "2026-12-31T00:33:34.064+01:00",
+                          "updated_at": "2026-12-31T00:33:37.662+01:00"
                         }
                       ],
                       "errors": []
@@ -15808,12 +15832,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.428+02:00",
-                          "updated_at": "2026-08-31T10:32:39.428+02:00"
+                          "created_at": "2026-12-31T00:33:34.065+01:00",
+                          "updated_at": "2026-12-31T00:33:34.065+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.425+02:00",
-                      "updated_at": "2026-08-31T10:32:39.425+02:00"
+                      "created_at": "2026-12-31T00:33:34.064+01:00",
+                      "updated_at": "2026-12-31T00:33:34.064+01:00"
                     }
                   }
                 }
@@ -15906,12 +15930,12 @@
                           "slug": "categorie-de-test",
                           "summary": null,
                           "blocks": [],
-                          "created_at": "2026-08-31T10:32:39.428+02:00",
-                          "updated_at": "2026-08-31T10:32:42.959+02:00"
+                          "created_at": "2026-12-31T00:33:34.065+01:00",
+                          "updated_at": "2026-12-31T00:33:37.710+01:00"
                         }
                       },
-                      "created_at": "2026-08-31T10:32:39.425+02:00",
-                      "updated_at": "2026-08-31T10:32:42.959+02:00"
+                      "created_at": "2026-12-31T00:33:34.064+01:00",
+                      "updated_at": "2026-12-31T00:33:37.711+01:00"
                     }
                   }
                 }
@@ -16139,13 +16163,13 @@
                             "summary": null,
                             "text": null,
                             "blocks": [],
-                            "created_at": "2026-08-31T10:32:39.431+02:00",
-                            "updated_at": "2026-08-31T10:32:39.431+02:00"
+                            "created_at": "2026-12-31T00:33:34.067+01:00",
+                            "updated_at": "2026-12-31T00:33:34.067+01:00"
                           }
                         },
                         "category_ids": [],
-                        "created_at": "2026-08-31T10:32:39.435+02:00",
-                        "updated_at": "2026-08-31T10:32:39.435+02:00"
+                        "created_at": "2026-12-31T00:33:34.070+01:00",
+                        "updated_at": "2026-12-31T00:33:34.070+01:00"
                       },
                       {
                         "id": "c71c1e3d-24c7-55a8-bf15-11296170b436",
@@ -16213,19 +16237,19 @@
                                   "option_link": true,
                                   "option_contact": false
                                 },
-                                "created_at": "2026-08-31T10:32:39.298+02:00",
-                                "updated_at": "2026-08-31T10:32:39.298+02:00"
+                                "created_at": "2026-12-31T00:33:33.974+01:00",
+                                "updated_at": "2026-12-31T00:33:33.974+01:00"
                               }
                             ],
-                            "created_at": "2026-08-31T10:32:39.431+02:00",
-                            "updated_at": "2026-08-31T10:32:39.431+02:00"
+                            "created_at": "2026-12-31T00:33:34.067+01:00",
+                            "updated_at": "2026-12-31T00:33:34.067+01:00"
                           }
                         },
                         "category_ids": [
                           "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                         ],
-                        "created_at": "2026-08-31T10:32:39.435+02:00",
-                        "updated_at": "2026-08-31T10:32:39.435+02:00"
+                        "created_at": "2026-12-31T00:33:34.070+01:00",
+                        "updated_at": "2026-12-31T00:33:34.070+01:00"
                       }
                     ]
                   }
@@ -16274,7 +16298,7 @@
                 "examples": {
                   "Successful creation": {
                     "value": {
-                      "id": "33cadf0a-cb81-4f01-a8ae-959e5c09d11f",
+                      "id": "9ba180eb-1f6f-43e7-a245-5a111a0debcb",
                       "migration_identifier": "organization-from-api-1",
                       "kind": "company",
                       "email": "contact@example.org",
@@ -16289,12 +16313,12 @@
                       "siren": "123456789",
                       "localizations": {
                         "fr": {
-                          "id": "3b28f3d8-84f5-4837-b531-bc7d962949a0",
+                          "id": "81a12606-455e-4636-84d3-6844da936252",
                           "migration_identifier": "organization-from-api-1-fr",
                           "name": "Mon organisation",
                           "long_name": "Mon organisation ESS",
                           "published": true,
-                          "published_at": "2026-08-31T10:32:43.046+02:00",
+                          "published_at": "2026-12-31T00:33:37.814+01:00",
                           "featured_media_id": null,
                           "featured_media_alt": "La lumière brille sur les parois du canyon",
                           "featured_image": {
@@ -16315,7 +16339,7 @@
                           "text": null,
                           "blocks": [
                             {
-                              "id": "839933f0-fe49-4997-86e5-4bedc2a80d8d",
+                              "id": "f8ff2519-c198-48fb-9bef-fdb15ff2697a",
                               "migration_identifier": "organization-from-api-1-fr-block-1",
                               "template_kind": "chapter",
                               "title": "Mon premier chapitre",
@@ -16333,19 +16357,19 @@
                                 "alt": "",
                                 "credit": ""
                               },
-                              "created_at": "2026-08-31T10:32:43.064+02:00",
-                              "updated_at": "2026-08-31T10:32:43.064+02:00"
+                              "created_at": "2026-12-31T00:33:37.822+01:00",
+                              "updated_at": "2026-12-31T00:33:37.822+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:43.063+02:00",
-                          "updated_at": "2026-08-31T10:32:43.066+02:00"
+                          "created_at": "2026-12-31T00:33:37.820+01:00",
+                          "updated_at": "2026-12-31T00:33:37.824+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:43.061+02:00",
-                      "updated_at": "2026-08-31T10:32:43.067+02:00"
+                      "created_at": "2026-12-31T00:33:37.819+01:00",
+                      "updated_at": "2026-12-31T00:33:37.825+01:00"
                     }
                   }
                 }
@@ -16447,7 +16471,7 @@
                     "value": {
                       "created": [
                         {
-                          "id": "a6c7a351-dd66-4a14-85c8-21ee3ea408da",
+                          "id": "904fadf5-dcf4-4d54-ac5d-872a5b16a693",
                           "migration_identifier": "organization-from-api-1",
                           "kind": "company",
                           "email": "contact@example.org",
@@ -16462,12 +16486,12 @@
                           "siren": "123456789",
                           "localizations": {
                             "fr": {
-                              "id": "7e29116b-13f1-4b09-9930-491d6c0eba2e",
+                              "id": "13ec6163-f37a-4d49-81b3-b382dffd3818",
                               "migration_identifier": "organization-from-api-1-fr",
                               "name": "Mon organisation",
                               "long_name": "Mon organisation ESS",
                               "published": true,
-                              "published_at": "2026-08-31T10:32:43.112+02:00",
+                              "published_at": "2026-12-31T00:33:37.864+01:00",
                               "featured_media_id": null,
                               "featured_media_alt": "La lumière brille sur les parois du canyon",
                               "featured_image": {
@@ -16488,7 +16512,7 @@
                               "text": null,
                               "blocks": [
                                 {
-                                  "id": "0956602e-e5a8-4f7a-9c4f-47875a37c1d0",
+                                  "id": "b838a7df-bd2b-4149-9e3a-081d18719394",
                                   "migration_identifier": "organization-from-api-1-fr-block-1",
                                   "template_kind": "chapter",
                                   "title": "Mon premier chapitre",
@@ -16506,19 +16530,19 @@
                                     "alt": "",
                                     "credit": ""
                                   },
-                                  "created_at": "2026-08-31T10:32:43.119+02:00",
-                                  "updated_at": "2026-08-31T10:32:43.119+02:00"
+                                  "created_at": "2026-12-31T00:33:37.870+01:00",
+                                  "updated_at": "2026-12-31T00:33:37.870+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:43.118+02:00",
-                              "updated_at": "2026-08-31T10:32:43.121+02:00"
+                              "created_at": "2026-12-31T00:33:37.869+01:00",
+                              "updated_at": "2026-12-31T00:33:37.871+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:43.117+02:00",
-                          "updated_at": "2026-08-31T10:32:43.122+02:00"
+                          "created_at": "2026-12-31T00:33:37.868+01:00",
+                          "updated_at": "2026-12-31T00:33:37.872+01:00"
                         }
                       ],
                       "updated": [
@@ -16588,19 +16612,19 @@
                                     "option_link": true,
                                     "option_contact": false
                                   },
-                                  "created_at": "2026-08-31T10:32:39.298+02:00",
-                                  "updated_at": "2026-08-31T10:32:39.298+02:00"
+                                  "created_at": "2026-12-31T00:33:33.974+01:00",
+                                  "updated_at": "2026-12-31T00:33:33.974+01:00"
                                 }
                               ],
-                              "created_at": "2026-08-31T10:32:39.431+02:00",
-                              "updated_at": "2026-08-31T10:32:43.140+02:00"
+                              "created_at": "2026-12-31T00:33:34.067+01:00",
+                              "updated_at": "2026-12-31T00:33:37.889+01:00"
                             }
                           },
                           "category_ids": [
                             "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                           ],
-                          "created_at": "2026-08-31T10:32:39.435+02:00",
-                          "updated_at": "2026-08-31T10:32:43.141+02:00"
+                          "created_at": "2026-12-31T00:33:34.070+01:00",
+                          "updated_at": "2026-12-31T00:33:37.889+01:00"
                         }
                       ],
                       "errors": []
@@ -16799,19 +16823,19 @@
                                 "option_link": true,
                                 "option_contact": false
                               },
-                              "created_at": "2026-08-31T10:32:39.298+02:00",
-                              "updated_at": "2026-08-31T10:32:39.298+02:00"
+                              "created_at": "2026-12-31T00:33:33.974+01:00",
+                              "updated_at": "2026-12-31T00:33:33.974+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:39.431+02:00",
-                          "updated_at": "2026-08-31T10:32:39.431+02:00"
+                          "created_at": "2026-12-31T00:33:34.067+01:00",
+                          "updated_at": "2026-12-31T00:33:34.067+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.435+02:00",
-                      "updated_at": "2026-08-31T10:32:39.435+02:00"
+                      "created_at": "2026-12-31T00:33:34.070+01:00",
+                      "updated_at": "2026-12-31T00:33:34.070+01:00"
                     }
                   }
                 }
@@ -16942,19 +16966,19 @@
                                 "option_link": true,
                                 "option_contact": false
                               },
-                              "created_at": "2026-08-31T10:32:39.298+02:00",
-                              "updated_at": "2026-08-31T10:32:39.298+02:00"
+                              "created_at": "2026-12-31T00:33:33.974+01:00",
+                              "updated_at": "2026-12-31T00:33:33.974+01:00"
                             }
                           ],
-                          "created_at": "2026-08-31T10:32:39.431+02:00",
-                          "updated_at": "2026-08-31T10:32:43.205+02:00"
+                          "created_at": "2026-12-31T00:33:34.067+01:00",
+                          "updated_at": "2026-12-31T00:33:37.952+01:00"
                         }
                       },
                       "category_ids": [
                         "74f6dc33-4e17-5852-8cdb-d7e23d80bf75"
                       ],
-                      "created_at": "2026-08-31T10:32:39.435+02:00",
-                      "updated_at": "2026-08-31T10:32:43.205+02:00"
+                      "created_at": "2026-12-31T00:33:34.070+01:00",
+                      "updated_at": "2026-12-31T00:33:37.953+01:00"
                     }
                   }
                 }

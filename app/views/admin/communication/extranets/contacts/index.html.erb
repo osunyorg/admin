@@ -1,5 +1,15 @@
 <% content_for :title, Communication::Extranet.human_attribute_name(:feature_contacts) %>
 
+<div class="d-flex justify-content-between mb-4">
+  <p>
+    <%= @people.total_count %>
+    <%= University::Person.model_name.human(count: @people.total_count).downcase %>,
+    <%= @organizations.total_count %>
+    <%= University::Organization.model_name.human(count: @organizations.total_count).downcase %>
+  </p>
+  <%= render 'filters', current_path: admin_communication_extranet_contacts_path %>
+</div>
+
 <% action = link_to t('export'),
                   export_people_admin_communication_extranet_contacts_path(extranet_id: @extranet.id, format: :xlsx),
                   class: button_classes('ms-1') if can?(:show, University::Person) %>

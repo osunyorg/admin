@@ -1,0 +1,34 @@
+<div class="table-responsive">
+  <table class="<%= table_classes %> table-hover">
+    <thead>
+      <tr>
+        <th><%= Communication::Extranet.human_attribute_name('name') %></th>
+        <th><%= University.model_name.human %></th>
+        <th><%= Communication::Extranet.human_attribute_name('url') %></th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% extranets.each do |extranet| %>
+        <tr id="extranet-<%= extranet.id %>">
+          <td>
+            <%= link_to extranet.to_s_in(current_language), server_extranet_path(extranet) %>
+          </td>
+          <td><%= link_to extranet.university,
+                          [:server, extranet.university] %></td>
+          <td>
+            <%= link_to t('server_admin.extranets.admin'),
+                        admin_communication_extranet_url(extranet, host: extranet.university.url, lang: extranet.default_language),
+                        target: :_blank,
+                        class: 'action' %>
+            <%= link_to Communication::Extranet.human_attribute_name('url'),
+                        extranet.url,
+                        target: :_blank,
+                        class: 'action' if extranet.url.present? %>
+          </td>
+          <td></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>

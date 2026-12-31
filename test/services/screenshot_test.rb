@@ -1,4 +1,5 @@
 require "test_helper"
+require "vips"
 
 # rails test test/services/screenshot_test.rb
 class ScreenshotTest < ActiveSupport::TestCase

@@ -4,14 +4,27 @@
   <div class="row">
     <% favorites.each do |favorite|
         about = favorite.about
-        next unless can?(:read, about) %>
-      <div class="col-md-6 col-lg-3 d-flex">
-        <%= osuny_panel about.to_s_in(current_language) do %>
-          <p class="small mt-n2 mb-1"><%= about.class.model_name.human %></p>
-          <%= link_to t('show'),
-                      [:admin, about],
-                      class: 'action stretched-link' %>
-        <% end %>
+        next unless can?(:read, about)
+        about_l10n = about.best_localization_for(current_language)
+        image = about.favorite_attachment rescue nil
+    %>
+      <div class="col-sm-6 col-lg-4 col-xxl-3">
+        <div class="<%= osuny_card_classes %>">
+          <%= render 'admin/application/components/thumbnail',
+                      image_blob: image&.attached? ? image.blob : nil,
+                      initials: about_l10n.initials,
+                      large: true,
+                      cropped: false
+                    %>
+          <div class="card-body">
+            <p class="mb-1">
+              <%= osuny_link_localized about, [:admin, about], classes: "stretched-link" %>
+            </p>
+            <p class="small text-muted mb-0">
+              <%= about.class.model_name.human %>
+            </p>
+          </div>
+        </div>
       </div>
     <% end %>
   </div>

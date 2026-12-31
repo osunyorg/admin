@@ -23,6 +23,8 @@ en:
       users:
         one: "%{count} user"
         other: "%{count} users"
+    extranets:
+      admin: Admin
     see_list: See the list
     optin_users:
       title: Users optin
@@ -34,6 +36,7 @@ en:
         false: Does not contribute
         title: Contribution status
         true: Contributes
+      contributions_potential: Contributions potential
       contributions_total: Contributions (total)
       invoice_informations: Invoice informations
       university_kind_filter:

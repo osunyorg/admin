@@ -1,12 +1,12 @@
 <% content_for :title, t('server_admin.dashboard') %>
 
 <div class="mb-5">
-  <%= link_to 'Potentiel de contribution', potential_server_universities_path, class: 'btn btn-sm btn-primary' %>
+  <%= link_to t('server_admin.universities.contributions_potential'), potential_server_universities_path, class: 'btn btn-sm btn-primary' %>
 </div>
 
 <div class="row">
   <% @parts.each do |part| %>
-    <div class="col-md-6 d-flex">
+    <div class="col-md-4 d-flex">
       <%= osuny_small_panel part[:title] do %>
         <%= link_to t('server_admin.see_list'), part[:path], class: 'btn btn-sm btn-primary stretched-link' %>
       <% end %>
@@ -14,7 +14,7 @@
   <% end %>
 </div>
 
-<%= osuny_small_panel 'Theme' do %>
+<%= osuny_small_panel t('server_admin.websites.theme_version') do %>
   <div class="lead mb-5"><%= Osuny::ThemeInfo.get_current_version %></div>
   <p>
     <%= t('server_admin.websites.outdated') %>
