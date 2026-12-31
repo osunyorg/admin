@@ -1,3 +1,4 @@
+<% min_value = component.options[:min] %>
 <label class="form-label" aria-label="<%= label %>" :for="<%= dom_id.html_safe %>">
   <%= label%>
 </label>
@@ -5,4 +6,5 @@
         class="form-control mb-3"
         v-model="<%= model %>.<%= property %>"
         placeholder="<%= placeholder %>"
+        <% if min_value.present? %>min="<%= min_value %>"<% end %>
         type="number" />

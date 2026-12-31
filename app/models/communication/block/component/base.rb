@@ -2,7 +2,7 @@ class Communication::Block::Component::Base
   include Accessible
   include HasDependencies
 
-  attr_reader :property, :template
+  attr_reader :property, :template, :options, :default
 
   def self.openapi_property_type
     :string

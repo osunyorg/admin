@@ -12,7 +12,7 @@ class Communication::Block::Template::Project < Communication::Block::Template::
     :category,
     :selection
   ]
-  has_component :projects_quantity, :number, default: 3
+  has_component :projects_quantity, :number, default: 3, options: { min: 1 }
   has_component :category_id, :project_category
 
   has_component :option_categories,   :boolean, default: true

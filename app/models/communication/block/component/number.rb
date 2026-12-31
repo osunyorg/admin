@@ -9,7 +9,20 @@ class Communication::Block::Component::Number < Communication::Block::Component:
   end
 
   def data=(value)
-    @data = value.blank? ? nil : value.to_i
+    @data = sanitize_value(value)
+  end
+
+  private
+
+  def sanitize_value(value)
+    return if value.blank?
+    casted_value = value.to_i
+    return if min_value.present? && casted_value < min_value
+    casted_value
+  end
+
+  def min_value
+    @options&.fetch(:min, nil)
   end
 
 end
