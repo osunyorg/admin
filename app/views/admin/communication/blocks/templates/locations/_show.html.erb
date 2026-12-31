@@ -6,12 +6,12 @@
         <% block.template.selected_locations.each do |location|
           location_l10n = location.localization_for(block.language)
           next if location_l10n.nil?
-          path = location_l10n.current_permalink_url_in_website(@website)
+          location_link = location_l10n.current_permalink_url_in_website(@website) || "#"
           %>
           <article class="location" itemscope itemtype="https://schema.org/EducationalOrganization">
             <div class="location-content">
               <h<%= block.heading_rank_children %>  itemprop='headline' class='location-title'>
-                <%= link_to_if path, location_l10n, path %>
+                <%= link_to location_l10n, location_link %>
               </h<%= block.heading_rank_children %>>
               <% if location_l10n.summary.present? %>
                 <div class="location-description" itemprop="description>

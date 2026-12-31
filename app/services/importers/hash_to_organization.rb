@@ -12,6 +12,8 @@ module Importers
     def valid?
       if country_not_found?
         @error = "Country #{@country} not found"
+      elsif kind_not_found?
+        @error = "Kind #{@kind} not found"
       elsif !organization.valid?
         @error = "Unable to create the organization: #{organization.errors.full_messages}"
       end
@@ -54,11 +56,15 @@ module Importers
       @country.present? && ISO3166::Country[@country].nil?
     end
 
+    def kind_not_found?
+      @kind.present? && !University::Organization.kinds.keys.include?(@kind)
+    end
+
     def organization
       unless @organization
         @organization = find_or_initialize_organization
         localization_id = @organization.localizations.find_by(language_id: @language.id)&.id
-        @organization.kind = @kind.to_sym
+        @organization.kind = @kind
         @organization.siren = @siren
         @organization.nic = @nic
         @organization.address = @address

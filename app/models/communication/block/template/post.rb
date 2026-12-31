@@ -14,7 +14,7 @@ class Communication::Block::Template::Post < Communication::Block::Template::Bas
     :category,
     :selection
   ]
-  has_component :posts_quantity, :number, default: 3
+  has_component :posts_quantity, :number, default: 3, options: { min: 1 }
   has_component :category_id, :post_category
 
   has_component :option_author,       :boolean, default: false

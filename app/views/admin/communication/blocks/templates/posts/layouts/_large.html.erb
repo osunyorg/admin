@@ -2,18 +2,19 @@
 date_format = "%e %B %Y"
 %>
 <div class="large <% unless block.template.option_image %> without-image<% end %>">
-  <% 
+  <%
   block.template.selected_posts.each do |post|
     next if post.nil?
     post_l10n = post.localization_for(block.language)
-    permalink = post_l10n.current_permalink_url_in_website(@website)
+    next if post_l10n.nil?
+    post_link = post_l10n.current_permalink_url_in_website(@website) || "#"
   %>
     <article class='post' itemprop="blogPosts" itemscope itemtype="http://schema.org/BlogPosting">
       <div class="post-content">
-        <%= render 'admin/communication/blocks/templates/posts/partials/heading', 
+        <%= render 'admin/communication/blocks/templates/posts/partials/heading',
                     level: block.heading_rank_children,
                     label: post_l10n.to_s,
-                    permalink: permalink %>
+                    post_link: post_link %>
         <%= render 'admin/communication/blocks/templates/posts/partials/summary',
                     block: block,
                     post: post,
