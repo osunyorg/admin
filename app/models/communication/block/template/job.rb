@@ -10,7 +10,7 @@ class Communication::Block::Template::Job < Communication::Block::Template::Base
     :category,
     :selection
   ]
-  has_component :jobs_quantity, :number, default: 3
+  has_component :jobs_quantity, :number, default: 3, options: { min: 1 }
   has_component :category_id, :job_category
   has_component :description, :rich_text
   has_component :no_job_message, :string
