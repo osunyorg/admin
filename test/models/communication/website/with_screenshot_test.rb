@@ -1,4 +1,5 @@
 require "test_helper"
+require "vips"
 
 # rails test test/models/communication/website/with_screenshot_test.rb
 class Communication::Website::WithScreenshotTest < ActiveSupport::TestCase

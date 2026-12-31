@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "4.0.10"
+ruby "4.1.0"
 
 gem "activestorage-scaleway-service"#, path: "../activestorage-scaleway-service"
 gem "active_hashcash", "0.4.0"
@@ -83,7 +83,7 @@ gem "romaji", "~> 0.3.0"
 gem "roo", "~> 3"
 # gem "rorvswild"
 gem "rswag", "~> 2"
-gem "ruby-vips", "~> 2.3"
+gem "ruby-vips", "~> 2.3", require: false
 gem "sanitize"
 gem "sassc-rails"
 gem "simple-navigation"

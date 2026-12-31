@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: --health-cmd="pg_isready" --health-interval=10s --health-timeout=5s --health-retries=3
+
+    steps:
+      - name: Install packages
+        run: sudo apt-get update && sudo apt-get install --no-install-recommends -y libpq-dev libvips-dev
+
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Install Node dependencies
+        run: yarn install
+
+      - name: Run tests
+        env:
+          APPLICATION_ENV: test
+          RAILS_ENV: test
+          DATABASE_URL: postgres://postgres:postgres@localhost:5432
+          TEST_GITHUB_BRANCH: ${{ secrets.CI_TEST_GITHUB_BRANCH }}
+          TEST_GITHUB_REPOSITORY: ${{ secrets.CI_TEST_GITHUB_REPOSITORY }}
+          TEST_GITLAB_BRANCH: ${{ secrets.CI_TEST_GITLAB_BRANCH }}
+          TEST_GITLAB_REPOSITORY: ${{ secrets.CI_TEST_GITLAB_REPOSITORY }}
+        run: bin/rails db:test:prepare test
+
+      - name: Publish code coverage
+        uses: qltysh/qlty-action/coverage@v2
+        with:
+          token: ${{ secrets.QLTY_COVERAGE_TOKEN }}
+          files: coverage/coverage.json
