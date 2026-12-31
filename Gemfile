@@ -83,7 +83,7 @@ gem "romaji", "~> 0.3.0"
 gem "roo", "~> 3"
 # gem "rorvswild"
 gem "rswag", "~> 2"
-gem "ruby-vips", "~> 2.3"
+gem "ruby-vips", "~> 2.3", require: false
 gem "sanitize"
 gem "sassc-rails"
 gem "simple-navigation"
