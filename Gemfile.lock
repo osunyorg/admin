@@ -250,7 +250,7 @@ GEM
     csl-styles (2.1.0)
       csl (~> 2.0)
     csv (3.4.0)
-    curation (2.0.3)
+    curation (2.0.4)
       htmlentities
       metainspector
       nokogiri
