@@ -69,11 +69,12 @@ export default {
 <template>
   <section>
     <draggable
-      :list="value"
+      v-model="value"
       @change="onReorder"
       handle=".handle">
       <div
         v-for="block in value"
+        :key="block.id"
         :id="`block-${block.id}`"
         class="vue__blocks-editor__elements__element">
         <div
