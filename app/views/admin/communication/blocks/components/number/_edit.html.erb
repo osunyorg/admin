@@ -1,4 +1,4 @@
-<% min_value = component.options[:min] %>
+<% min_value = component.options[:min] if component.options %>
 <label class="form-label" aria-label="<%= label %>" :for="<%= dom_id.html_safe %>">
   <%= label%>
 </label>
